@@ -1,0 +1,51 @@
+# =========================
+# Android / Gradle
+# =========================
+.gradle/
+build/
+**/build/
+local.properties
+
+# =========================
+# Android native build
+# =========================
+.cxx/
+.externalNativeBuild/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# =========================
+# Android Studio / IDE
+# =========================
+.idea/
+*.iml
+.vscode/
+
+# =========================
+# Generated Android packages
+# =========================
+*.apk
+*.aab
+*.ap_
+
+# =========================
+# Logs / temporary files
+# =========================
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+tmp/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
