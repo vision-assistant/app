@@ -1,3 +1,0 @@
-[submodule "ai-models"]
-	path = models
-	url = https://github.com/vision-assistant/ai-models.git

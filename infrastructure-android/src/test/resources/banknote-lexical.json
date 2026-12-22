@@ -1,0 +1,35 @@
+{
+  "modelId": "vnd-duy-fusion",
+  "inputWidthPx": 640,
+  "inputHeightPx": 640,
+  "classifierInputPx": 224,
+  "tensorLayout": "NCHW",
+  "resizePolicy": "LETTERBOX",
+  "padValueRgb8": 114,
+  "normScale": 0.003921568859368563,
+  "normMeanRgb": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normStdRgb": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "minConfidenceScore": 0.3,
+  "minFusedConfidenceScore": 0.0,
+  "classAwareNmsIou": 0.45,
+  "classAgnosticNmsIou": 0.45,
+  "containmentIouMax": 0.58,
+  "maxDetections": 100,
+  "fusionAlpha": 0.4,
+  "uncertainMarginThreshold": 0.0,
+  "maxNewTokens": 0,
+  "contextWindowTokens": 0,
+  "peakRamBudgetMb": 340,
+  "runtimePlugin": "qairt",
+  "banknoteHead": "VND_LEXICAL",
+  "keepOriginalCurrencyRgb": true,
+  "requireDenominationAgreement": true
+}

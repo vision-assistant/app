@@ -1,0 +1,10 @@
+*.json text eol=lf
+# Binary identities are part of the pinned release, including line endings.
+infrastructure-android/src/main/assets/releases/catalog.json -text
+infrastructure-android/src/main/assets/releases/runtime-members.json -text whitespace=cr-at-eol
+infrastructure-android/src/main/assets/model_catalog.json -text whitespace=cr-at-eol
+*.tsv text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.kts text eol=lf
+*.gradle text eol=lf

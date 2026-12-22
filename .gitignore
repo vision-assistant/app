@@ -2,6 +2,7 @@
 # Android / Gradle
 # =========================
 .gradle/
+.kotlin/
 build/
 **/build/
 local.properties
@@ -45,7 +46,10 @@ install_manifest.txt
 tmp/
 
 # =========================
-# OS
+# OS & local verification
 # =========================
 .DS_Store
+e2e-verify/
 Thumbs.db
+__pycache__/
+*.pyc

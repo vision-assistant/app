@@ -1,0 +1,164 @@
+{
+  "repo": "truongan2795/vision-assistant-releases",
+  "revision": "4b2bc59b58c61e39adcc44f0b66b23e04088cab5",
+  "toolchain": {
+    "qairt": "2.51.40",
+    "geniex": "0.10.0",
+    "onnxruntime": "1.32.0",
+    "onnx": "1.23.2",
+    "llamacppCommit": "32da68d",
+    "espeakNgCommit": "ee9fa7c",
+    "androidNdk": "30.0.16248370",
+    "androidPlatform": "android-28"
+  },
+  "archives": {
+    "runtime/arm64-v8a/v1.0.0/geniex-0.10.0-qairt.tar.gz": {
+      "sha256": "b616bd6bcc8e0c6d7e7600956c58e2af4bc238183814c83983bd654fd7d47b09",
+      "bytes": 6262322,
+      "members": {
+        "lib/libgeniex-proc-vision.so": {
+          "sha256": "aa70853282e983cd25b1ce2753724ebcb9353c0d89ec3b7dda506b38d089f664",
+          "bytes": 523480
+        },
+        "lib/libgeniex-proc.so": {
+          "sha256": "5fe2bcc8aeefa6c0e0250a77987f4b945b7101c5a382aa4d6d4b739e9c9f5430",
+          "bytes": 7174112
+        },
+        "lib/libgeniex.so": {
+          "sha256": "deca3df413ac5c4c1f1db8e9e4beaa9060af8fb48448d3649096f7158bd3c569",
+          "bytes": 5245112
+        },
+        "lib/libgeniex_core.so": {
+          "sha256": "c576ffdf6264a06e5da4bd74664e8ff14b26a485621716daf946a06f5bea0038",
+          "bytes": 1189392
+        },
+        "lib/libgeniex_plugin_qairt.so": {
+          "sha256": "f3b0ca0a8ea9e32708308fb42e6efb9239287d9b69346d1cec2321e4581c62fc",
+          "bytes": 324040
+        },
+        "lib/libgeniex_vlm.so": {
+          "sha256": "8644c4f751d0243406ad3cdec139ebf74df819ee9fffab06255b28c00e75c2a4",
+          "bytes": 614248
+        }
+      }
+    },
+    "runtime/arm64-v8a/v1.0.0/llamacpp-mtmd-arm64.tar.gz": {
+      "sha256": "295a81f391427277c71055c6b0cf5b27ecc31982603d405f3821f962a3a1d09a",
+      "bytes": 3486473,
+      "members": {
+        "lib/libggml-base.so": {
+          "sha256": "dd9bc122572bf158366bd323cb90f8e91436dd26ceb83fc9063e3e79ea970219",
+          "bytes": 789704
+        },
+        "lib/libggml-cpu.so": {
+          "sha256": "357d86ebc4d0143d8f393731339df3db2fc33e3249e9bf20beba6635139ce512",
+          "bytes": 894792
+        },
+        "lib/libggml.so": {
+          "sha256": "c839d8c03ab9aef17b31a2acdc1602133a9c27a1d059a8630b14114a707fc76e",
+          "bytes": 56240
+        },
+        "lib/libllama.so": {
+          "sha256": "5d67c510ec54e9aab988c34f57cac02e230018173073dce3cc9186f32493087d",
+          "bytes": 4439280
+        },
+        "lib/libmtmd.so": {
+          "sha256": "978643ccda802ae0c4e00cfbc0b499da1d48d65b7c4d77c6b578b847bac4b26d",
+          "bytes": 2254448
+        }
+      }
+    },
+    "runtime/arm64-v8a/v1.0.0/ort-espeak-core.tar.gz": {
+      "sha256": "ee6bf347f649f3b58cbc6dbd16ff64f52116fd372297d32b4ffa9891441ddc51",
+      "bytes": 31168500,
+      "members": {
+        "lib/libespeak-ng.so": {
+          "sha256": "c76c2a26adefc7c956a1f036a2347863cac8bc97031fee3c91ce9f4e99204908",
+          "bytes": 473872
+        },
+        "lib/libonnxruntime.so": {
+          "sha256": "cdb41e8b7d0e3cb5e000c705e9904979c3b11de6e4614d2e4398e04ae8dcb1bb",
+          "bytes": 36307784
+        }
+      }
+    },
+    "runtime/arm64-v8a/v1.0.0/qairt-2.51.40-core.tar.gz": {
+      "sha256": "3332f293b18102f577ea0a803b07d292f9d7ced3c7aa4aa357d9e6c82b6a59e0",
+      "bytes": 51654280,
+      "members": {
+        "lib/libQnnCpu.so": {
+          "sha256": "eaaf64865715852f0623c20246fe024ee3db409a7ae8980fd280f758cb902a6b",
+          "bytes": 7167496
+        },
+        "lib/libQnnGpu.so": {
+          "sha256": "414bb78b26fb8f4c340742bdd5a7368b51a4473cb9d9411deb066a7fda2c5947",
+          "bytes": 12367568
+        },
+        "lib/libQnnHtp.so": {
+          "sha256": "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef",
+          "bytes": 4158272
+        },
+        "lib/libQnnHtpNetRunExtensions.so": {
+          "sha256": "cfab58664962054f6a90fb2c1050ede477d063e60ff0e27fbdcd02594080da6b",
+          "bytes": 1102816
+        },
+        "lib/libQnnModelDlc.so": {
+          "sha256": "2bb033de6552334f6a53d1e4e01fa084feaba6b2ec51102572fb4951dc850b23",
+          "bytes": 3388832
+        },
+        "lib/libQnnSystem.so": {
+          "sha256": "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54",
+          "bytes": 4125232
+        },
+        "lib/libappbuilder.so": {
+          "sha256": "122fe2a0f374579bcb674b4d9bce28c8943f62264e324403d1083f91eea9484b",
+          "bytes": 555064
+        },
+        "lib/libva_graph_c.so": {
+          "sha256": "2cccc74181813c56d29ad2766b9768f914fc2c3ab87dd0aeface903b23178467",
+          "bytes": 44920
+        }
+      }
+    },
+    "runtime/arm64-v8a/v1.0.0/qairt-2.51.40-htp-v73.tar.gz": {
+      "sha256": "8be9c53a6e8d585bac4bc55803737a6dc25c07b2e8d9b216cb94f3f36911a7c0",
+      "bytes": 11121247,
+      "members": {
+        "lib/libQnnHtpV73Stub.so": {
+          "sha256": "6dda6575d5477f3a6ca8f599fbfc976e27dd7168f75c7c62ce1bca7b557d6b5c",
+          "bytes": 802632
+        }
+      }
+    },
+    "runtime/arm64-v8a/v1.0.0/qairt-2.51.40-htp-v75.tar.gz": {
+      "sha256": "8d365139524425872b57105aa8dc7e2c6b3da219b206968d92a4ea18d2085f15",
+      "bytes": 11137295,
+      "members": {
+        "lib/libQnnHtpV75Stub.so": {
+          "sha256": "7ba71148cf6d12f1f985962dfaef1f27c81efe9af2f014d52d678b0a782ab9e5",
+          "bytes": 802632
+        }
+      }
+    },
+    "runtime/arm64-v8a/v1.0.0/qairt-2.51.40-htp-v79.tar.gz": {
+      "sha256": "532ac393cf05f9712403dd46da93a2b4b1a550a1c754a3e854951a637a4bd9b0",
+      "bytes": 11277008,
+      "members": {
+        "lib/libQnnHtpV79Stub.so": {
+          "sha256": "3792ca21a41d60db80813753f825134b6e9fcdedd83afb32b07b4afcae69902b",
+          "bytes": 802632
+        }
+      }
+    },
+    "runtime/arm64-v8a/v1.0.0/qairt-2.51.40-htp-v81.tar.gz": {
+      "sha256": "5d25c8b170b8001e431668ff41c5c30aabdd3db12431cbfdfa5a6a181455968a",
+      "bytes": 12972376,
+      "members": {
+        "lib/libQnnHtpV81Stub.so": {
+          "sha256": "e77e64ce7f22d094234c2f606c34841c45036d7f5469e9d5bcb1e6e632e29628",
+          "bytes": 827072
+        }
+      }
+    }
+  }
+}

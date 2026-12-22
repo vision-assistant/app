@@ -1,0 +1,740 @@
+[
+  {
+    "classId": 0,
+    "enKey": "No Entry",
+    "qcvnCode": "P.102",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm đi ngược chiều",
+    "guidanceVi": "Tuyệt đối không đi vào chiều đường này.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 1,
+    "enKey": "Turn Right Only",
+    "qcvnCode": "R.301d",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Các xe chỉ được rẽ phải",
+    "guidanceVi": "Bắt buộc rẽ phải ở giao lộ phía trước.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 2,
+    "enKey": "Speed limit 40km/h",
+    "qcvnCode": "P.127(40)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa cho phép 40 km/h",
+    "guidanceVi": "Giới hạn tốc độ không quá 40 km một giờ.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 3,
+    "enKey": "No Trucks and Bus",
+    "qcvnCode": "P.106c",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm ô tô tải và xe khách",
+    "guidanceVi": "Cấm xe tải và xe khách đi vào đoạn đường này.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 4,
+    "enKey": "No Trucks",
+    "qcvnCode": "P.106a",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm ô tô tải",
+    "guidanceVi": "Cấm các loại ô tô tải đi vào.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 5,
+    "enKey": "Low Clearance",
+    "qcvnCode": "W.239",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Chiều cao tĩnh không thực tế hạn chế",
+    "guidanceVi": "Chú ý chướng ngại vật phía trên thấp.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 6,
+    "enKey": "No Cars",
+    "qcvnCode": "P.103a",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm ô tô",
+    "guidanceVi": "Cấm các loại xe cơ giới trừ xe máy ưu tiên.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 7,
+    "enKey": "Danger",
+    "qcvnCode": "W.245",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đi chậm, chú ý nguy hiểm",
+    "guidanceVi": "Khu vực tiềm ẩn nguy hiểm phía trước.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 8,
+    "enKey": "Slow Down",
+    "qcvnCode": "W.245a",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đi chậm",
+    "guidanceVi": "Giảm tốc độ và quan sát kỹ.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 9,
+    "enKey": "Double curve first to right",
+    "qcvnCode": "W.202b",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Nhiều chỗ ngoặt nguy hiểm liên tiếp bên phải",
+    "guidanceVi": "Đường cong liên tiếp, chú ý quan sát.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 10,
+    "enKey": "Obstacle on the Road",
+    "qcvnCode": "W.246",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Chướng ngại vật phía trước",
+    "guidanceVi": "Có vật cản giữa đường phía trước.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 11,
+    "enKey": "Road with Surveillance Camera",
+    "qcvnCode": "I.436",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Đường có camera giám sát giao thông",
+    "guidanceVi": "Khu vực giám sát giao thông bằng camera.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 12,
+    "enKey": "Speed limit 60km/h",
+    "qcvnCode": "P.127(60)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa cho phép 60 km/h",
+    "guidanceVi": "Giới hạn tốc độ không quá 60 km một giờ.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 13,
+    "enKey": "No Moto",
+    "qcvnCode": "P.104",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm xe máy",
+    "guidanceVi": "Cấm xe mô tô hai bánh đi vào.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 14,
+    "enKey": "Lane Allocation",
+    "qcvnCode": "R.412",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Làn đường dành riêng cho từng loại xe",
+    "guidanceVi": "Đi đúng làn đường theo phương tiện.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 15,
+    "enKey": "Height Limit",
+    "qcvnCode": "P.117",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Hạn chế chiều cao phương tiện",
+    "guidanceVi": "Cấm xe vượt quá chiều cao ghi trên biển.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 16,
+    "enKey": "No Horns",
+    "qcvnCode": "P.128",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm sử dụng còi",
+    "guidanceVi": "Không bấm còi trong khu vực này.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 17,
+    "enKey": "No Left Turn",
+    "qcvnCode": "P.123a",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm rẽ trái",
+    "guidanceVi": "Không được rẽ sang hướng bên trái.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 18,
+    "enKey": "No Right Turn",
+    "qcvnCode": "P.123b",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm rẽ phải",
+    "guidanceVi": "Không được rẽ sang hướng bên phải.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 19,
+    "enKey": "No U-Turn",
+    "qcvnCode": "P.124a",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm quay đầu xe",
+    "guidanceVi": "Không được quay đầu xe tại vị trí này.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 20,
+    "enKey": "No U-Turn and No Left Turn",
+    "qcvnCode": "P.124c",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm rẽ trái và cấm quay đầu xe",
+    "guidanceVi": "Không được rẽ trái hoặc quay đầu.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 21,
+    "enKey": "No U-Turn and No Right Turn",
+    "qcvnCode": "P.124d",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm rẽ phải và cấm quay đầu xe",
+    "guidanceVi": "Không được rẽ phải hoặc quay đầu.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 22,
+    "enKey": "Traffic light ahead",
+    "qcvnCode": "W.209",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Giao nhau có tín hiệu đèn giao thông",
+    "guidanceVi": "Phía trước có cột đèn tín hiệu giao thông.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 23,
+    "enKey": "No Stopping & No Parking",
+    "qcvnCode": "P.130",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm dừng xe và đỗ xe",
+    "guidanceVi": "Cấm dừng và đỗ mọi phương tiện.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 24,
+    "enKey": "No Parking",
+    "qcvnCode": "P.131a",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm đỗ xe",
+    "guidanceVi": "Được phép dừng nhanh nhưng cấm đỗ xe.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 25,
+    "enKey": "No Straight and Right Turn",
+    "qcvnCode": "P.138",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm đi thẳng và rẽ phải",
+    "guidanceVi": "Không được đi thẳng hoặc rẽ phải tại giao lộ này.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 26,
+    "enKey": "No Left or Right Turn",
+    "qcvnCode": "P.139",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm rẽ trái và rẽ phải",
+    "guidanceVi": "Chỉ được đi thẳng, cấm rẽ sang hai bên.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 27,
+    "enKey": "Sharp Left Turn",
+    "qcvnCode": "W.201a",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Chỗ ngoặt nguy hiểm vòng bên trái",
+    "guidanceVi": "Phía trước có khúc cua gấp sang bên trái.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 28,
+    "enKey": "Sharp Right Turn",
+    "qcvnCode": "W.201b",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Chỗ ngoặt nguy hiểm vòng bên phải",
+    "guidanceVi": "Phía trước có khúc cua gấp sang bên phải.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 29,
+    "enKey": "Intersection with a Minor Road",
+    "qcvnCode": "W.207a",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Giao nhau với đường không ưu tiên",
+    "guidanceVi": "Sắp đến ngã giao với đường nhánh nhỏ hơn.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 30,
+    "enKey": "Intersection with Equal Roads",
+    "qcvnCode": "W.205a",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Nơi giao nhau của các đường đồng cấp",
+    "guidanceVi": "Sắp đến ngã tư các đường cùng cấp, chú ý quan sát.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 31,
+    "enKey": "No Motobike Left Turn",
+    "qcvnCode": "P.104a",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm xe máy rẽ trái",
+    "guidanceVi": "Xe mô tô hai bánh không được rẽ trái.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 32,
+    "enKey": "Intersection with a Priority Road",
+    "qcvnCode": "W.208",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Giao nhau với đường ưu tiên",
+    "guidanceVi": "Phía trước giao với đường lớn ưu tiên, phải nhường đường.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 33,
+    "enKey": "Pedestrian Lane",
+    "qcvnCode": "R.305",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Đường dành riêng cho người đi bộ",
+    "guidanceVi": "Phần đường chỉ dành cho người đi bộ lưu thông.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 34,
+    "enKey": "Narrow Road Left Side",
+    "qcvnCode": "W.203b",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đường bị thu hẹp về phía trái",
+    "guidanceVi": "Lòng đường phía trước hẹp lại ở bên trái.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 35,
+    "enKey": "Narrow Road Right Side",
+    "qcvnCode": "W.203c",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đường bị thu hẹp về phía phải",
+    "guidanceVi": "Lòng đường phía trước hẹp lại ở bên phải.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 36,
+    "enKey": "Narrow road both sides",
+    "qcvnCode": "W.203a",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đường bị thu hẹp cả hai bên",
+    "guidanceVi": "Lòng đường phía trước thu hẹp từ cả hai phía.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 37,
+    "enKey": "No Two or Three-wheeled Vehicles",
+    "qcvnCode": "P.104b",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm xe hai bánh và ba bánh",
+    "guidanceVi": "Cấm các loại phương tiện hai bánh và ba bánh đi vào.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 38,
+    "enKey": "Speed Bump",
+    "qcvnCode": "W.221b",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đường có gờ giảm tốc",
+    "guidanceVi": "Chú ý gờ giảm tốc gồ lên trên mặt đường.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 39,
+    "enKey": "Speed limit 50km/h",
+    "qcvnCode": "P.127(50km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 50km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 50km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 40,
+    "enKey": "Speed limit 70km/h",
+    "qcvnCode": "P.127(70km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 70km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 70km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 41,
+    "enKey": "Speed limit 80km/h",
+    "qcvnCode": "P.127(80km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 80km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 80km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 42,
+    "enKey": "Level Crossing with Barriers",
+    "qcvnCode": "W.210",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Giao nhau với đường sắt có rào chắn",
+    "guidanceVi": "Phía trước có đường tàu hỏa cắt ngang kèm rào chắn.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 43,
+    "enKey": "No U-Turn for Cars",
+    "qcvnCode": "P.124b",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm ô tô quay đầu xe",
+    "guidanceVi": "Các loại xe ô tô không được phép quay đầu.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 44,
+    "enKey": "No bus",
+    "qcvnCode": "P.107a",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm xe buýt và xe khách",
+    "guidanceVi": "Cấm ô tô khách và xe buýt lưu thông.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 45,
+    "enKey": "No Overtaking",
+    "qcvnCode": "P.125",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm vượt",
+    "guidanceVi": "Cấm các xe cơ giới vượt nhau trên đoạn đường này.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 46,
+    "enKey": "Children Crossing",
+    "qcvnCode": "W.225",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Khu vực trường học / trẻ em qua đường",
+    "guidanceVi": "Có trẻ em thường xuyên băng qua đường.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 47,
+    "enKey": "Pedestrian Crossing",
+    "qcvnCode": "I.423a",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Vạch qua đường dành cho người đi bộ",
+    "guidanceVi": "Vị trí sang đường dành cho người đi bộ.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 48,
+    "enKey": "End of all prohibition",
+    "qcvnCode": "DP.135",
+    "categoryVi": "Biển hết cấm",
+    "titleVi": "Hết tất cả các lệnh cấm",
+    "guidanceVi": "Kết thúc hiệu lực các biển cấm trước đó.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 49,
+    "enKey": "Keep left",
+    "qcvnCode": "R.302a",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Hướng phải đi vòng chướng ngại vật sang trái",
+    "guidanceVi": "Đi vòng sang phía bên trái chướng ngại vật.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 50,
+    "enKey": "Road Work Ahead",
+    "qcvnCode": "W.227",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Công trường đang thi công",
+    "guidanceVi": "Phía trước có rào chắn công trường đang sửa đường.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 51,
+    "enKey": "One way street",
+    "qcvnCode": "I.407a",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Đường một chiều",
+    "guidanceVi": "Đoạn đường chỉ lưu thông theo một chiều.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 52,
+    "enKey": "Turn Left",
+    "qcvnCode": "R.301e",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Các xe chỉ được rẽ trái",
+    "guidanceVi": "Bắt buộc rẽ trái tại khu vực giao cắt.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 53,
+    "enKey": "Turn Right",
+    "qcvnCode": "R.301d",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Các xe chỉ được rẽ phải",
+    "guidanceVi": "Bắt buộc rẽ phải tại khu vực giao cắt.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 54,
+    "enKey": "Green Light",
+    "qcvnCode": "SIGNAL.GREEN",
+    "categoryVi": "Tín hiệu bị chặn an toàn",
+    "titleVi": "Đèn tín hiệu giao thông màu xanh (Đã khóa an toàn)",
+    "guidanceVi": "Ứng dụng từ chối đọc màu đèn tín hiệu giao thông để đảm bảo an toàn tính mạng khi sang đường.",
+    "blockedSafetyClass": true
+  },
+  {
+    "classId": 55,
+    "enKey": "Red Light",
+    "qcvnCode": "SIGNAL.RED",
+    "categoryVi": "Tín hiệu bị chặn an toàn",
+    "titleVi": "Đèn tín hiệu giao thông màu đỏ (Đã khóa an toàn)",
+    "guidanceVi": "Ứng dụng từ chối đọc màu đèn tín hiệu giao thông để đảm bảo an toàn tính mạng khi sang đường.",
+    "blockedSafetyClass": true
+  },
+  {
+    "classId": 56,
+    "enKey": "Roundabout",
+    "qcvnCode": "R.303",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Nơi giao nhau chạy theo vòng xuyến",
+    "guidanceVi": "Nút giao vòng xuyến phía trước.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 57,
+    "enKey": "Speed limit 10km/h",
+    "qcvnCode": "P.127(10km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 10km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 10km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 58,
+    "enKey": "Speed limit 100km/h",
+    "qcvnCode": "P.127(100km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 100km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 100km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 59,
+    "enKey": "Speed limit 110km/h",
+    "qcvnCode": "P.127(110km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 110km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 110km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 60,
+    "enKey": "Speed limit 120km/h",
+    "qcvnCode": "P.127(120km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 120km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 120km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 61,
+    "enKey": "Speed limit 20km/h",
+    "qcvnCode": "P.127(20km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 20km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 20km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 62,
+    "enKey": "Speed limit 30km/h",
+    "qcvnCode": "P.127(30km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 30km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 30km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 63,
+    "enKey": "Speed limit 90km/h",
+    "qcvnCode": "P.127(90km/h)",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Tốc độ tối đa 90km/h",
+    "guidanceVi": "Giới hạn tốc độ tối đa 90km/h.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 64,
+    "enKey": "Stop",
+    "qcvnCode": "P.122",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Dừng lại quan sát",
+    "guidanceVi": "Bắt buộc dừng lại trước vạch dừng.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 65,
+    "enKey": "U-Turn Area",
+    "qcvnCode": "I.409",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Chỗ quay xe",
+    "guidanceVi": "Khu vực cho phép các phương tiện quay đầu.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 66,
+    "enKey": "No Parking on Odd Days",
+    "qcvnCode": "P.131b",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm đỗ xe vào các ngày lẻ",
+    "guidanceVi": "Không được đỗ xe vào các ngày lẻ trong tháng.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 67,
+    "enKey": "No Parking on Even Days",
+    "qcvnCode": "P.131c",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm đỗ xe vào các ngày chẵn",
+    "guidanceVi": "Không được đỗ xe vào các ngày chẵn trong tháng.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 68,
+    "enKey": "Parking",
+    "qcvnCode": "I.408",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Nơi đỗ xe",
+    "guidanceVi": "Khu vực bãi đỗ phương tiện được phép.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 69,
+    "enKey": "Bus Stop",
+    "qcvnCode": "I.434a",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Điểm dừng xe buýt",
+    "guidanceVi": "Trạm đón trả khách xe buýt công cộng.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 70,
+    "enKey": "Hospital",
+    "qcvnCode": "I.426",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Bệnh viện / Cơ sở y tế",
+    "guidanceVi": "Gần bệnh viện, đi nhẹ và giữ trật tự.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 71,
+    "enKey": "No U-Turn and Left Turn for Cars",
+    "qcvnCode": "P.124e",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm ô tô rẽ trái và quay đầu",
+    "guidanceVi": "Xe ô tô không được rẽ trái hoặc quay đầu tại đây.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 72,
+    "enKey": "Accident area",
+    "qcvnCode": "W.244",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đoạn đường hay xảy ra tai nạn",
+    "guidanceVi": "Khu vực giao thông phức tạp, cần hết sức thận trọng.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 73,
+    "enKey": "Dual carriageway",
+    "qcvnCode": "I.407b",
+    "categoryVi": "Biển chỉ dẫn",
+    "titleVi": "Đường đôi có dải phân cách giữa",
+    "guidanceVi": "Bắt đầu đoạn đường đôi có dải phân cách cứng.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 74,
+    "enKey": "No left turn for cars",
+    "qcvnCode": "P.103c",
+    "categoryVi": "Biển cấm",
+    "titleVi": "Cấm ô tô rẽ trái",
+    "guidanceVi": "Xe ô tô không được rẽ sang hướng bên trái.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 75,
+    "enKey": "Steep ascent",
+    "qcvnCode": "W.220",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Dốc lên nguy hiểm",
+    "guidanceVi": "Phía trước có đoạn đường dốc cao đi lên.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 76,
+    "enKey": "Narrow bridge",
+    "qcvnCode": "W.212",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Cầu hẹp",
+    "guidanceVi": "Phía trước là cầu hẹp, chú ý lề cầu.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 77,
+    "enKey": "Uneven road",
+    "qcvnCode": "W.221a",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đường lồi lõm không bằng phẳng",
+    "guidanceVi": "Mặt đường gồ ghề, chú ý bước chân và phương tiện.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 78,
+    "enKey": "End of 50km/h speed limit",
+    "qcvnCode": "DP.134(50)",
+    "categoryVi": "Biển hết cấm",
+    "titleVi": "Hết hạn chế tốc độ tối đa 50 km/h",
+    "guidanceVi": "Kết thúc đoạn giới hạn tốc độ 50 km một giờ.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 79,
+    "enKey": "Residential area",
+    "qcvnCode": "R.420",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Bắt đầu khu đông dân cư",
+    "guidanceVi": "Vào khu vực đô thị đông dân cư và người qua lại.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 80,
+    "enKey": "sparsely populated area",
+    "qcvnCode": "R.421",
+    "categoryVi": "Biển hiệu lệnh",
+    "titleVi": "Hết khu đông dân cư",
+    "guidanceVi": "Ra khỏi khu vực đông dân cư.",
+    "blockedSafetyClass": false
+  },
+  {
+    "classId": 81,
+    "enKey": "Slippery Road",
+    "qcvnCode": "W.222a",
+    "categoryVi": "Biển nguy hiểm",
+    "titleVi": "Đường trơn trượt",
+    "guidanceVi": "Mặt đường dễ trơn trượt, cần cẩn thận.",
+    "blockedSafetyClass": false
+  }
+]

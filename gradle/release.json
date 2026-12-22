@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "repo": "truongan2795/vision-assistant-releases",
+  "revision": "4b2bc59b58c61e39adcc44f0b66b23e04088cab5",
+  "channel": "stable",
+  "catalog": "manifests/app-v1.0.0/catalog.json",
+  "version": "1.0.0",
+  "catalogSeq": 1,
+  "minAppVersionCode": 1,
+  "qnnSdkAbi": "2.51.40",
+  "otaPublicKeyEd25519": "1fa67286d8ce8f2dc8201bba5a92fc76e331b02f8a3b4f4004612aaff6347fbe",
+  "catalogSha256": "4c9c82cab256a91ca65e6d27e9785b53d0d6a74a930b506d8c9924eb0c539f4a",
+  "runtimeMembersSha256": "4b428a7a6813d103a332ab45ef6e476def65535529dfadd33454344b849ef671",
+  "modelPolicySha256": "43c575484b0175d684c52f9b7cff1ff86b12ca197d2d04c25bb0544eb4f7d6d5",
+  "banknote": {
+    "head": "VND_ASCENDING_WITH_OTHER",
+    "detector": [
+      100000,
+      10000,
+      1000,
+      200000,
+      20000,
+      2000,
+      500000,
+      50000,
+      5000
+    ],
+    "classifier": [
+      1000,
+      2000,
+      5000,
+      10000,
+      20000,
+      50000,
+      100000,
+      200000,
+      500000,
+      "NON_VND"
+    ],
+    "sha256": {
+      "htp-v73/classifier.bin": "bf7e73577619645691aab5d6b8a4c65f4d56259677906d271dc260c9dc215595",
+      "htp-v73/detector.bin": "a79a56b0be21f00e5d81d3133eaa780009e4332e9c92793f2e762449719b89e8",
+      "htp-v75/classifier.bin": "37de75c89f94c95b5a34ff00f8741fa6d0f23311872320b6bd65eb7fd9e7aa9c",
+      "htp-v75/detector.bin": "53ef88c3393d4a1306cd2f14dd839d317254a2138a98d49d19034c2075ed3383",
+      "htp-v79/classifier.bin": "2f2beba46d11184bddd4caff0320f6f33b9db2b539da30cc9a2d7edfe47e52d5",
+      "htp-v79/detector.bin": "3e64adfae49a8c8aaf4c7b300a7b3517367af0328feadfab5a2ad63a120adeed",
+      "htp-v81/classifier.bin": "bfdf6801ca55be866a510d54b49233e81be25f7302f663c67ad4a6a90267c20b",
+      "htp-v81/detector.bin": "5fbbbb54769acc76ea055278f63eaa3db4416200fbab656900cb02e66bbf3c59",
+      "portable-ort/classifier.onnx": "e673ee172a12851c1301ae1c0951c2bcf0787f7b77019d33f00d96a2fdd6c9fb",
+      "portable-ort/detector.onnx": "87771aff84d9764c8a05d1f9e2aefa5bf0c0fbe7b4f0e88fddb81cd32d01c654",
+      "qnn-dlc/classifier.dlc": "707f584586b9c52fea5b6da25cef7d55f060600988c0c32d623cf53be61f445d",
+      "qnn-dlc/detector.dlc": "4f1282cda0f50cac7521d49ee1e9e9cc30891f09e55db7e7f20317b80424b0a8"
+    }
+  }
+}

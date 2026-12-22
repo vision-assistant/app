@@ -1,0 +1,1273 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "appVersion": "1.0.0",
+  "modelReleaseVersion": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "releaseTag": "app-v1.0.0",
+  "publishedAt": "2026-12-17T03:20:00Z",
+  "repository": "truongan2795/vision-assistant-releases",
+  "abi": "arm64-v8a",
+  "minPageAlignmentBytes": 16384,
+  "toolchain": {
+    "qairt": "2.51.40",
+    "geniex": "0.10.0",
+    "onnxruntime": "1.32.0",
+    "onnx": "1.23.2",
+    "llamacppCommit": "32da68d",
+    "espeakNgCommit": "ee9fa7c",
+    "androidNdk": "30.0.16248370",
+    "androidPlatform": "android-28"
+  },
+  "runtimePackages": {
+    "espeak-ng-data": {
+      "path": "runtime/espeak-ng-data/v1.0.0/espeak-ng-data.tar.gz",
+      "format": "tar.gz",
+      "sha256": "1a8ad79806af0f2a4ddb7b986249dcb810232935a00bb98e1a9c020a820817a8",
+      "size_bytes": 14735536,
+      "entries": 383,
+      "sample_members": [
+        "espeak-ng-data/ab_dict",
+        "espeak-ng-data/af_dict",
+        "espeak-ng-data/am_dict",
+        "espeak-ng-data/an_dict",
+        "espeak-ng-data/ar_dict",
+        "espeak-ng-data/as_dict"
+      ]
+    },
+    "qairt-2.51.40-dsp-v73": {
+      "path": "runtime/dsp/v1.0.0/v73/qairt-2.51.40-dsp-v73.tar.gz",
+      "format": "tar.gz",
+      "sha256": "01a6bb5c22a7132f66b7af13e05171b54667802d19d0e7409e8df2699da87f1a",
+      "size_bytes": 10371512,
+      "entries": 8,
+      "sample_members": [
+        "dsp/v73/libCalculator_skel.so",
+        "dsp/v73/libQnnHexagonSkel_dspApp.so",
+        "dsp/v73/libQnnHtpNetRunExtensions.so",
+        "dsp/v73/libQnnHtpV73.so",
+        "dsp/v73/libQnnHtpV73Skel.so",
+        "dsp/v73/libQnnNetRunDirectV73Skel.so"
+      ]
+    },
+    "qairt-2.51.40-dsp-v75": {
+      "path": "runtime/dsp/v1.0.0/v75/qairt-2.51.40-dsp-v75.tar.gz",
+      "format": "tar.gz",
+      "sha256": "32885d928569fcc70507064da9a17c708476e6fa4260f491499b4fe6c818a646",
+      "size_bytes": 10388107,
+      "entries": 8,
+      "sample_members": [
+        "dsp/v75/libCalculator_skel.so",
+        "dsp/v75/libQnnHexagonSkel_dspApp.so",
+        "dsp/v75/libQnnHtpNetRunExtensions.so",
+        "dsp/v75/libQnnHtpV75.so",
+        "dsp/v75/libQnnHtpV75Skel.so",
+        "dsp/v75/libQnnNetRunDirectV75Skel.so"
+      ]
+    },
+    "qairt-2.51.40-dsp-v79": {
+      "path": "runtime/dsp/v1.0.0/v79/qairt-2.51.40-dsp-v79.tar.gz",
+      "format": "tar.gz",
+      "sha256": "09e39e21afa570e66351002a649996573225a0b74e76b077e8893385445016a5",
+      "size_bytes": 10527719,
+      "entries": 8,
+      "sample_members": [
+        "dsp/v79/libCalculator_skel.so",
+        "dsp/v79/libQnnHexagonSkel_dspApp.so",
+        "dsp/v79/libQnnHtpNetRunExtensions.so",
+        "dsp/v79/libQnnHtpV79.so",
+        "dsp/v79/libQnnHtpV79Skel.so",
+        "dsp/v79/libQnnNetRunDirectV79Skel.so"
+      ]
+    },
+    "qairt-2.51.40-dsp-v81": {
+      "path": "runtime/dsp/v1.0.0/v81/qairt-2.51.40-dsp-v81.tar.gz",
+      "format": "tar.gz",
+      "sha256": "5546309a144b26a7ba4bf44f05418ea2d16d7371ad103233342dee27d01ff152",
+      "size_bytes": 12213344,
+      "entries": 8,
+      "sample_members": [
+        "dsp/v81/libCalculator_skel.so",
+        "dsp/v81/libQnnHexagonSkel_dspApp.so",
+        "dsp/v81/libQnnHtpNetRunExtensions.so",
+        "dsp/v81/libQnnHtpV81.so",
+        "dsp/v81/libQnnHtpV81Skel.so",
+        "dsp/v81/libQnnNetRunDirectV81Skel.so"
+      ]
+    }
+  },
+  "bundles": {
+    "qwen3vl-4b": {
+      "id": "qwen3vl-4b",
+      "displayName": "Qwen3-VL-4B-Instruct",
+      "task": "vlm",
+      "bundleVersion": "v1.0.0",
+      "fallbackOrder": [
+        "tier1_htp",
+        "tier3_gguf"
+      ],
+      "tiers": {
+        "tier1_htp": {
+          "backend": "geniex_qairt_vlm",
+          "requiredRuntimePackages": [],
+          "sharedFiles": [
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/chat_template.jinja",
+              "size_bytes": 5292,
+              "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/chat_template.json",
+              "size_bytes": 5502,
+              "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/config.json",
+              "size_bytes": 843,
+              "sha256": "57491eefc71b28615c0ae6bbf8b73c9ab1dae5bb55c936879bb71c186d3c2070"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/embedding_weights.raw",
+              "size_bytes": 1555824640,
+              "sha256": "ef223ee4c21e85d8387871bdfc0164979abe34a6d30dcc7b43abbde05904d750"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/generation_config.json",
+              "size_bytes": 269,
+              "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/genie-app-script.txt",
+              "size_bytes": 1864,
+              "sha256": "28979fd7ba7b35e494fe7313e78b791a42e5491eba14eb3e68b442a176d2b529"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/genie_config.json",
+              "size_bytes": 1843,
+              "sha256": "cfcae1bfcf5b8c4b75453f4ad3672de01d0affc96fa57862898e4e7de48f9676"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/img-enc-htp.json",
+              "size_bytes": 915,
+              "sha256": "08fe4b9dd7325a2e44d61c38dfe0fb43aa826fd897030b515d311a520a3461be"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/merges.txt",
+              "size_bytes": 1671839,
+              "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/metadata.json",
+              "size_bytes": 57889,
+              "sha256": "39e15b705c2c894a1f41832b43f1a74a7e3918047cd7fbeeadf8f59313368e8f"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/preprocessor_config.json",
+              "size_bytes": 390,
+              "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_inputs/full_attention_mask.raw",
+              "size_bytes": 4194304,
+              "sha256": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_inputs/pixel_values.raw",
+              "size_bytes": 6291456,
+              "sha256": "2f6fb18bc789dfc1433e0fcb2fb0e83eaff4b5ec53ba6ca203b53bde610c3834"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_inputs/position_ids_cos.raw",
+              "size_bytes": 131072,
+              "sha256": "42b2b90a27956736072a77ac7bf6e1602f9c05b9e4ea64524654540ac23892b8"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_inputs/position_ids_sin.raw",
+              "size_bytes": 131072,
+              "sha256": "a2a6b949512e9234d076fecd242c5717c654c6931c359d826df9f4678098b967"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_inputs/prompt_prefix.txt",
+              "size_bytes": 91,
+              "sha256": "7a9b7c635ab7c1a731033868add6f263c2d07e9c96c2068a07f8c4714b946a4f"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_inputs/prompt_suffix.txt",
+              "size_bytes": 66,
+              "sha256": "97e33531e47dde0df46bad75b1da7473ae632ee4984cabcc1133c2aa7e739335"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_inputs/window_attention_mask.raw",
+              "size_bytes": 4194304,
+              "sha256": "bb9f8df61474d25e71fa00722318cd387396ca1736605e1248821cc0de3d3af8"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/sample_prompt.txt",
+              "size_bytes": 164,
+              "sha256": "459ded6430e279e14c7cd8b3948122cd18d31bc1a05538ffc918a19bba737ede"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/text-encoder.json",
+              "size_bytes": 335,
+              "sha256": "c3aa4abd32290ffacb57ac7ed0e052a2123326c18921d18fb4170d4080ab971f"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/text-generator.json",
+              "size_bytes": 2348,
+              "sha256": "c97b8a7c2a3895ef4ad1608ac62d40fb4f9c8b96ba00d9cad5c0183472fb431d"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/tokenizer.json",
+              "size_bytes": 11422650,
+              "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/tokenizer_config.json",
+              "size_bytes": 6204,
+              "sha256": "1dedf2603bdcc0466c69ae2f125b65f38d12439139336c1cc82381aaf7b8f6d6"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/video_preprocessor_config.json",
+              "size_bytes": 385,
+              "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/shared/vocab.json",
+              "size_bytes": 2776833,
+              "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+            }
+          ],
+          "r2SourceSummaryPresent": true,
+          "variants": {
+            "htp-v73-sm8550": {
+              "device": "Samsung Galaxy S23",
+              "dspArch": "v73",
+              "socModel": 43,
+              "runtimePackage": "qairt-2.51.40-dsp-v73",
+              "files": [
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v73/htp_backend_ext_config.json",
+                  "size_bytes": 217,
+                  "sha256": "fede18164ec186217190ce97a5c0f75f7b2c05013ca22c65aaa7cf0cbb5267f0"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v73/part1_of_4.bin",
+                  "size_bytes": 470315008,
+                  "sha256": "be1b55446f31823256ba3b15faf3def2b5d5fc77c407a959162bd69273f708a4"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v73/part2_of_4.bin",
+                  "size_bytes": 470216704,
+                  "sha256": "1c7768d5f4ce7cfd321fcd6c627fc8e5c237e1593bbac182b42f4c4c4c65a66a"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v73/part3_of_4.bin",
+                  "size_bytes": 470228992,
+                  "sha256": "731eddb60fece786c832da68d3b43e47a6c1de498b5e58c0712bd8af3b155833"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v73/part4_of_4.bin",
+                  "size_bytes": 862937088,
+                  "sha256": "9322da54465d576e77d6f352b53c06de0648261a10d5aa894463164d78ce2193"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v73/vision_encoder.bin",
+                  "size_bytes": 428881240,
+                  "sha256": "6f5d24a1450b5e1b2ab17b1524bd8dc7cdf946b211b654058fd047d7538f5ed4"
+                }
+              ],
+              "qaiHubJobs": {
+                "compile": {
+                  "vision_encoder": "j571lzwn5",
+                  "part1_ar1": "jp46dqo25",
+                  "part1_ar128": "jpx86vj85",
+                  "part2_ar1": "j5m16r275",
+                  "part2_ar128": "jgndm2yjp",
+                  "part3_ar1": "jprm2kqkg",
+                  "part3_ar128": "jp2q9866p",
+                  "part4_ar1": "jpykjew0g",
+                  "part4_ar128": "jp082y705"
+                },
+                "link": {
+                  "vision_encoder": "jprm2kjkg",
+                  "part1_of_4": "jp2q98n6p",
+                  "part2_of_4": "jpykje00g",
+                  "part3_of_4": "jp082q005",
+                  "part4_of_4": "jp8dm9yq5"
+                }
+              }
+            },
+            "htp-v75-sm8650": {
+              "device": "Samsung Galaxy S24",
+              "dspArch": "v75",
+              "socModel": 57,
+              "runtimePackage": "qairt-2.51.40-dsp-v75",
+              "files": [
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v75/htp_backend_ext_config.json",
+                  "size_bytes": 217,
+                  "sha256": "b723e7928ca91dea2acceb3b2ec529bb7c7372df1998b6dadb47e094bea478ef"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v75/part1_of_4.bin",
+                  "size_bytes": 470351872,
+                  "sha256": "e5c2f31a8d0df6e9114e4c9e7791b9640820ed90fbcb2f3eeee5318782e80634"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v75/part2_of_4.bin",
+                  "size_bytes": 470204416,
+                  "sha256": "e0dc7b756bf731a79fadacb224ff33d1301532e78cc138bb1b21f50baea7df54"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v75/part3_of_4.bin",
+                  "size_bytes": 470200320,
+                  "sha256": "33dc8facb22be900ef8a643e744bd51c4ec46585ba67a6d5611d155bbcb7a7b4"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v75/part4_of_4.bin",
+                  "size_bytes": 862900224,
+                  "sha256": "1d48fa1c3adfb530d18cc9f91bb2a2d0bc869c9d08e38a9d3b7132063c174782"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v75/vision_encoder.bin",
+                  "size_bytes": 428885336,
+                  "sha256": "773f2d8dedbf68f844a9b1a6ff16a4e451a4b88414468208498c1fa947bfc98a"
+                }
+              ],
+              "qaiHubJobs": {
+                "compile": {
+                  "vision_encoder": "jp2q988qp",
+                  "part1_ar1": "jpykjeelg",
+                  "part1_ar128": "jp082yyn5",
+                  "part2_ar1": "jp8dmooo5",
+                  "part2_ar128": "jgkwqzzng",
+                  "part3_ar1": "j5qxr88op",
+                  "part3_ar128": "jgl92nzmg",
+                  "part4_ar1": "j569z6jy5",
+                  "part4_ar128": "jp3l1k3np"
+                },
+                "link": {
+                  "vision_encoder": "jgj62x41p",
+                  "part1_of_4": "jpe0w938g",
+                  "part2_of_4": "jgzqjek4g",
+                  "part3_of_4": "j5w03on4p",
+                  "part4_of_4": "jg97yvem5"
+                }
+              }
+            },
+            "htp-v79-sm8750": {
+              "device": "Samsung Galaxy S25",
+              "dspArch": "v79",
+              "socModel": 69,
+              "runtimePackage": "qairt-2.51.40-dsp-v79",
+              "files": [
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v79/htp_backend_ext_config.json",
+                  "size_bytes": 217,
+                  "sha256": "09d3b915c784116f96fa4d612d8c1f2fac0e32952e5eb2f1a8f79bf48a9cda94"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v79/part1_of_4.bin",
+                  "size_bytes": 470585344,
+                  "sha256": "90bed85cc9e4bacaefbb8dde3b4ab8dbf2d8d1a74a8fd9b281e857bf36e4efa4"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v79/part2_of_4.bin",
+                  "size_bytes": 470392832,
+                  "sha256": "8154366c1b2cd099a02c12eaf383eba5e3c509cbb22c2536b76481717020d1a9"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v79/part3_of_4.bin",
+                  "size_bytes": 470388736,
+                  "sha256": "fdbbc7ba6984520e8fe36bc31ef97ce6236c82f72614180e4d8c7492971afcce"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v79/part4_of_4.bin",
+                  "size_bytes": 863174656,
+                  "sha256": "29db6869e414f8ea856a71ac4aa277c70eca492abb89f826f91e94a4782adab2"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v79/vision_encoder.bin",
+                  "size_bytes": 428844376,
+                  "sha256": "1c965e0641612f0d46a81fb1e34b0a01d4678564f3abed6d3f947e94dcead096"
+                }
+              ],
+              "qaiHubJobs": {
+                "compile": {
+                  "vision_encoder": "jgj62xmep",
+                  "part1_ar1": "jpe0w91vg",
+                  "part1_ar128": "jgzqje9xg",
+                  "part2_ar1": "j5w03ovmp",
+                  "part2_ar128": "jg97yv185",
+                  "part3_ar1": "jp1kw0l7g",
+                  "part3_ar128": "jgdyqw9zg",
+                  "part4_ar1": "j5w03ov4p",
+                  "part4_ar128": "jg97yv1m5"
+                },
+                "link": {
+                  "vision_encoder": "jp1kw0xng",
+                  "part1_of_4": "jgdyqwl6g",
+                  "part2_of_4": "j571lz3n5",
+                  "part3_of_4": "jp46dq025",
+                  "part4_of_4": "jpx86v285"
+                }
+              }
+            },
+            "htp-v81-sm8850": {
+              "device": "Samsung Galaxy S26",
+              "dspArch": "v81",
+              "socModel": 87,
+              "runtimePackage": "qairt-2.51.40-dsp-v81",
+              "files": [
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v81/htp_backend_ext_config.json",
+                  "size_bytes": 351,
+                  "sha256": "858108c211c4cbb844dec4531b69ae99ac4645132d540677d17cc19c21e96058"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v81/part1_of_4.bin",
+                  "size_bytes": 471801856,
+                  "sha256": "7e99a5611bf10ed9bbabe240fda2023e3f5c9a0a9799aee63e26bb700bf33317"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v81/part2_of_4.bin",
+                  "size_bytes": 471662592,
+                  "sha256": "0bb42bd0be7bd688455389390bd85d9f76016a970fe948ab2c435eec73468590"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v81/part3_of_4.bin",
+                  "size_bytes": 471662592,
+                  "sha256": "ab832e9c243a41178bf7e0d60b0d8ff0e19783260a4f09cd339fd8ee2feaebd6"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v81/part4_of_4.bin",
+                  "size_bytes": 864665600,
+                  "sha256": "fa55c43d8c0932c2fc166bb2a1c9e06cd28b1663bec44ecc0908fa68fabb565b"
+                },
+                {
+                  "path": "models/qwen3vl-4b/v1.0.0/htp-v81/vision_encoder.bin",
+                  "size_bytes": 429023232,
+                  "sha256": "f5b7e95a99b70f1a496d1bea36d44be7769b86355f39ad0535b9e0dbbd87463e"
+                }
+              ],
+              "qaiHubJobs": {
+                "compile": {
+                  "vision_encoder": "jpvy3zekp",
+                  "part1_ar1": "jgj6xkovp",
+                  "part1_ar128": "jg97v9kw5",
+                  "part2_ar1": "j571zvkv5",
+                  "part2_ar128": "jgnd2rokp",
+                  "part3_ar1": "jgkwzrowg",
+                  "part3_ar128": "j5qx89znp",
+                  "part4_ar1": "jgo7yeoq5",
+                  "part4_ar128": "jpvy3z9kp"
+                },
+                "link": {
+                  "vision_encoder": "j5qx89mnp",
+                  "part1_of_4": "j5w0om73p",
+                  "part2_of_4": "jg97v9mw5",
+                  "part3_of_4": "jg97v9z85",
+                  "part4_of_4": "j5m1rvk95"
+                }
+              }
+            }
+          }
+        },
+        "tier3_gguf": {
+          "backend": "llamacpp_mtmd",
+          "requiredRuntimePackages": [],
+          "sourceRepo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+          "verifiedArchitecture": "qwen3vl",
+          "files": [
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/portable-gguf/mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+              "size_bytes": 453974304,
+              "sha256": "30ba2c7dd3127a4561b6cba9d13d0f711c91bdb38742e2f56d73c8cb596bd06d"
+            },
+            {
+              "path": "models/qwen3vl-4b/v1.0.0/portable-gguf/Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+              "size_bytes": 2497281664,
+              "sha256": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a"
+            }
+          ]
+        }
+      }
+    },
+    "yolo11s-vietnam82": {
+      "id": "yolo11s-vietnam82",
+      "displayName": "YOLO11s Vietnamese Traffic Sign (82 classes)",
+      "task": "sign",
+      "bundleVersion": "v1.0.0",
+      "fallbackOrder": [
+        "tier1_htp",
+        "tier2_qnn_dlc",
+        "tier3_ort_onnx"
+      ],
+      "tiers": {
+        "tier1_htp": {
+          "backend": "qnn_htp_context_binary",
+          "requiredRuntimePackages": [],
+          "variants": {
+            "htp-v73-sm8550": {
+              "dspArch": "v73",
+              "socModel": 43,
+              "runtimePackage": "qairt-2.51.40-dsp-v73",
+              "files": [
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v73/detector.bin",
+                  "size_bytes": 20766720,
+                  "sha256": "d4d7bac6b5df85f76eeca17ed4d36d837e8b7e5b69bedc7c9a9b69ce051259a2"
+                },
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v73/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "21fa837d3b2b40a855fa6db4118ce75b20b31935d396382ec1c524b2bdf868c3"
+                }
+              ],
+              "qaiHubJobs": {
+                "detector": {
+                  "compileJobId": "jp1k0qn7g",
+                  "linkJobId": "jp46qj225",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "detector.bin",
+                  "size_bytes": 20766720,
+                  "sha256": "d4d7bac6b5df85f76eeca17ed4d36d837e8b7e5b69bedc7c9a9b69ce051259a2"
+                }
+              }
+            },
+            "htp-v75-sm8650": {
+              "dspArch": "v75",
+              "socModel": 57,
+              "runtimePackage": "qairt-2.51.40-dsp-v75",
+              "files": [
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v75/detector.bin",
+                  "size_bytes": 20762624,
+                  "sha256": "5deaecac569f18f2b1bfaf56c7dd8400f2b86608ebb9f335799208ff9c8e40f3"
+                },
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v75/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "07b01e19d443d8a31a9cbdbb56a7f4c761c546dc9d791626cca779355d098ae8"
+                }
+              ],
+              "qaiHubJobs": {
+                "detector": {
+                  "compileJobId": "jgdyw7dzg",
+                  "linkJobId": "jp1k0qmng",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "detector.bin",
+                  "size_bytes": 20762624,
+                  "sha256": "5deaecac569f18f2b1bfaf56c7dd8400f2b86608ebb9f335799208ff9c8e40f3"
+                }
+              }
+            },
+            "htp-v79-sm8750": {
+              "dspArch": "v79",
+              "socModel": 69,
+              "runtimePackage": "qairt-2.51.40-dsp-v79",
+              "files": [
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v79/detector.bin",
+                  "size_bytes": 20819968,
+                  "sha256": "60a74598f80131c1267410354374de13acd35e5dab37e5da3c04ce9787687647"
+                },
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v79/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "0e73a55513e783622c5e96b715a237e94749e8396ce12da191032c76c9b05f0e"
+                }
+              ],
+              "qaiHubJobs": {
+                "detector": {
+                  "compileJobId": "j571zve95",
+                  "linkJobId": "jpvy3znrp",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "detector.bin",
+                  "size_bytes": 20819968,
+                  "sha256": "60a74598f80131c1267410354374de13acd35e5dab37e5da3c04ce9787687647"
+                }
+              }
+            },
+            "htp-v81-sm8850": {
+              "dspArch": "v81",
+              "socModel": 87,
+              "runtimePackage": "qairt-2.51.40-dsp-v81",
+              "files": [
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v81/detector.bin",
+                  "size_bytes": 21073920,
+                  "sha256": "785fd8860798e1aab9c78047081b415d39cc60ec1bba74e436b98f72cc0a2413"
+                },
+                {
+                  "path": "models/yolo11s-vietnam82/v1.0.0/htp-v81/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "5ecc2db81ca1d11d88f6338130319a9a90f25945d1f830a2e99a91f4f661cb29"
+                }
+              ],
+              "qaiHubJobs": {
+                "detector": {
+                  "compileJobId": "jp46qjy15",
+                  "linkJobId": "jp1k0qm7g",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "detector.bin",
+                  "size_bytes": 21073920,
+                  "sha256": "785fd8860798e1aab9c78047081b415d39cc60ec1bba74e436b98f72cc0a2413"
+                }
+              }
+            }
+          }
+        },
+        "tier2_qnn_dlc": {
+          "backend": "qnn_dlc",
+          "requiredRuntimePackages": [],
+          "sourceMetadata": {
+            "scope": "sign",
+            "executor": "bin/round2-yolo",
+            "compute_unit": "gpu",
+            "precision": "FLOAT32",
+            "input_shape": [
+              1,
+              3,
+              640,
+              640
+            ],
+            "labels_file": "yolo11s-vietnam82/labels.json",
+            "num_classes": 82,
+            "components": {
+              "detector.dlc": {
+                "runtime": "qnn_dlc",
+                "compute_unit": "gpu",
+                "precision": "FLOAT32",
+                "model_id": "mq8kkjoxj",
+                "compile_job_id": "jgl8ze38p",
+                "s23_model_id": "mnlvv5zj3",
+                "s23_compile_job_id": "jgnqyxxkg",
+                "inference_jobs": {
+                  "s25": "jgnwelxvg",
+                  "s23": "jp2zm0jxp"
+                },
+                "artifact_bytes": 38253776
+              }
+            }
+          },
+          "files": [
+            {
+              "path": "models/yolo11s-vietnam82/v1.0.0/qnn-dlc/detector.dlc",
+              "size_bytes": 38253776,
+              "sha256": "70d73c2805d31444bbec4d2c77172a61e44faf909ade0a5ae315c0b0b56972e7"
+            },
+            {
+              "path": "models/yolo11s-vietnam82/v1.0.0/qnn-dlc/labels.json",
+              "size_bytes": 2421,
+              "sha256": "dd7f196bbb7f2ffda947162636e9f8a065733fe016824667c63c60343311555f"
+            }
+          ]
+        },
+        "tier3_ort_onnx": {
+          "backend": "onnxruntime",
+          "selfContainedSingleFile": true,
+          "requiredRuntimePackages": [],
+          "files": [
+            {
+              "path": "models/yolo11s-vietnam82/v1.0.0/portable-ort/detector.onnx",
+              "size_bytes": 38027765,
+              "sha256": "e4e675fd5c7c2437542761d819e6f9550869eb02cf1e7a9cc2921d5146cbb31e"
+            },
+            {
+              "path": "models/yolo11s-vietnam82/v1.0.0/portable-ort/labels.json",
+              "size_bytes": 2421,
+              "sha256": "dd7f196bbb7f2ffda947162636e9f8a065733fe016824667c63c60343311555f"
+            }
+          ]
+        }
+      }
+    },
+    "moonshine-tiny-vi": {
+      "id": "moonshine-tiny-vi",
+      "displayName": "Moonshine-Tiny-Vi Speech Recognition",
+      "task": "stt",
+      "bundleVersion": "v1.0.0",
+      "fallbackOrder": [
+        "tier1_htp",
+        "tier2_qnn_dlc",
+        "tier3_ort_onnx"
+      ],
+      "tiers": {
+        "tier1_htp": {
+          "backend": "qnn_htp_context_binary",
+          "requiredRuntimePackages": [
+            "espeak-ng-data"
+          ],
+          "variants": {
+            "htp-v73-sm8550": {
+              "dspArch": "v73",
+              "socModel": 43,
+              "runtimePackage": "qairt-2.51.40-dsp-v73",
+              "files": [
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v73/decoder.bin",
+                  "size_bytes": 59461632,
+                  "sha256": "0a7b25237bbe071b17014f77a41ff71dddd56fc6e328979356d49e46940ce2ff"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v73/encoder.bin",
+                  "size_bytes": 13717504,
+                  "sha256": "da9e4a735c5e36b80a6f3e84108847a1d49927d6bc88cad6615a106fcba47b0e"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v73/frontend.bin",
+                  "size_bytes": 8036352,
+                  "sha256": "b250de35f372b1cd627280e8f2fcfb08820b0b70a29820541198f91d38fd3750"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v73/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "21fa837d3b2b40a855fa6db4118ce75b20b31935d396382ec1c524b2bdf868c3"
+                }
+              ],
+              "qaiHubJobs": {
+                "decoder": {
+                  "compileJobId": "jp46qje15",
+                  "linkJobId": "jp1k0qrng",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "decoder.bin",
+                  "size_bytes": 59461632,
+                  "sha256": "0a7b25237bbe071b17014f77a41ff71dddd56fc6e328979356d49e46940ce2ff"
+                },
+                "encoder": {
+                  "compileJobId": "j5w0omymp",
+                  "linkJobId": "jgnd2rdjp",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "encoder.bin",
+                  "size_bytes": 13717504,
+                  "sha256": "da9e4a735c5e36b80a6f3e84108847a1d49927d6bc88cad6615a106fcba47b0e"
+                },
+                "frontend": {
+                  "compileJobId": "j5696qoy5",
+                  "linkJobId": "jgdyw7y6g",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "frontend.bin",
+                  "size_bytes": 8036352,
+                  "sha256": "b250de35f372b1cd627280e8f2fcfb08820b0b70a29820541198f91d38fd3750"
+                }
+              }
+            },
+            "htp-v75-sm8650": {
+              "dspArch": "v75",
+              "socModel": 57,
+              "runtimePackage": "qairt-2.51.40-dsp-v75",
+              "files": [
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v75/decoder.bin",
+                  "size_bytes": 59457536,
+                  "sha256": "40b390ecc69dab7b97b80598d380f981ebfd0ab2cf239010ceb591ee39daf113"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v75/encoder.bin",
+                  "size_bytes": 13713408,
+                  "sha256": "91bf6441d9ccc6c4d84d90005ec96cdc2c559f7312ab7c0aadf15edf351122e1"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v75/frontend.bin",
+                  "size_bytes": 8036352,
+                  "sha256": "db626406270330916a886fa35452b0bb93a00925e201589e2468381bfa117c98"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v75/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "07b01e19d443d8a31a9cbdbb56a7f4c761c546dc9d791626cca779355d098ae8"
+                }
+              ],
+              "qaiHubJobs": {
+                "decoder": {
+                  "compileJobId": "jpx8ve0l5",
+                  "linkJobId": "jgo7yey15",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "decoder.bin",
+                  "size_bytes": 59457536,
+                  "sha256": "40b390ecc69dab7b97b80598d380f981ebfd0ab2cf239010ceb591ee39daf113"
+                },
+                "encoder": {
+                  "compileJobId": "jg97v9o85",
+                  "linkJobId": "jp3lkqymp",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "encoder.bin",
+                  "size_bytes": 13713408,
+                  "sha256": "91bf6441d9ccc6c4d84d90005ec96cdc2c559f7312ab7c0aadf15edf351122e1"
+                },
+                "frontend": {
+                  "compileJobId": "jgo7yedk5",
+                  "linkJobId": "jp46qj625",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "frontend.bin",
+                  "size_bytes": 8036352,
+                  "sha256": "db626406270330916a886fa35452b0bb93a00925e201589e2468381bfa117c98"
+                }
+              }
+            },
+            "htp-v79-sm8750": {
+              "dspArch": "v79",
+              "socModel": 69,
+              "runtimePackage": "qairt-2.51.40-dsp-v79",
+              "files": [
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v79/decoder.bin",
+                  "size_bytes": 59351040,
+                  "sha256": "e371a87e9d2259fb7dcc937b832b7249f987d627d5cd82f2a2406d4be40e35f7"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v79/encoder.bin",
+                  "size_bytes": 13680640,
+                  "sha256": "be245ba9ad70f3a3c3bd7c7db773bcce92c629fdc5746660cc822a9b4836844f"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v79/frontend.bin",
+                  "size_bytes": 8028160,
+                  "sha256": "c2d6f12493c169f9ccc21b8cd446efb8ab1697e71b91383e799cdd4cfef43214"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v79/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "0e73a55513e783622c5e96b715a237e94749e8396ce12da191032c76c9b05f0e"
+                }
+              ],
+              "qaiHubJobs": {
+                "decoder": {
+                  "compileJobId": "j5m1rv995",
+                  "linkJobId": "jpe09498g",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "decoder.bin",
+                  "size_bytes": 59351040,
+                  "sha256": "e371a87e9d2259fb7dcc937b832b7249f987d627d5cd82f2a2406d4be40e35f7"
+                },
+                "encoder": {
+                  "compileJobId": "jp1k0qo7g",
+                  "linkJobId": "jpykev90g",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "encoder.bin",
+                  "size_bytes": 13680640,
+                  "sha256": "be245ba9ad70f3a3c3bd7c7db773bcce92c629fdc5746660cc822a9b4836844f"
+                },
+                "frontend": {
+                  "compileJobId": "jpvy3z2rp",
+                  "linkJobId": "jpx8ve885",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "frontend.bin",
+                  "size_bytes": 8028160,
+                  "sha256": "c2d6f12493c169f9ccc21b8cd446efb8ab1697e71b91383e799cdd4cfef43214"
+                }
+              }
+            },
+            "htp-v81-sm8850": {
+              "dspArch": "v81",
+              "socModel": 87,
+              "runtimePackage": "qairt-2.51.40-dsp-v81",
+              "files": [
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v81/decoder.bin",
+                  "size_bytes": 59518976,
+                  "sha256": "71666fd736ef969c665f4931659ce2dec9a3472b33adf702214b46bd45e96fd5"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v81/encoder.bin",
+                  "size_bytes": 13709312,
+                  "sha256": "d01b5e7c045bc8568c746d999c9e85a49b30c01be9afa1a9e75b2c06d20dfa0c"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v81/frontend.bin",
+                  "size_bytes": 8019968,
+                  "sha256": "8caa265b37fe87b583337a87657b286031a01d7d2d065a93e0a3df669f4e6b67"
+                },
+                {
+                  "path": "models/moonshine-tiny-vi/v1.0.0/htp-v81/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "5ecc2db81ca1d11d88f6338130319a9a90f25945d1f830a2e99a91f4f661cb29"
+                }
+              ],
+              "qaiHubJobs": {
+                "decoder": {
+                  "compileJobId": "jgnd2r1qp",
+                  "linkJobId": "jpx8vew85",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "decoder.bin",
+                  "size_bytes": 59518976,
+                  "sha256": "71666fd736ef969c665f4931659ce2dec9a3472b33adf702214b46bd45e96fd5"
+                },
+                "encoder": {
+                  "compileJobId": "jgdyw76zg",
+                  "linkJobId": "j5qx898ep",
+                  "compileOptions": "--target_runtime qnn_dlc --truncate_64bit_io --truncate_64bit_tensors",
+                  "file": "encoder.bin",
+                  "size_bytes": 13709312,
+                  "sha256": "d01b5e7c045bc8568c746d999c9e85a49b30c01be9afa1a9e75b2c06d20dfa0c"
+                },
+                "frontend": {
+                  "compileJobId": "jpe0946vg",
+                  "linkJobId": "j5m1rv175",
+                  "compileOptions": "--target_runtime qnn_dlc",
+                  "file": "frontend.bin",
+                  "size_bytes": 8019968,
+                  "sha256": "8caa265b37fe87b583337a87657b286031a01d7d2d065a93e0a3df669f4e6b67"
+                }
+              }
+            }
+          }
+        },
+        "tier2_qnn_dlc": {
+          "backend": "qnn_dlc",
+          "requiredRuntimePackages": [],
+          "sourceMetadata": {
+            "fixed_audio_samples": 162240,
+            "enc_frames": 421,
+            "max_seq_len": 133,
+            "input_dtype": "int32",
+            "components": {
+              "frontend.dlc": "cpu_dlc",
+              "encoder.dlc": "gpu_float32_421",
+              "decoder.dlc": "gpu_float32_133"
+            }
+          },
+          "files": [
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/qnn-dlc/decoder.dlc",
+              "size_bytes": 116284384,
+              "sha256": "f325fd6cf4b61041e8f6fa01e5fa6803110d8732d47f40ea5f090b4160ada0cf"
+            },
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/qnn-dlc/encoder.dlc",
+              "size_bytes": 24527408,
+              "sha256": "f803496a0ece30d7e7280dee132af79f47951d71e98243c92e9dd3794687834c"
+            },
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/qnn-dlc/frontend.dlc",
+              "size_bytes": 12648648,
+              "sha256": "4ab98b8fe38e0615136e8803b40eae634f482912b5f73d8a673038843c487dd4"
+            },
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/qnn-dlc/tokenizer.json",
+              "size_bytes": 3761751,
+              "sha256": "ad3a2ceb0e84e4da57451d86fa337f8116dcff5f5d106434f8aa0b0de89718b9"
+            }
+          ]
+        },
+        "tier3_ort_onnx": {
+          "backend": "onnxruntime",
+          "selfContainedSingleFile": true,
+          "requiredRuntimePackages": [],
+          "files": [
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/portable-ort/decoder.onnx",
+              "size_bytes": 123199788,
+              "sha256": "c569faf5be88f3edf594a087ba176df5df1035ba76fb9247d1e636804e9c0544"
+            },
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/portable-ort/encoder.onnx",
+              "size_bytes": 35023557,
+              "sha256": "6353a482db5dba66658a7147c185ca3cd36d043340b5ea0d8e9450348de825dc"
+            },
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/portable-ort/frontend.onnx",
+              "size_bytes": 6793511,
+              "sha256": "fe4f68ad2b7f5da580d0dfb166cd68745401af0ca419601ff85d1f7f54ff59de"
+            },
+            {
+              "path": "models/moonshine-tiny-vi/v1.0.0/portable-ort/tokenizer.json",
+              "size_bytes": 3761751,
+              "sha256": "ad3a2ceb0e84e4da57451d86fa337f8116dcff5f5d106434f8aa0b0de89718b9"
+            }
+          ]
+        }
+      }
+    },
+    "piper-vie": {
+      "id": "piper-vie",
+      "displayName": "Piper Vietnamese VITS Speech Synthesis",
+      "task": "tts",
+      "bundleVersion": "v1.0.0",
+      "fallbackOrder": [
+        "tier1_htp",
+        "tier2_qnn_dlc",
+        "tier3_ort_onnx"
+      ],
+      "tiers": {
+        "tier3_ort_onnx": {
+          "backend": "onnxruntime",
+          "selfContainedSingleFile": true,
+          "requiredRuntimePackages": [],
+          "files": [
+            {
+              "path": "models/piper-vie/v1.0.0/portable-ort/piper_onnx_native.onnx",
+              "size_bytes": 63201274,
+              "sha256": "857bf4063b8bc129b49ddada5bacbdb03b9b4d23a3b81aa11233b5a8b883b326"
+            },
+            {
+              "path": "models/piper-vie/v1.0.0/portable-ort/voice_config.json",
+              "size_bytes": 4863,
+              "sha256": "6eb1f713d9db4df1503e9a315935dcfd88e7667c70545a228ce90c2ba74a1a5c"
+            }
+          ],
+          "smokeTest": {
+            "batchLocked": 1,
+            "inputShape": [
+              1,
+              "phonemes"
+            ],
+            "sampleRateHz": 22050,
+            "wavBytes": 72748
+          }
+        }
+      }
+    },
+    "yoloe-11s": {
+      "id": "yoloe-11s",
+      "displayName": "YOLOE-11s Object Detector (Objects365 365)",
+      "task": "object",
+      "bundleVersion": "v1.0.0",
+      "fallbackOrder": [
+        "tier1_htp",
+        "tier2_qnn_dlc",
+        "tier3_ort_onnx"
+      ],
+      "tiers": {
+        "tier1_htp": {
+          "backend": "qnn_htp_context_binary",
+          "requiredRuntimePackages": [],
+          "variants": {
+            "htp-v73-sm8550": {
+              "dspArch": "v73",
+              "socModel": 43,
+              "runtimePackage": "qairt-2.51.40-dsp-v73",
+              "files": [
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v73/detector.bin",
+                  "size_bytes": 21049344,
+                  "sha256": "7a07c23597b1c80c26152fd108c2e411f678a95b839ae480c41f2ec469ff3d5e"
+                },
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v73/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "21fa837d3b2b40a855fa6db4118ce75b20b31935d396382ec1c524b2bdf868c3"
+                }
+              ]
+            },
+            "htp-v75-sm8650": {
+              "dspArch": "v75",
+              "socModel": 57,
+              "runtimePackage": "qairt-2.51.40-dsp-v75",
+              "files": [
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v75/detector.bin",
+                  "size_bytes": 21049344,
+                  "sha256": "ec40d3fceb4d0ba4aab992d4f136ac60c87ba7df2722e53f0143c1f9d6cbc1ed"
+                },
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v75/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "07b01e19d443d8a31a9cbdbb56a7f4c761c546dc9d791626cca779355d098ae8"
+                }
+              ]
+            },
+            "htp-v79-sm8750": {
+              "dspArch": "v79",
+              "socModel": 69,
+              "runtimePackage": "qairt-2.51.40-dsp-v79",
+              "files": [
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v79/detector.bin",
+                  "size_bytes": 21094400,
+                  "sha256": "2b261bd2b58faa7314443363ebd293bd5e1e19b72a9cc1db0b6b31e6ba6fbd57"
+                },
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v79/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "0e73a55513e783622c5e96b715a237e94749e8396ce12da191032c76c9b05f0e"
+                }
+              ]
+            },
+            "htp-v81-sm8850": {
+              "dspArch": "v81",
+              "socModel": 87,
+              "runtimePackage": "qairt-2.51.40-dsp-v81",
+              "files": [
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v81/detector.bin",
+                  "size_bytes": 21434368,
+                  "sha256": "09628ddf8860313be773015cfd77078ed048d265da0cd5634accebef24e27851"
+                },
+                {
+                  "path": "models/yoloe-11s/v1.0.0/htp-v81/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "5ecc2db81ca1d11d88f6338130319a9a90f25945d1f830a2e99a91f4f661cb29"
+                }
+              ]
+            }
+          }
+        },
+        "tier2_qnn_dlc": {
+          "backend": "qnn_dlc",
+          "requiredRuntimePackages": [],
+          "files": [
+            {
+              "path": "models/yoloe-11s/v1.0.0/qnn-dlc/detector.dlc",
+              "size_bytes": 39769360,
+              "sha256": "b5e28ffd0053a4ab7d35c0d8832c5d5531857545593dd8a9d324b15e39b1ccb1"
+            }
+          ]
+        },
+        "tier3_ort_onnx": {
+          "backend": "onnxruntime",
+          "selfContainedSingleFile": true,
+          "requiredRuntimePackages": [],
+          "files": [
+            {
+              "path": "models/yoloe-11s/v1.0.0/portable-ort/detector.onnx",
+              "size_bytes": 19831795,
+              "sha256": "f1de7c21a71bfaa58890053ebd928dd783cc2abf163647e4fcf0026101c57145"
+            }
+          ]
+        }
+      }
+    },
+    "vnd-banknote-fusion": {
+      "id": "vnd-banknote-fusion",
+      "displayName": "VND Banknote Fusion R3 (Det_R4.1 + Cls_R3_10c)",
+      "task": "currency",
+      "bundleVersion": "v1.0.0",
+      "fallbackOrder": [
+        "tier1_htp",
+        "tier2_qnn_dlc",
+        "tier3_ort_onnx"
+      ],
+      "tiers": {
+        "tier1_htp": {
+          "backend": "qnn_htp_context_binary",
+          "requiredRuntimePackages": [],
+          "variants": {
+            "htp-v73-sm8550": {
+              "dspArch": "v73",
+              "socModel": 43,
+              "runtimePackage": "qairt-2.51.40-dsp-v73",
+              "files": [
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v73/classifier.bin",
+                  "size_bytes": 6365184,
+                  "sha256": "bf7e73577619645691aab5d6b8a4c65f4d56259677906d271dc260c9dc215595"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v73/detector.bin",
+                  "size_bytes": 23863296,
+                  "sha256": "a79a56b0be21f00e5d81d3133eaa780009e4332e9c92793f2e762449719b89e8"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v73/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "21fa837d3b2b40a855fa6db4118ce75b20b31935d396382ec1c524b2bdf868c3"
+                }
+              ]
+            },
+            "htp-v75-sm8650": {
+              "dspArch": "v75",
+              "socModel": 57,
+              "runtimePackage": "qairt-2.51.40-dsp-v75",
+              "files": [
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v75/classifier.bin",
+                  "size_bytes": 6365184,
+                  "sha256": "37de75c89f94c95b5a34ff00f8741fa6d0f23311872320b6bd65eb7fd9e7aa9c"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v75/detector.bin",
+                  "size_bytes": 23855104,
+                  "sha256": "53ef88c3393d4a1306cd2f14dd839d317254a2138a98d49d19034c2075ed3383"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v75/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "07b01e19d443d8a31a9cbdbb56a7f4c761c546dc9d791626cca779355d098ae8"
+                }
+              ]
+            },
+            "htp-v79-sm8750": {
+              "dspArch": "v79",
+              "socModel": 69,
+              "runtimePackage": "qairt-2.51.40-dsp-v79",
+              "files": [
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v79/classifier.bin",
+                  "size_bytes": 6381568,
+                  "sha256": "2f2beba46d11184bddd4caff0320f6f33b9db2b539da30cc9a2d7edfe47e52d5"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v79/detector.bin",
+                  "size_bytes": 23883776,
+                  "sha256": "3e64adfae49a8c8aaf4c7b300a7b3517367af0328feadfab5a2ad63a120adeed"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v79/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "0e73a55513e783622c5e96b715a237e94749e8396ce12da191032c76c9b05f0e"
+                }
+              ]
+            },
+            "htp-v81-sm8850": {
+              "dspArch": "v81",
+              "socModel": 87,
+              "runtimePackage": "qairt-2.51.40-dsp-v81",
+              "files": [
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v81/classifier.bin",
+                  "size_bytes": 6381568,
+                  "sha256": "bfdf6801ca55be866a510d54b49233e81be25f7302f663c67ad4a6a90267c20b"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v81/detector.bin",
+                  "size_bytes": 24150016,
+                  "sha256": "5fbbbb54769acc76ea055278f63eaa3db4416200fbab656900cb02e66bbf3c59"
+                },
+                {
+                  "path": "models/vnd-banknote-fusion/v1.0.0/htp-v81/htp_backend_ext_config.json",
+                  "size_bytes": 254,
+                  "sha256": "5ecc2db81ca1d11d88f6338130319a9a90f25945d1f830a2e99a91f4f661cb29"
+                }
+              ]
+            }
+          }
+        },
+        "tier2_qnn_dlc": {
+          "backend": "qnn_dlc",
+          "requiredRuntimePackages": [],
+          "files": [
+            {
+              "path": "models/vnd-banknote-fusion/v1.0.0/qnn-dlc/classifier.dlc",
+              "size_bytes": 9313528,
+              "sha256": "707f584586b9c52fea5b6da25cef7d55f060600988c0c32d623cf53be61f445d"
+            },
+            {
+              "path": "models/vnd-banknote-fusion/v1.0.0/qnn-dlc/detector.dlc",
+              "size_bytes": 22537088,
+              "sha256": "4f1282cda0f50cac7521d49ee1e9e9cc30891f09e55db7e7f20317b80424b0a8"
+            }
+          ]
+        },
+        "tier3_ort_onnx": {
+          "backend": "onnxruntime",
+          "selfContainedSingleFile": true,
+          "requiredRuntimePackages": [],
+          "files": [
+            {
+              "path": "models/vnd-banknote-fusion/v1.0.0/portable-ort/classifier.onnx",
+              "size_bytes": 9109080,
+              "sha256": "e673ee172a12851c1301ae1c0951c2bcf0787f7b77019d33f00d96a2fdd6c9fb"
+            },
+            {
+              "path": "models/vnd-banknote-fusion/v1.0.0/portable-ort/detector.onnx",
+              "size_bytes": 22382252,
+              "sha256": "87771aff84d9764c8a05d1f9e2aefa5bf0c0fbe7b4f0e88fddb81cd32d01c654"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

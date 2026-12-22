@@ -1,0 +1,1672 @@
+{
+  "1a8ad79806af0f2a4ddb7b986249dcb810232935a00bb98e1a9c020a820817a8": {
+    "espeak-ng-data/ab_dict": {
+      "bytes": 2774,
+      "sha256": "a1136aa1b156fdc3e5bf2f55f468bfd68e4f6a577930bf0506fb5c016028145e"
+    },
+    "espeak-ng-data/af_dict": {
+      "bytes": 135936,
+      "sha256": "73694866724790b0e65fccd9e2b3c9c6b7395a6e020ccd7c87e8c696e939a6ce"
+    },
+    "espeak-ng-data/am_dict": {
+      "bytes": 85123,
+      "sha256": "3ee7a8c035db3bfbde0ccbf9639c4d0b3a842601840de2c74f492966444da542"
+    },
+    "espeak-ng-data/an_dict": {
+      "bytes": 6691,
+      "sha256": "6cf38cedb6693aade49e5a5d27a3c92516a5335125bf85fcae58282e66fb82fd"
+    },
+    "espeak-ng-data/ar_dict": {
+      "bytes": 499517,
+      "sha256": "7c0477b806afb0c7ffbf4e67047da516f5b6642530fe370a2d01f1599833be81"
+    },
+    "espeak-ng-data/as_dict": {
+      "bytes": 111885,
+      "sha256": "3f42acaa08204d9718feac0b03ba7c09e8561f0e6646aa9ed50c1ee828d62414"
+    },
+    "espeak-ng-data/az_dict": {
+      "bytes": 59558,
+      "sha256": "d567a332a7a6968bb3083af7674b66f1c54634095d30420354bc8eed1bc7cd70"
+    },
+    "espeak-ng-data/ba_dict": {
+      "bytes": 79428,
+      "sha256": "0aecf863fb4b4a38d8d6904debcc28a0aee84d9c5afa497f70db992ac5493f2e"
+    },
+    "espeak-ng-data/be_dict": {
+      "bytes": 84604,
+      "sha256": "c50496ad3027ee648f65710aa91fc525b34624f4d7600051fe8caa7a22da8c85"
+    },
+    "espeak-ng-data/bg_dict": {
+      "bytes": 112786,
+      "sha256": "8e19e5525d8b3036d9c193ea2f218e7ecc69ce9a5c806ad8c5e2981dccc1d48b"
+    },
+    "espeak-ng-data/bn_dict": {
+      "bytes": 121367,
+      "sha256": "6b544d7cb9f0d8fa61f0d0caa53b3cc483f9722d0d3a5559661e9c1873f894e1"
+    },
+    "espeak-ng-data/bpy_dict": {
+      "bytes": 5226,
+      "sha256": "6a752c17d300b09eaa6f0768050b62e94420cc2a7b2f1cd2c27f41217014330d"
+    },
+    "espeak-ng-data/bs_dict": {
+      "bytes": 62816,
+      "sha256": "a4314f7dfb1641ee6e8a632f5b5de773e4629fc24dc42f3e010ec7352c05a291"
+    },
+    "espeak-ng-data/ca_dict": {
+      "bytes": 326585,
+      "sha256": "5027a93cfc0a3d20810388d26588973f1be37e1562255316611d384f1869d457"
+    },
+    "espeak-ng-data/chr_dict": {
+      "bytes": 83411,
+      "sha256": "36ef740e8343f9a5dc578f41e82d884ddf49554bb2630c01d2ff0381c731b164"
+    },
+    "espeak-ng-data/cmn_dict": {
+      "bytes": 1578875,
+      "sha256": "726aeed170a6ca641b1ff27a1617859efd8ee3138c312b121a6af5e9c04fff91"
+    },
+    "espeak-ng-data/crh_dict": {
+      "bytes": 9156,
+      "sha256": "a3533ac5629373d170c15081c98899707541db84ba3e380a23a8420dfac35001"
+    },
+    "espeak-ng-data/cs_dict": {
+      "bytes": 66745,
+      "sha256": "330e302e4083b08db93aba2bd0f27000c0bdc9c264fc762460e2fd090a629102"
+    },
+    "espeak-ng-data/cv_dict": {
+      "bytes": 78400,
+      "sha256": "6efe5dfead1a27b5b2f856473d2608dc7df0ca6c75032f27f2db358d16483d1c"
+    },
+    "espeak-ng-data/cy_dict": {
+      "bytes": 58464,
+      "sha256": "989f56db2e632f8f9b0e18af97cd2f660889c9def2b30b8f7b082836b6fe31fd"
+    },
+    "espeak-ng-data/da_dict": {
+      "bytes": 259823,
+      "sha256": "fb2ebb964ef7350535d48e589ca447722f59396894e529fa19b7da9e95683cc1"
+    },
+    "espeak-ng-data/de_dict": {
+      "bytes": 85478,
+      "sha256": "a2db14c26049055916a60ded5016fde41b0b5807b0156cae0c34dcf0aee4fc90"
+    },
+    "espeak-ng-data/el_dict": {
+      "bytes": 99713,
+      "sha256": "9c021b4d2b52cf83ded465880cbe2c43af41c9a3ca1b1b680eef19e392294bbc"
+    },
+    "espeak-ng-data/en_dict": {
+      "bytes": 182212,
+      "sha256": "cee3f86e8610c6d243d87be27d6fd45e97a9b426fbf5b02c7413f6017921b120"
+    },
+    "espeak-ng-data/eo_dict": {
+      "bytes": 4666,
+      "sha256": "849f061abddd5388bac112b32e6f7bf747e15e1b3ae53fe91079381effff4cc9"
+    },
+    "espeak-ng-data/es_dict": {
+      "bytes": 66801,
+      "sha256": "0401269205dc9d6a1fc678bc05622f3cf4494891cac99103d400fd211bb0bbca"
+    },
+    "espeak-ng-data/et_dict": {
+      "bytes": 58957,
+      "sha256": "c96d8de59da2e32c91b3632ef0da6b6a3f510ecf51997d3a69bc98a62f02185c"
+    },
+    "espeak-ng-data/eu_dict": {
+      "bytes": 65637,
+      "sha256": "89893da689b91f6d4de31245c7c996124d74ed5f3f60682ec9766ba3d35b3624"
+    },
+    "espeak-ng-data/fa_dict": {
+      "bytes": 357094,
+      "sha256": "5e9830a37191dc958767407a8e515dbde9901710033a012a7b2336136855e4ac"
+    },
+    "espeak-ng-data/fi_dict": {
+      "bytes": 59694,
+      "sha256": "1c57a8dd91d1e4e4f525f1f6a66fd59d414234e6bff71bb12023d2a7b4a1423a"
+    },
+    "espeak-ng-data/fo_dict": {
+      "bytes": 5715836,
+      "sha256": "395a8bf57695aa905f5234dec0042d8eb65924d6a3ae6a818a3daeafe4296769"
+    },
+    "espeak-ng-data/fr_dict": {
+      "bytes": 80907,
+      "sha256": "fad092d77d8f6b3495d76eccdf1f03e75f6fe82f91d4015bd7274f52c7311208"
+    },
+    "espeak-ng-data/ga_dict": {
+      "bytes": 69265,
+      "sha256": "43bc3c5edede28f459a36aad5003beccd7d539ae75c15f8474ce277064571faa"
+    },
+    "espeak-ng-data/gd_dict": {
+      "bytes": 66079,
+      "sha256": "f1fbc420543706cbcf7dd4d92cfcc2371430b637a90a8e11ba46f7c2b09f6b56"
+    },
+    "espeak-ng-data/gn_dict": {
+      "bytes": 3248,
+      "sha256": "7640df272b192a68ba401294bf9197ab46d0b141da7a358ad1986e7f77e7f29a"
+    },
+    "espeak-ng-data/grc_dict": {
+      "bytes": 3433,
+      "sha256": "488779493993d221b09e713e104a221ac1bb35765f826acc26d3d3c1aa3a35ed"
+    },
+    "espeak-ng-data/gu_dict": {
+      "bytes": 113732,
+      "sha256": "76200f5df53bd477804c1270d43c5fc640a44dc71c23a45c7d7142ab455b9ae7"
+    },
+    "espeak-ng-data/hak_dict": {
+      "bytes": 3335,
+      "sha256": "e3075c7d281f95a2ce2264c01edbd09e962cb3ed29400766c5d2116a08a185c8"
+    },
+    "espeak-ng-data/haw_dict": {
+      "bytes": 2443,
+      "sha256": "2b4e77b61cadfc5ee622aa8b1d23941e36101d9bdbf8d809e0fa1b442d2c3f74"
+    },
+    "espeak-ng-data/he_dict": {
+      "bytes": 75129,
+      "sha256": "b8edfb57611cc6dc00704ce03e1b1c08afe707d646475d7a789b3696c3280eaa"
+    },
+    "espeak-ng-data/hi_dict": {
+      "bytes": 123275,
+      "sha256": "7a91e0617e21bc2abe0f1e85efee9ce53d8ed814b325d8eaad72c401db32b4b8"
+    },
+    "espeak-ng-data/hr_dict": {
+      "bytes": 65772,
+      "sha256": "dae7877b214381876e7534390d65696f541ff40f689a32adfd404767b573129b"
+    },
+    "espeak-ng-data/ht_dict": {
+      "bytes": 1803,
+      "sha256": "d577219d15c29396db254aed958358456ec1501cdf62cb4ca5413752f2ee7cc1"
+    },
+    "espeak-ng-data/hu_dict": {
+      "bytes": 209086,
+      "sha256": "7cea3b54d808d3bb6320c5e260661a85fd9d564d76cbf1208bec0eb0dcad8449"
+    },
+    "espeak-ng-data/hy_dict": {
+      "bytes": 84283,
+      "sha256": "1746cee6d480302671a96fea0cd16b9140f3e1d0982bb52278053cfffd5ca1e4"
+    },
+    "espeak-ng-data/ia_dict": {
+      "bytes": 339288,
+      "sha256": "36a07c8a089b00e05b18bcf115bd388a6a99fc9c3bba34f4aacd229e44291053"
+    },
+    "espeak-ng-data/id_dict": {
+      "bytes": 59029,
+      "sha256": "fe090eaa5f5ede580f6ba25fe407db77d7ee7dd6986959cb61b4caae907abcea"
+    },
+    "espeak-ng-data/intonations": {
+      "bytes": 2584,
+      "sha256": "c4ff28c76c30cf7d9f07643e08ec39e68769ef648098269b5c0ab7731218e219"
+    },
+    "espeak-ng-data/io_dict": {
+      "bytes": 2165,
+      "sha256": "0d9d6995fead1ccdd5512f7909ec8f9efc8ccc97f5c9d23ecae6b3ba77ffadbf"
+    },
+    "espeak-ng-data/is_dict": {
+      "bytes": 60366,
+      "sha256": "eab0e3134f4b86a13c3176846e16e07cf67ce44832c3580bbefa65a666196ef0"
+    },
+    "espeak-ng-data/it_dict": {
+      "bytes": 171296,
+      "sha256": "4ae3e12d026cd1006124b4da6ce5bc7452288aefcee6f9ec0ec7145661a98ee4"
+    },
+    "espeak-ng-data/ja_dict": {
+      "bytes": 62740,
+      "sha256": "ecf5aa328a4e054f41eb7290dcdea5a2b97cc0cddb025241ac6ab9260e6b4054"
+    },
+    "espeak-ng-data/jbo_dict": {
+      "bytes": 2243,
+      "sha256": "71298417de1e5fd07df275270a5d47ca8820cb8c9f5dc2156c070b7a3ae7999c"
+    },
+    "espeak-ng-data/ka_dict": {
+      "bytes": 124240,
+      "sha256": "b40c9e2eea2a61be206c61fe3720b2ce769cf3050b29da24410f3d01eda45420"
+    },
+    "espeak-ng-data/kaa_dict": {
+      "bytes": 1833,
+      "sha256": "1ae05ff156dfc53a5c811599e57b5237d81ce93ec571e5360d7da9f85d9ed4ce"
+    },
+    "espeak-ng-data/kk_dict": {
+      "bytes": 82761,
+      "sha256": "848232d5d6dbaee187986669ac37869b54aad58149892eb5645ae18bfa9540af"
+    },
+    "espeak-ng-data/kl_dict": {
+      "bytes": 27711,
+      "sha256": "eb32727c95f3088bd77bec1c3c5620fdf18b75426d78ef9678d9c47812ed406f"
+    },
+    "espeak-ng-data/kn_dict": {
+      "bytes": 119676,
+      "sha256": "8f50f566ecd34b1ba2b1051735a374c4930e8bce962c987713a136ba66377f02"
+    },
+    "espeak-ng-data/ko_dict": {
+      "bytes": 64455,
+      "sha256": "d5c9aec69243f5ecf6017a277770f7407a0632ee5ca928ba3d42882da4c417db"
+    },
+    "espeak-ng-data/kok_dict": {
+      "bytes": 109050,
+      "sha256": "d53fe4afdc57d608a6d8d08f1c0746f26d1cd1bf2ecd2a63fb7602de44c9e4da"
+    },
+    "espeak-ng-data/ku_dict": {
+      "bytes": 9717,
+      "sha256": "27cfea744b9a015f8da87ca92f2bf96fcefb0e2281c664c3907d5bb43649bece"
+    },
+    "espeak-ng-data/ky_dict": {
+      "bytes": 90305,
+      "sha256": "aaaa6df91797c2b036ea3082968de6a08a6d650860ac04e0bddfb5d64cfa064e"
+    },
+    "espeak-ng-data/la_dict": {
+      "bytes": 3806,
+      "sha256": "17818dd567936fde032404fbbd6177844b9f5fc5a915480f567272147936f917"
+    },
+    "espeak-ng-data/lang/aav/vi": {
+      "bytes": 119,
+      "sha256": "31e57d9d0b752dda459017bffaea744f0bce49a145df73906440bb54d1cdb33f"
+    },
+    "espeak-ng-data/lang/aav/vi-VN-x-central": {
+      "bytes": 152,
+      "sha256": "d20cf9689a590a2b19615a7cc46d659b91d21d21f02ca08115e063678238323d"
+    },
+    "espeak-ng-data/lang/aav/vi-VN-x-south": {
+      "bytes": 151,
+      "sha256": "e293b7dea466e63fa47c4b050ee5985b8f7b446717be1e41fe1156dd6bc28b91"
+    },
+    "espeak-ng-data/lang/art/eo": {
+      "bytes": 45,
+      "sha256": "d1f3ccfdc712fa2b44d56e792e2ee8cb60d405f78dd7bbca838bfa1d11463e83"
+    },
+    "espeak-ng-data/lang/art/ia": {
+      "bytes": 31,
+      "sha256": "4442652aa752de75ad14f90dd67ea6deaa5f91dc78b88aa9c45aae084130d00a"
+    },
+    "espeak-ng-data/lang/art/io": {
+      "bytes": 55,
+      "sha256": "077aa834f2226a6b350d4131855fdad81110c51b8b2a7d334c4cdd99d3b503d7"
+    },
+    "espeak-ng-data/lang/art/jbo": {
+      "bytes": 73,
+      "sha256": "a0b03a8b07c2644337542313b1cc5175ab152c4b096b47a7d5e99ae43c21f86c"
+    },
+    "espeak-ng-data/lang/art/lfn": {
+      "bytes": 135,
+      "sha256": "394874fd9022e37cdc307c3386e81f1c0c133a8e9c5fdff74888b519f2c6d648"
+    },
+    "espeak-ng-data/lang/art/piqd": {
+      "bytes": 61,
+      "sha256": "444881cbc08b04329125de73ab9aeed73f6245f66575582bcf4266b5b3eedc17"
+    },
+    "espeak-ng-data/lang/art/py": {
+      "bytes": 147,
+      "sha256": "0c948b9e24cbabd6fdc42cec9aa6f9755bd37d82f947f4f8c5d1f42211597737"
+    },
+    "espeak-ng-data/lang/art/qdb": {
+      "bytes": 63,
+      "sha256": "464968d51a0349a962c2287b35b09478700427e830bd91bee757eaecd4fe746e"
+    },
+    "espeak-ng-data/lang/art/qya": {
+      "bytes": 177,
+      "sha256": "ed4fb04db62653345b43f094321c43a91a5a6b30e157732c2c71d7644d4cc0ff"
+    },
+    "espeak-ng-data/lang/art/sjn": {
+      "bytes": 179,
+      "sha256": "8cab7a9226558d00b825b4f1e85a383cf8fbc5470e314ee874a1897524cbff27"
+    },
+    "espeak-ng-data/lang/art/xex": {
+      "bytes": 113,
+      "sha256": "018cb758d27744f03611dd3f8a0e6c9985e917984bf6373633134bb5291e4d43"
+    },
+    "espeak-ng-data/lang/azc/nci": {
+      "bytes": 120,
+      "sha256": "076f4e4b8cc6336b479b97fdb5c92184185172eede17d3dd4eeb0c47ae7bb06a"
+    },
+    "espeak-ng-data/lang/bat/lt": {
+      "bytes": 30,
+      "sha256": "6905fc84d6313882d808dd005aaa113f043ca7caf50a8fb80424a2e7fdaac35b"
+    },
+    "espeak-ng-data/lang/bat/ltg": {
+      "bytes": 324,
+      "sha256": "222d2721a703a2c5fe99e3b88797bc35d4bcd1f9c10cc24db5ea34af7dbf33c7"
+    },
+    "espeak-ng-data/lang/bat/lv": {
+      "bytes": 238,
+      "sha256": "18d4deb351550f4147e843bccc45ca30217fcb6e02d68841e9d75ffc841595bc"
+    },
+    "espeak-ng-data/lang/bnt/sw": {
+      "bytes": 45,
+      "sha256": "3a2208a799c43a57e076474dc476f4bb3ceca46e8785ea881f9db8ed6266ae02"
+    },
+    "espeak-ng-data/lang/bnt/tn": {
+      "bytes": 46,
+      "sha256": "878abf11e530f70d8c8f31cbb76fa1382ec9932ee51db907970243d064cd2de6"
+    },
+    "espeak-ng-data/lang/cau/ab": {
+      "bytes": 28,
+      "sha256": "b40ba79ddcf3edfd366e0ffb456aed41c7c7e4affadb6e6507af89efaf72d1fb"
+    },
+    "espeak-ng-data/lang/ccs/ka": {
+      "bytes": 127,
+      "sha256": "0f029cf14cc3349c1b01720b38fe3b3aeea6d4399a30ef9ab195a612ecf85a75"
+    },
+    "espeak-ng-data/lang/cel/cy": {
+      "bytes": 41,
+      "sha256": "9b4b662aed927a286780e9328d6e94e99d8dff4d0719a3713ebcd461799bfada"
+    },
+    "espeak-ng-data/lang/cel/ga": {
+      "bytes": 70,
+      "sha256": "3745dd4f60102c587deda1198a2b7020e32c4c38289fe71349c831cab5c0451d"
+    },
+    "espeak-ng-data/lang/cel/gd": {
+      "bytes": 55,
+      "sha256": "62fd91f27e7afb478bb6e44abd62c0c419bf3c5f78c941122265a60e789828e6"
+    },
+    "espeak-ng-data/lang/cus/om": {
+      "bytes": 43,
+      "sha256": "6cab65441ef815e874b351ea9c650f1f1cfdc0b42304f5572ed4210785fb217c"
+    },
+    "espeak-ng-data/lang/dra/kn": {
+      "bytes": 60,
+      "sha256": "ad9908dff9b83f306f2f5e75309b658c3c91aef5992d8dd5667716ced925d367"
+    },
+    "espeak-ng-data/lang/dra/ml": {
+      "bytes": 62,
+      "sha256": "3f790e0222305f7ccd7e030a58a7f5bcb38920f806c60ed28ac656b6dd6231f0"
+    },
+    "espeak-ng-data/lang/dra/ta": {
+      "bytes": 56,
+      "sha256": "8971c9d46df811ffedc0514fe9c2ba9a89645e336f6a1a9d85b755da79f22914"
+    },
+    "espeak-ng-data/lang/dra/te": {
+      "bytes": 77,
+      "sha256": "f1094f2c658e1eab3d18c29ed4db6de140f7a4d47d0eff4b8d1bc9065856ac61"
+    },
+    "espeak-ng-data/lang/esx/kl": {
+      "bytes": 33,
+      "sha256": "ca218817610040f6c23ce7268121d2fb085d914bedc5f91c4b80d54a62e4fe00"
+    },
+    "espeak-ng-data/lang/eu": {
+      "bytes": 59,
+      "sha256": "fabba5fb80554f6129f24b65e74fd3fdced2b75fb36e79d1f18b10e6dcd7ecfb"
+    },
+    "espeak-ng-data/lang/gmq/da": {
+      "bytes": 47,
+      "sha256": "f04229840d6bccc364d4b8a73f892c2736ea7d8290ddfa399092063a81c2f15d"
+    },
+    "espeak-ng-data/lang/gmq/fo": {
+      "bytes": 108,
+      "sha256": "90f9217578dc1f123883078f8776f40887450ef76833747539d856500c1d41f1"
+    },
+    "espeak-ng-data/lang/gmq/is": {
+      "bytes": 29,
+      "sha256": "54bbbe303753a81ac5902a7028913f55c8d03113e66c808af2f00cf293ebda95"
+    },
+    "espeak-ng-data/lang/gmq/nb": {
+      "bytes": 94,
+      "sha256": "cb85fe9565f15916bdc197dbf2d410e8edde63c5331819cda40c453e24267fa5"
+    },
+    "espeak-ng-data/lang/gmq/sv": {
+      "bytes": 192,
+      "sha256": "8699176eb45c5b17a8090cfbfa175d120eddffa81a4c6638b711c681b6b9f79c"
+    },
+    "espeak-ng-data/lang/gmw/af": {
+      "bytes": 131,
+      "sha256": "aed3c34e4c883662de8138ea947e37ff7d91bcf173f21ff3dcfaeabe6193eccc"
+    },
+    "espeak-ng-data/lang/gmw/de": {
+      "bytes": 45,
+      "sha256": "1aba3f87a3b33f3366808fbf92e2d94ab019accda1cb3982ce1507ae05591225"
+    },
+    "espeak-ng-data/lang/gmw/en": {
+      "bytes": 148,
+      "sha256": "4c8f40ba654a18e2e5d7837f55db5df294eba3a731cd861d421ea52516c16677"
+    },
+    "espeak-ng-data/lang/gmw/en-029": {
+      "bytes": 355,
+      "sha256": "d450cc687501aa1c68466958373f2b3acea7eb7b4be0c4f5d04b02ccaed72b95"
+    },
+    "espeak-ng-data/lang/gmw/en-GB-scotland": {
+      "bytes": 312,
+      "sha256": "adbd70bed8594f2ed878121f49a4bd49a41a6564cd1102fc749f92c72c434617"
+    },
+    "espeak-ng-data/lang/gmw/en-GB-x-gbclan": {
+      "bytes": 252,
+      "sha256": "3d3caf12aa3abeb3e13836dee250e98acff3cd7f08d252559332a6d91bf500c5"
+    },
+    "espeak-ng-data/lang/gmw/en-GB-x-gbcwmd": {
+      "bytes": 200,
+      "sha256": "99136e9688eef0ba1ff874f366ee8dff7090e58bd424aa93d22ee2775f16b8c4"
+    },
+    "espeak-ng-data/lang/gmw/en-GB-x-rp": {
+      "bytes": 264,
+      "sha256": "a305a95506b5deef64faf93428690ddfd14da5f3c3f6a23dd0353ccc563e538a"
+    },
+    "espeak-ng-data/lang/gmw/en-Shaw": {
+      "bytes": 124,
+      "sha256": "11b887abe5b3fa11c2bb760fcf545bdbbd053666869f18c67e6ea9f10facec44"
+    },
+    "espeak-ng-data/lang/gmw/en-US": {
+      "bytes": 272,
+      "sha256": "4c5f247313a4206d2d5b2b411b973a007b0617f0633add363a74717aba8d421c"
+    },
+    "espeak-ng-data/lang/gmw/en-US-nyc": {
+      "bytes": 285,
+      "sha256": "62b13f9a239fee09b8ddc230a171ebdcd0cd2f14c4b198ebe0b6f9682ba2f372"
+    },
+    "espeak-ng-data/lang/gmw/lb": {
+      "bytes": 33,
+      "sha256": "22b8797425deeb51b7095ce7cd3a2cd02e550fa31a0a5546034d6657309e520f"
+    },
+    "espeak-ng-data/lang/gmw/nl": {
+      "bytes": 25,
+      "sha256": "2fce7bf75169eeca38a706dc3d2ad577668b8b5d518fac159a5bb6dc6679a40e"
+    },
+    "espeak-ng-data/lang/grk/el": {
+      "bytes": 25,
+      "sha256": "cfd1ad809d452efc8b547ea26083b4f553491302d3c5ba01f69e74ed28cffa32"
+    },
+    "espeak-ng-data/lang/grk/grc": {
+      "bytes": 105,
+      "sha256": "340a31e8103ca40e190fbb0805e817ee2fafe9e94e6510dc34876326bb810313"
+    },
+    "espeak-ng-data/lang/inc/as": {
+      "bytes": 46,
+      "sha256": "4a9c0c764a96e52507cd8062f41b2e0964a865c6b2a8490bd834e8251e12ea3a"
+    },
+    "espeak-ng-data/lang/inc/bn": {
+      "bytes": 27,
+      "sha256": "8f188ad807afdd0eb2cf700de97ce1200a4b665c126e80466672cf5e4ea7003a"
+    },
+    "espeak-ng-data/lang/inc/bpy": {
+      "bytes": 41,
+      "sha256": "35bc46d6ef33516fb474bcec99f69eabd03e15a63b1ae19478a880c79f20ae92"
+    },
+    "espeak-ng-data/lang/inc/gu": {
+      "bytes": 46,
+      "sha256": "b3f229972abf3b82714ddf2557f7aac8e60bf10a34fe126d06afa1d9fe114709"
+    },
+    "espeak-ng-data/lang/inc/hi": {
+      "bytes": 25,
+      "sha256": "2ce608938b91d201f4b68a10cbe99653112ce76050af6d7eed9f341e0f2ea324"
+    },
+    "espeak-ng-data/lang/inc/kok": {
+      "bytes": 28,
+      "sha256": "d168b37f3b1b2d83d69d0de8faad4d941c673a8271b607fc4e530d8735e2b783"
+    },
+    "espeak-ng-data/lang/inc/mr": {
+      "bytes": 45,
+      "sha256": "b5b6228afcab2b6a4e416b6b84f80ae4b394a90a860afaebc907611bca88fc44"
+    },
+    "espeak-ng-data/lang/inc/ne": {
+      "bytes": 41,
+      "sha256": "ad5f0d92ea6307f0172b8f7dbe84197f34d1f26d7da2de71c31def02214d7d45"
+    },
+    "espeak-ng-data/lang/inc/or": {
+      "bytes": 43,
+      "sha256": "7b96bd92429e5754f36ec76276345aa54ddc7bcb92fc126627ea25c7789a9657"
+    },
+    "espeak-ng-data/lang/inc/pa": {
+      "bytes": 27,
+      "sha256": "2d79a3b9506fea7461395f8a0dbb4aceb77008c789aac88b36fb7b42286f53ea"
+    },
+    "espeak-ng-data/lang/inc/sd": {
+      "bytes": 69,
+      "sha256": "8f545e80b8e796a2d490b0bc222ec4574d98eb936347aee46b38e7c17870044e"
+    },
+    "espeak-ng-data/lang/inc/si": {
+      "bytes": 61,
+      "sha256": "527a8a5a71bd8435dfe18b5f5361feb04a36a0823971ff914528b6e23c440ba2"
+    },
+    "espeak-ng-data/lang/inc/ur": {
+      "bytes": 101,
+      "sha256": "88fad9be93c9b9f840118fa285585b818eafa6bdab3f46b6dd3133466813db34"
+    },
+    "espeak-ng-data/lang/ine/hy": {
+      "bytes": 64,
+      "sha256": "67741880efb1877daae58c569a5d984c36a7d5bb3678f1bf0f6cabfd296acac6"
+    },
+    "espeak-ng-data/lang/ine/hyw": {
+      "bytes": 389,
+      "sha256": "eab62ae8580067de16b060ce58837c232ff987bf22b73150035aee4250118788"
+    },
+    "espeak-ng-data/lang/ine/sq": {
+      "bytes": 108,
+      "sha256": "2ddbdedbdce5a57deac27c91d4849ae1ea3071448eb08059b589cff412a4e2b4"
+    },
+    "espeak-ng-data/lang/ira/fa": {
+      "bytes": 94,
+      "sha256": "8f95e11a3a22984a65773e5151a8c2ad16e5795bf0aca8e9e27099cf302d5b11"
+    },
+    "espeak-ng-data/lang/ira/fa-Latn": {
+      "bytes": 277,
+      "sha256": "7179449c349baa1f2cbd171dc454bb4680697c9876cafea2bd014427cb02c4a0"
+    },
+    "espeak-ng-data/lang/ira/ku": {
+      "bytes": 45,
+      "sha256": "6f80215df3fff57dbcb2ff8d20f5be83d12cb7b1859a42e75e10876b7c1c50be"
+    },
+    "espeak-ng-data/lang/ira/ps": {
+      "bytes": 100,
+      "sha256": "f1c980fb99eed550f5f38184efbd7017d07590c9728446b237dc9fbbb68e0455"
+    },
+    "espeak-ng-data/lang/ira/ps-x-northwest": {
+      "bytes": 559,
+      "sha256": "5943c03c44d14082ace64b2926980876022d21314573a9db5de19ab4114b883f"
+    },
+    "espeak-ng-data/lang/ira/ps-x-southeast": {
+      "bytes": 494,
+      "sha256": "bb82a05be39051a255bc188932c2a33337189cb0dea90696f9ee455e9359b461"
+    },
+    "espeak-ng-data/lang/ira/ps-x-yusufzai": {
+      "bytes": 580,
+      "sha256": "e937e77943cef56273f622e1256adf295ac2eb8593be183182081f55159ec0e3"
+    },
+    "espeak-ng-data/lang/iro/chr": {
+      "bytes": 596,
+      "sha256": "03494729321b2478a32a3f27b942be682178a0f8885d215cc729327d523384b4"
+    },
+    "espeak-ng-data/lang/itc/la": {
+      "bytes": 309,
+      "sha256": "c8ef8e3c5d42914e616deeaadef0d29ab21354054b9f13455c568731c020c758"
+    },
+    "espeak-ng-data/lang/jpx/ja": {
+      "bytes": 57,
+      "sha256": "902313e46dadd6c1a2ac07f7bd65096b39ea91790d9f3f3d36c7817cc4148c37"
+    },
+    "espeak-ng-data/lang/ko": {
+      "bytes": 56,
+      "sha256": "fa655e2cd240c18897f5d262d52c11140aa1be0a6eca1bc570cd43a0b6b08fd6"
+    },
+    "espeak-ng-data/lang/map/haw": {
+      "bytes": 45,
+      "sha256": "58b5253793e221b667faa02a440b8c535a425e8706bb028d3d01004d31687f1e"
+    },
+    "espeak-ng-data/lang/miz/mto": {
+      "bytes": 191,
+      "sha256": "ddd7cf9130d4fcee5c776b69cda58ebde4fd4e9140e08820de8a595de1ed3786"
+    },
+    "espeak-ng-data/lang/myn/quc": {
+      "bytes": 216,
+      "sha256": "bfbfd3389b332080535bfcb221dd283dafbb5d75d8cdd2aec3b139036c5d4a3e"
+    },
+    "espeak-ng-data/lang/poz/id": {
+      "bytes": 141,
+      "sha256": "17849da0c76441345e12c974fd4214e7eed5e06f03a7b4e3e7e474a7eff5511d"
+    },
+    "espeak-ng-data/lang/poz/mi": {
+      "bytes": 388,
+      "sha256": "7f0578545224f0ef9085cf271a7d8463d62c781b715798c35b426be8315d4814"
+    },
+    "espeak-ng-data/lang/poz/ms": {
+      "bytes": 444,
+      "sha256": "1a446560d64b55aab177b1182cfa021b3453fd9c38e096eb6b8c55e1d7e5d858"
+    },
+    "espeak-ng-data/lang/qu": {
+      "bytes": 93,
+      "sha256": "1852cc3d15f47059bdc66b52cea5830977444b1c33ca123b063abc92c7b9ef2d"
+    },
+    "espeak-ng-data/lang/roa/an": {
+      "bytes": 29,
+      "sha256": "d2917450c0872f81c8517fe8255919312607c5dba131a6b39da05ca16ab51c99"
+    },
+    "espeak-ng-data/lang/roa/ca": {
+      "bytes": 42,
+      "sha256": "80faba480e527a39a62f67684241fca501cb70d42c9234e1fb5255c2f99f63da"
+    },
+    "espeak-ng-data/lang/roa/ca-ba": {
+      "bytes": 87,
+      "sha256": "ad82692854dd1a465714d4e2249b39dfae17c8fab2991693614de3bff244b2e4"
+    },
+    "espeak-ng-data/lang/roa/ca-nw": {
+      "bytes": 79,
+      "sha256": "5dbcd7c180699ea8b17c083f3a8ed0d5628e6844c9c2fd43b4b609b4bbbd6df9"
+    },
+    "espeak-ng-data/lang/roa/ca-va": {
+      "bytes": 88,
+      "sha256": "7e74a89e576d889d3a1d2276640f4cf99b07dc6b4c23702dd1ca142266e9e905"
+    },
+    "espeak-ng-data/lang/roa/es": {
+      "bytes": 67,
+      "sha256": "b0931c7b9a1751d35fe81ecdb4ccb26509a3c4d2cb107473546a7923bcf7f82e"
+    },
+    "espeak-ng-data/lang/roa/es-419": {
+      "bytes": 178,
+      "sha256": "dba75fb77a1d10d78027e113946ee477ba5c159bc3e48f2563c55f399f7f85da"
+    },
+    "espeak-ng-data/lang/roa/fr": {
+      "bytes": 85,
+      "sha256": "82d2d97d4f6a3f0b6610a45038a66863c2ec126a23f63de5b838e54f603dbfea"
+    },
+    "espeak-ng-data/lang/roa/fr-BE": {
+      "bytes": 92,
+      "sha256": "d3364313003489642ee6e8858224468a5e2e3e2f1349fb3a78469e8a2b757736"
+    },
+    "espeak-ng-data/lang/roa/fr-CH": {
+      "bytes": 92,
+      "sha256": "a6d097d11b35d72790859fceee73b271edc5e666f9a6aff44fb295f7f2d179ea"
+    },
+    "espeak-ng-data/lang/roa/ht": {
+      "bytes": 148,
+      "sha256": "f6932759dee37d16bd145ba7d9ffa8e5aea23a5301688f08a9db91df1e6af3e4"
+    },
+    "espeak-ng-data/lang/roa/it": {
+      "bytes": 116,
+      "sha256": "36f88c49bbe77221546f528f31632af1c29dcc265e945cd34f437ad85d99596c"
+    },
+    "espeak-ng-data/lang/roa/lij": {
+      "bytes": 70,
+      "sha256": "d0f6d88bcbfbc22c5ad10a5493deb78d49c04d63230a71be40d8188fa237bd87"
+    },
+    "espeak-ng-data/lang/roa/pap": {
+      "bytes": 69,
+      "sha256": "72b99e396470dca48e3d8209e4a6d63ec5810b4d35c8ef337f21ed1c95f2b21e"
+    },
+    "espeak-ng-data/lang/roa/pt": {
+      "bytes": 102,
+      "sha256": "adf95ea6b9a03598ee2b14031dece4258e2c248308fd4cafa5e27128f00b2906"
+    },
+    "espeak-ng-data/lang/roa/pt-BR": {
+      "bytes": 116,
+      "sha256": "717d37d521c957c94458f0a6a71201f7146504515cb23a7f35dd6aa2328c57ee"
+    },
+    "espeak-ng-data/lang/roa/ro": {
+      "bytes": 28,
+      "sha256": "38ddd5fe55ac26a394b07e5e489d5447c9cc1339f169a4d20e02a128200b7db2"
+    },
+    "espeak-ng-data/lang/roa/rup": {
+      "bytes": 102,
+      "sha256": "ac0d5219dee26c641ed088139712d5652ec7b275065a406e95f1920fd98daa5e"
+    },
+    "espeak-ng-data/lang/sai/gn": {
+      "bytes": 51,
+      "sha256": "8c93d8667ba0d3c136fde67963181831df8f3ee904b9306c9be378c31a08b6db"
+    },
+    "espeak-ng-data/lang/sem/am": {
+      "bytes": 45,
+      "sha256": "a5961df1a2d354af70098e2d673aedd99b478d3b89b1a6c1eeaff293782304b9"
+    },
+    "espeak-ng-data/lang/sem/ar": {
+      "bytes": 55,
+      "sha256": "def4545d979a0f0d1736a628e250e1f63a7a5ea34f75c91788114b19ee18bf8c"
+    },
+    "espeak-ng-data/lang/sem/he": {
+      "bytes": 44,
+      "sha256": "2df2e987bacd13d4415fdf50c3427905cb01f1bf1185fcaf725fdd66bdf680c6"
+    },
+    "espeak-ng-data/lang/sem/mt": {
+      "bytes": 45,
+      "sha256": "496296ce389c29ceee2b8d933c9e791d851b27892c35bad06198281b257f2723"
+    },
+    "espeak-ng-data/lang/sem/ti": {
+      "bytes": 98,
+      "sha256": "23c50820cbd8da8362aedb8ec7ebaa325f1f63bb28a2c26977b2f65b38c65acb"
+    },
+    "espeak-ng-data/lang/sit/cmn": {
+      "bytes": 722,
+      "sha256": "2eaf92aebd2bfe7ffba48c6b962d455634e588c7998d53cc28ff99c74caf87b3"
+    },
+    "espeak-ng-data/lang/sit/cmn-Latn-pinyin": {
+      "bytes": 172,
+      "sha256": "59fa0a6c8e686ba8a3be3e781c618e18614995dab2f33c5f48649a0d37a5f57e"
+    },
+    "espeak-ng-data/lang/sit/hak": {
+      "bytes": 134,
+      "sha256": "2dd7c084fe33efa622ad2ebd379420a1a282213ec6aa19df2ba5080d7dbb211a"
+    },
+    "espeak-ng-data/lang/sit/my": {
+      "bytes": 59,
+      "sha256": "3f297de5e59eff4e41d10c353d3ffb939587cea5029357426b1e2db94c60a4e8"
+    },
+    "espeak-ng-data/lang/sit/yue": {
+      "bytes": 207,
+      "sha256": "47213479f76beb013ab7b3f4857a6896b5f4951dbdbe5a445a59de5e2f0111ee"
+    },
+    "espeak-ng-data/lang/sit/yue-Latn-jyutping": {
+      "bytes": 226,
+      "sha256": "9f5ad5cb72f71793d3b09fbb644dd42da63ef6b3f5692ae6c885d33f8c6befce"
+    },
+    "espeak-ng-data/lang/tai/shn": {
+      "bytes": 96,
+      "sha256": "f112a80171e8a2169874c5251c3e06c3139252e5b4a55b6d61e7d9b7aceb26a7"
+    },
+    "espeak-ng-data/lang/tai/th": {
+      "bytes": 40,
+      "sha256": "8ba042272bc08712d153effe24dc79d43ed2210419de5197d7efc28e078054d4"
+    },
+    "espeak-ng-data/lang/trk/az": {
+      "bytes": 49,
+      "sha256": "6db2147bec3454b1bb34ee7dece8443a6b5569d49057bf320c45791d2e5e9df9"
+    },
+    "espeak-ng-data/lang/trk/ba": {
+      "bytes": 27,
+      "sha256": "f545be1c13c0708d6826694c81118db99aa3e8df49f4ce92b25a64c2758f18cb"
+    },
+    "espeak-ng-data/lang/trk/crh": {
+      "bytes": 106,
+      "sha256": "ebfece6ddf0b58bbbc7630faf21ca75507a8554bcfe64256a7386f8783435b13"
+    },
+    "espeak-ng-data/lang/trk/cv": {
+      "bytes": 43,
+      "sha256": "930f79f780ae64db8e2eeeda4eaaaa50ff85713cc375a245cb03a239abac4710"
+    },
+    "espeak-ng-data/lang/trk/kaa": {
+      "bytes": 29,
+      "sha256": "7b96abd119abb75b9508ed669c79683c0caa0e15c4b8af1c0ca0ca56fceb8ba9"
+    },
+    "espeak-ng-data/lang/trk/kk": {
+      "bytes": 44,
+      "sha256": "84b9b2216e2b04c3b7cdc49c4394e21d6051661a6a322ff2d39f31ea43901e33"
+    },
+    "espeak-ng-data/lang/trk/ky": {
+      "bytes": 47,
+      "sha256": "03d2fcbbc8c5cee3856022afa42e12d42bad5296127276e96c6af03646a88f43"
+    },
+    "espeak-ng-data/lang/trk/nog": {
+      "bytes": 42,
+      "sha256": "bd26483889170a2c7d028f22607dc847e0b1fb8163efa62d62452e0c8b513948"
+    },
+    "espeak-ng-data/lang/trk/tk": {
+      "bytes": 27,
+      "sha256": "40769d5dfee3655a889e6b84f55fa65249340c371d8cf57faf010735bb6aa1c7"
+    },
+    "espeak-ng-data/lang/trk/tr": {
+      "bytes": 27,
+      "sha256": "36bd1e17010cac84f66025876961aa224899bd9eae1275376c1058ead2154eca"
+    },
+    "espeak-ng-data/lang/trk/tt": {
+      "bytes": 25,
+      "sha256": "5fcff56f4ca3f914072ecab6e74d0cf54c3ba775ffc3fdeff64ca1915dcb709b"
+    },
+    "espeak-ng-data/lang/trk/ug": {
+      "bytes": 26,
+      "sha256": "d478c46d6468f3dd505984e3283d0938c7e0e80c83c61d5576b1fc3a40db874f"
+    },
+    "espeak-ng-data/lang/trk/uz": {
+      "bytes": 43,
+      "sha256": "70ecb3db3a63dac585b421a55c10b98027113925491e6a0c6ea8af8098eb36f1"
+    },
+    "espeak-ng-data/lang/urj/et": {
+      "bytes": 247,
+      "sha256": "c371ea195bfe24b8f538b396b3dbb55085585c18eeb7ddf0674c0f982abc0aa8"
+    },
+    "espeak-ng-data/lang/urj/fi": {
+      "bytes": 248,
+      "sha256": "84b4ab79321d5d6c4d1d5b71f0a06b3a1494beca4ea018355ece1d5af8d909f8"
+    },
+    "espeak-ng-data/lang/urj/hu": {
+      "bytes": 80,
+      "sha256": "d50359ab90fc214e68e8e63417c22f8ecf9ef3a55f06ce4e4d072c18c57f582c"
+    },
+    "espeak-ng-data/lang/urj/smj": {
+      "bytes": 49,
+      "sha256": "e8a3aea0069ad94e4234c9fca2d963499f02ed57fd8f91c617bb6510db126aa0"
+    },
+    "espeak-ng-data/lang/xgn/mn": {
+      "bytes": 201,
+      "sha256": "d9dd7180207cfc23f9eaa7254e075b31c0feace5b10eb3b63a898baa5074ba90"
+    },
+    "espeak-ng-data/lang/xgn/mn-f": {
+      "bytes": 387,
+      "sha256": "58f0dd035d2c1410eb91a62aeb74ee3caed862fadea96938b7509eb804241b8e"
+    },
+    "espeak-ng-data/lang/zle/be": {
+      "bytes": 56,
+      "sha256": "410fecaa1512e13b64c863e622d7544707ad9d295d67a1e99ff5f01b742ee3e8"
+    },
+    "espeak-ng-data/lang/zle/ru": {
+      "bytes": 61,
+      "sha256": "52ae6ce6c5d9f9dec1010d205947e2280055adef24c8e7be3872c1f3e1370b59"
+    },
+    "espeak-ng-data/lang/zle/ru-LV": {
+      "bytes": 296,
+      "sha256": "9673180503b7c0958ba8100021bbb437df73298b641c48d06d65454d44697291"
+    },
+    "espeak-ng-data/lang/zle/ru-cl": {
+      "bytes": 87,
+      "sha256": "7cc7581fd88670dfce6f2fb52d956b313720d302fac2f9089dfb81a6ae878121"
+    },
+    "espeak-ng-data/lang/zle/uk": {
+      "bytes": 103,
+      "sha256": "3df213d58f5db989b83c1a60b0339970cb7ece4ef4900e16aa62be1df13c2485"
+    },
+    "espeak-ng-data/lang/zls/bg": {
+      "bytes": 116,
+      "sha256": "cad466eb96be0a58fc5916efd1924ab23e62fc38e5b7a212821adcd997b2c700"
+    },
+    "espeak-ng-data/lang/zls/bs": {
+      "bytes": 244,
+      "sha256": "f379b5768121a31641b74bdcadd432ccd4e2a87b0950dcf4c8fe86f7bd92522e"
+    },
+    "espeak-ng-data/lang/zls/hr": {
+      "bytes": 277,
+      "sha256": "7ebc7fada16b8dae7dc1f572647c17f0ced0b77893431bf44da8495d8b7a3ba1"
+    },
+    "espeak-ng-data/lang/zls/mk": {
+      "bytes": 30,
+      "sha256": "406625a35fb297854479f28d314014883996476227c591b9e8c02190f915e762"
+    },
+    "espeak-ng-data/lang/zls/sl": {
+      "bytes": 47,
+      "sha256": "3718f03f9110760178dd8fc8a094360c0f011d5758ee7a2390789213bd8a04c5"
+    },
+    "espeak-ng-data/lang/zls/sr": {
+      "bytes": 263,
+      "sha256": "b44c32b1063250de75817eec2861bbe54d8ad572db9fbb9a310a498e9ea89016"
+    },
+    "espeak-ng-data/lang/zlw/cs": {
+      "bytes": 25,
+      "sha256": "dd65689ad470fd0513f641d4fc5294d5e29eb123dc85e76efb841353d7ca3853"
+    },
+    "espeak-ng-data/lang/zlw/pl": {
+      "bytes": 42,
+      "sha256": "35b302bda7f74dda6374bae1a522b2ca18f87e12806abaff04108195e60d5945"
+    },
+    "espeak-ng-data/lang/zlw/sk": {
+      "bytes": 26,
+      "sha256": "dc8fa3bbbd66f5af2b9c16153a7bc3152ab7ae51adc490caf6edb61354b7b174"
+    },
+    "espeak-ng-data/lb_dict": {
+      "bytes": 687916,
+      "sha256": "94ee60ab0d9fdf816b0696edbe002c6d7af920b8be056c2eb5b70694f98dd6dd"
+    },
+    "espeak-ng-data/lfn_dict": {
+      "bytes": 2793,
+      "sha256": "10281bc404f429165a330b800eb64674e37a135d1b4c689e57fb1d9e827d6924"
+    },
+    "espeak-ng-data/lij_dict": {
+      "bytes": 44711,
+      "sha256": "32ba5a6421c51fd53580dc92e58c5c195430cb4606410959dab3632491167cfb"
+    },
+    "espeak-ng-data/lt_dict": {
+      "bytes": 67849,
+      "sha256": "0f3eeadeaf9e746dbc72524acf0c613d54e7df69da3ed5b2a9676c505219f82f"
+    },
+    "espeak-ng-data/lv_dict": {
+      "bytes": 83361,
+      "sha256": "ea4033d68c4bf74aeb1292ef3ae17ef904bd4da02edfe5d587fd416a5794953a"
+    },
+    "espeak-ng-data/mi_dict": {
+      "bytes": 38399,
+      "sha256": "e727525204795ea6f8462e4f71694dc6396543552ecab67c5d759622d071c825"
+    },
+    "espeak-ng-data/mk_dict": {
+      "bytes": 88407,
+      "sha256": "4cf0673229f48eea48c4c2e7405553033456be4f7771b6a62a5fd688b95bd736"
+    },
+    "espeak-ng-data/ml_dict": {
+      "bytes": 130829,
+      "sha256": "b4a7cbe4084efc8d82165c9133cac893e6e9d60283fd0f55235d9fb14754bda4"
+    },
+    "espeak-ng-data/mn_dict": {
+      "bytes": 31805,
+      "sha256": "4cdccf2bb85e03af0f86bcea96a47dfaace42e01fce19c70b054080f3a00aba0"
+    },
+    "espeak-ng-data/mr_dict": {
+      "bytes": 119695,
+      "sha256": "67c4d9c5ae86968cc475e970d770280826bf1f3bd9c6936b30e7e88fca16b391"
+    },
+    "espeak-ng-data/ms_dict": {
+      "bytes": 70054,
+      "sha256": "54461dc49716a6a846a3a5153b6481ea85130085ca68811151be265c942be281"
+    },
+    "espeak-ng-data/mt_dict": {
+      "bytes": 36819,
+      "sha256": "b26443a1279bbfacd379250d13efedd48b629b32d59d176b628545ef0d5edabd"
+    },
+    "espeak-ng-data/mto_dict": {
+      "bytes": 3960,
+      "sha256": "6d51cb6be959dba045d41d3d63ff662a7363e1287cce2c633b071295ce55d560"
+    },
+    "espeak-ng-data/my_dict": {
+      "bytes": 134500,
+      "sha256": "f5e956a6fbb370523e8992bc98d19203d973ad22564d934c13708340778b0289"
+    },
+    "espeak-ng-data/nci_dict": {
+      "bytes": 1534,
+      "sha256": "38c7201e7726c8d508f8f8611349cbc44fcc4684a0fee4db7285d83e808a5b69"
+    },
+    "espeak-ng-data/ne_dict": {
+      "bytes": 127957,
+      "sha256": "0ad509a673d4b979c4797225984b523da81fd2b4d21a0d6ec89db0073d502665"
+    },
+    "espeak-ng-data/nl_dict": {
+      "bytes": 81830,
+      "sha256": "e4ad921a6fe97d8a02efea788dfda799ddd0faa173ebe7789eac62c9615121c3"
+    },
+    "espeak-ng-data/no_dict": {
+      "bytes": 53213,
+      "sha256": "cdc8aa21535aaef38799122c7fa743d2d90705e3a463cc19201e0ccfdedfb05e"
+    },
+    "espeak-ng-data/nog_dict": {
+      "bytes": 3294,
+      "sha256": "8b921398a2f1907b43c07b96a72277d8d3d8545e385955eebae5f340aae33bd2"
+    },
+    "espeak-ng-data/om_dict": {
+      "bytes": 44046,
+      "sha256": "15f68141fb540695c057d2a0b8021a5cd3bc31a4d2a66aa96683c58d466969f2"
+    },
+    "espeak-ng-data/or_dict": {
+      "bytes": 118106,
+      "sha256": "d2c96832b3f47c6831b8ac7859673a00b8e6415abd850494492e714dfd2d12c2"
+    },
+    "espeak-ng-data/pa_dict": {
+      "bytes": 109329,
+      "sha256": "37e059e2300e5f08bd22bec584f60022ae5398a0bb856df81c2c1d08f16232bb"
+    },
+    "espeak-ng-data/pap_dict": {
+      "bytes": 6005,
+      "sha256": "09ff0acf2b04aec9aa48747e5698872025d7938624afd8b3d2e5436789ac67d3"
+    },
+    "espeak-ng-data/phondata": {
+      "bytes": 599780,
+      "sha256": "08b834e952d778bd4c4aac715c3d141cd768fcc59fd19ddcf60dddda215c73a8"
+    },
+    "espeak-ng-data/phondata-manifest": {
+      "bytes": 23941,
+      "sha256": "bd94cea684bcf77b1fe361e08d68c8153eeccbb6a796c94e176a56738a5773d9"
+    },
+    "espeak-ng-data/phonindex": {
+      "bytes": 48602,
+      "sha256": "5e20f5c296af4659b4e03de6d2978126033475e995f0db38cc30408cb94f8ae3"
+    },
+    "espeak-ng-data/phontab": {
+      "bytes": 63704,
+      "sha256": "b5df54b91c99d3001797fc2479e770e5ffa1414b0c3858518f552b0aff9ddc01"
+    },
+    "espeak-ng-data/piqd_dict": {
+      "bytes": 4620,
+      "sha256": "33d2f36950d0fa97e3005fc0069c12d11cc742c565fe2c6df2d429cf842ad26c"
+    },
+    "espeak-ng-data/pl_dict": {
+      "bytes": 93970,
+      "sha256": "445da0a80c48ca36fc028ca6e5530ba8a0722568e4d930f7bda70597ce94c379"
+    },
+    "espeak-ng-data/ps_dict": {
+      "bytes": 2683094,
+      "sha256": "0a4b0a72336b1724cc2bfac57be9d53f5210bedbc88af62e595cf8dca0803a27"
+    },
+    "espeak-ng-data/pt_dict": {
+      "bytes": 93214,
+      "sha256": "d191045941a5669f46692d972e91d5b3824f3dc1f4d1f6378953a3b4bf98aa80"
+    },
+    "espeak-ng-data/py_dict": {
+      "bytes": 2409,
+      "sha256": "2255348879547940e8b49e0ca1b80452748f142cb6e267e49cab0560c720129a"
+    },
+    "espeak-ng-data/qdb_dict": {
+      "bytes": 3028,
+      "sha256": "c9b7f307ffe54f4aaf323290eca1c620572919035b0eb268e5c94f5d7a430058"
+    },
+    "espeak-ng-data/qu_dict": {
+      "bytes": 47987,
+      "sha256": "891bade7b0724562449b0fc3d147d7a2013aa8b6bb6b7fdd9e8159f52313af87"
+    },
+    "espeak-ng-data/quc_dict": {
+      "bytes": 39326,
+      "sha256": "a61ad1d5f11bdedc1b1118406f4e793340563e7f39afde396a7b5d8dcb5f353c"
+    },
+    "espeak-ng-data/qya_dict": {
+      "bytes": 1939,
+      "sha256": "e56ae297ebac26ed6c77a9718812e087f0bd198241dac3c0d964f36510984783"
+    },
+    "espeak-ng-data/ro_dict": {
+      "bytes": 85890,
+      "sha256": "3b42d58a102ee22af39904c3a2215b62933bc71378b8831871e16ca0941b5eb3"
+    },
+    "espeak-ng-data/ru_dict": {
+      "bytes": 9079506,
+      "sha256": "e87b6829ddec864d14cc69d84761b53e4705a3ed3f8d3f5477bca9e49c408691"
+    },
+    "espeak-ng-data/rup_dict": {
+      "bytes": 3475,
+      "sha256": "27e934f5fa9459665fc54bf4b5792282515cac49bec03395584f5d16dab5a410"
+    },
+    "espeak-ng-data/sd_dict": {
+      "bytes": 82344,
+      "sha256": "968c6edbeff537fc98b6528ba9966d5bd0f3b5e34af6eb3716db2f60bb721796"
+    },
+    "espeak-ng-data/shn_dict": {
+      "bytes": 207556,
+      "sha256": "70beb3fe68d53039d38183050c71bcaeb52df0507c109e8d653fc025fb8bc2db"
+    },
+    "espeak-ng-data/si_dict": {
+      "bytes": 115704,
+      "sha256": "f5a3e532b5b993a5141e8bde8fbac52d0608a937dc38aae09bef6826cc7d3033"
+    },
+    "espeak-ng-data/sjn_dict": {
+      "bytes": 1783,
+      "sha256": "eb70510144230f6791574d86bae0918b4191b076dd66c555e6ae3d5637daadf7"
+    },
+    "espeak-ng-data/sk_dict": {
+      "bytes": 66011,
+      "sha256": "25414275e00cf7ba53cd72cf0777bb51bdabb2082eaac0be55f785e662b83d54"
+    },
+    "espeak-ng-data/sl_dict": {
+      "bytes": 61028,
+      "sha256": "806d7202f8dd3feae8f4fbf6083b350fa0ec659e7555bd5b184671ec80e13f25"
+    },
+    "espeak-ng-data/smj_dict": {
+      "bytes": 35095,
+      "sha256": "815270ce38a59c192ef5aa8801119d9b3ed973d9e23dfa6da8d5d27ded5a9cd6"
+    },
+    "espeak-ng-data/sq_dict": {
+      "bytes": 61533,
+      "sha256": "0975f62064945b287547154f49a4eaf334e202f1f50d6a3d99c749e3b5e47916"
+    },
+    "espeak-ng-data/sr_dict": {
+      "bytes": 73036,
+      "sha256": "f6e51d491b5819f68f86cdb7ad1d76696ed65a5e4d4440af6ef40fd10053ac57"
+    },
+    "espeak-ng-data/sv_dict": {
+      "bytes": 73870,
+      "sha256": "9e879333c6242a7813aabb0aa1ee6314ea43bc7cb9129d3e3178812b707ab156"
+    },
+    "espeak-ng-data/sw_dict": {
+      "bytes": 65357,
+      "sha256": "b8a6f526c870d49bd21cca6ca56cd333d15416920c88bbd33bb2be9240b19519"
+    },
+    "espeak-ng-data/ta_dict": {
+      "bytes": 249781,
+      "sha256": "dffa3187f1ff030d20822f9250ad286e85d17f52b01c57e1c14e6afeda1e1b67"
+    },
+    "espeak-ng-data/te_dict": {
+      "bytes": 130533,
+      "sha256": "42fbd1f12624c1a6839dd7d1f1f3b25c913010aad2610daa85295508ec78e36a"
+    },
+    "espeak-ng-data/th_dict": {
+      "bytes": 99021,
+      "sha256": "87c611d02a4bd30ac02cae892c919657b070c71e0b2719224f3714be1d656508"
+    },
+    "espeak-ng-data/ti_dict": {
+      "bytes": 57859,
+      "sha256": "a140dda02a478657c2b5cbd9499a87d6a5d18dc0d3ff2aa8722cb6b8230754ad"
+    },
+    "espeak-ng-data/tk_dict": {
+      "bytes": 74384,
+      "sha256": "c162d6c7a1a0f40b19c67abda37a669d1f20f6deb4baf2932d918ef67a3be14a"
+    },
+    "espeak-ng-data/tn_dict": {
+      "bytes": 40432,
+      "sha256": "ac0693833d74bd9b7a8e0ce00a415471b46fe2ed7d3a296e8538f7952d8c33a5"
+    },
+    "espeak-ng-data/tr_dict": {
+      "bytes": 62253,
+      "sha256": "ab4c010ba4d55c5062512ec5c275b6882d02acb66f56af9c77597e25caa450ee"
+    },
+    "espeak-ng-data/tt_dict": {
+      "bytes": 2579,
+      "sha256": "396b9ed78b1f87b07f32492b830993ea7e5e9c149d3ed03d566a886f3c7716de"
+    },
+    "espeak-ng-data/ug_dict": {
+      "bytes": 47017,
+      "sha256": "fa30d79de278c44a178ca339652c109feafe3e63e7275a7e427e66c722b5a0cc"
+    },
+    "espeak-ng-data/uk_dict": {
+      "bytes": 89054,
+      "sha256": "c493971fac09ae8420d39d84f58dab8d52b8745358f98cf68f06e4273fa2352d"
+    },
+    "espeak-ng-data/ur_dict": {
+      "bytes": 157916,
+      "sha256": "a4989121aea936517c39d90bad8527b3487e69f25a8a244fc09d8561435401e8"
+    },
+    "espeak-ng-data/uz_dict": {
+      "bytes": 56876,
+      "sha256": "f88df5e26e0577c5166945792bb65dbc4e397dffa5792e2709b102d1133c42dc"
+    },
+    "espeak-ng-data/vi_dict": {
+      "bytes": 71116,
+      "sha256": "b7628d94d13f7ee4d78df60e7f4cdafe2a96a3f6dd9daf6777387425393cc23c"
+    },
+    "espeak-ng-data/voices/!v/Alex": {
+      "bytes": 138,
+      "sha256": "f05d7e3edd87c58ad75792f6d8ae45a58e8db4496e24d9cab5b340e731f227a5"
+    },
+    "espeak-ng-data/voices/!v/Alicia": {
+      "bytes": 474,
+      "sha256": "6d3f60ec866706e9d4ab7da2a79eedb8c11b50f63620f87e58317f316ea3d58e"
+    },
+    "espeak-ng-data/voices/!v/Andrea": {
+      "bytes": 376,
+      "sha256": "85b374531055416d516ce4608945ca6bc499b30bcedebbe5329e7d0f9bfb52ce"
+    },
+    "espeak-ng-data/voices/!v/Andy": {
+      "bytes": 320,
+      "sha256": "0e13ba1a940cd9df7e65358c36445c9740f3d75f1360c7f7c71ab9f74b45edca"
+    },
+    "espeak-ng-data/voices/!v/Annie": {
+      "bytes": 315,
+      "sha256": "40f0f829c5c6e7abf4a02a21f128a572756d6f6693014c26d09a5c29ede5ec33"
+    },
+    "espeak-ng-data/voices/!v/AnxiousAndy": {
+      "bytes": 361,
+      "sha256": "7dfe126f517b76cc78269618dbee2c30d324bea9460b400938756ec93995eaf8"
+    },
+    "espeak-ng-data/voices/!v/Demonic": {
+      "bytes": 3858,
+      "sha256": "241b0e78362bd3208bb586b65bdf52330e1e8322f8f226c4790c4abeb47cfb09"
+    },
+    "espeak-ng-data/voices/!v/Denis": {
+      "bytes": 305,
+      "sha256": "a09fe9f7a4e478d2ba1e139c2995633e2b99de9abdaaa82307954599b0e3d6fd"
+    },
+    "espeak-ng-data/voices/!v/Diogo": {
+      "bytes": 401,
+      "sha256": "a38823a5ad3f806c5a19b698f365e669e0dc0bde59041aaa458a4f0adf046b79"
+    },
+    "espeak-ng-data/voices/!v/Gene": {
+      "bytes": 281,
+      "sha256": "06258dae680cde2122a4939dbd4f23ed4ea145b7475068bf7dd4d466090afd2a"
+    },
+    "espeak-ng-data/voices/!v/Gene2": {
+      "bytes": 283,
+      "sha256": "bcdb3039296eea37398e4423dc9bb6849cda9c5c812b83702ebc49682c649f57"
+    },
+    "espeak-ng-data/voices/!v/Henrique": {
+      "bytes": 403,
+      "sha256": "1b1d4ad95064cd5e044b75a4dd10195bc5657a40e6723e666bebd84010ac7d48"
+    },
+    "espeak-ng-data/voices/!v/Hugo": {
+      "bytes": 400,
+      "sha256": "7751acd47904dbd48e88bbdf6104c40b3c6d1804139f27133694ebad5f549e4c"
+    },
+    "espeak-ng-data/voices/!v/Jacky": {
+      "bytes": 267,
+      "sha256": "41884ed9b66160aeb5a0dc418370a59fe39ead0013d93e023e6d607ef01c1a6e"
+    },
+    "espeak-ng-data/voices/!v/Lee": {
+      "bytes": 338,
+      "sha256": "a1584887cddb40c10e04992fb770025b52e66b70504656094f80975f1d6bbf6b"
+    },
+    "espeak-ng-data/voices/!v/Marco": {
+      "bytes": 467,
+      "sha256": "04025677360c0270f094bbb6716b83c8284902f6da9b496bedbbf590963835fb"
+    },
+    "espeak-ng-data/voices/!v/Mario": {
+      "bytes": 270,
+      "sha256": "a94ac65d132030df496e8aa364d5cde5f2eafa4b6b3ae361a2901d512c6029d8"
+    },
+    "espeak-ng-data/voices/!v/Michael": {
+      "bytes": 270,
+      "sha256": "4409be23ef5fedf4c8bffbfaa8a802a342824d7e97f1d92938336a25f92f0ebe"
+    },
+    "espeak-ng-data/voices/!v/Mike": {
+      "bytes": 119,
+      "sha256": "cf997cd6d935c621c0229eb88ba20cfee8b9825735a4dd026fbc64578738e035"
+    },
+    "espeak-ng-data/voices/!v/Mr serious": {
+      "bytes": 3193,
+      "sha256": "794abd78deb07ce9b03419d20f7744df4c0151d5abff7981217e9d0926a2f240"
+    },
+    "espeak-ng-data/voices/!v/Nguyen": {
+      "bytes": 296,
+      "sha256": "5c285bb3dcad0358a500210013d89228e9f762b20ec73c26ef83c99fbec1ccb5"
+    },
+    "espeak-ng-data/voices/!v/Reed": {
+      "bytes": 217,
+      "sha256": "4f6f681b585ff1a19c35a17556a56849ba2660a426fa1d1b11370a5eeb2b3fae"
+    },
+    "espeak-ng-data/voices/!v/RicishayMax": {
+      "bytes": 249,
+      "sha256": "d3757712460f69f0ff25efba3031bc4faa30754361363aac11de10e3ac38016c"
+    },
+    "espeak-ng-data/voices/!v/RicishayMax2": {
+      "bytes": 460,
+      "sha256": "a40870db164aabea48c5136cec83dc393e6ed60f2d4ae57755ce2baf8a7de55a"
+    },
+    "espeak-ng-data/voices/!v/RicishayMax3": {
+      "bytes": 460,
+      "sha256": "d1b844288eec33ed1f7ae4d9370da42f4ca1fb75f6d7ed0de16b22681afa6429"
+    },
+    "espeak-ng-data/voices/!v/Storm": {
+      "bytes": 420,
+      "sha256": "e817c7d1ce10de527ebc19c0835f580cb584c3ae7d36d30a4f414482602e7b89"
+    },
+    "espeak-ng-data/voices/!v/Tweaky": {
+      "bytes": 3189,
+      "sha256": "c34d1c1d8b7922ceb886b95ad6ab534ca048f9c47e19698ec2aae5cf0c32cdbc"
+    },
+    "espeak-ng-data/voices/!v/UniRobot": {
+      "bytes": 417,
+      "sha256": "23dba52c2d1cb332db6225304818d85488f110a668ddcdbfd7f0438afe37794b"
+    },
+    "espeak-ng-data/voices/!v/adam": {
+      "bytes": 81,
+      "sha256": "dc7b81749f22d78407f02e49c62f87333cf836a9c113a4b7f4bc7b7e5a0e3577"
+    },
+    "espeak-ng-data/voices/!v/anika": {
+      "bytes": 518,
+      "sha256": "4069fd9c60c0da6dd5697eab0aade0cd3bda5a1b03de2e002446686bf2c6d67e"
+    },
+    "espeak-ng-data/voices/!v/anikaRobot": {
+      "bytes": 538,
+      "sha256": "b523a94d19741b8227a56d29899a1196ac54f8541af4c5f449fed64d6558b3a2"
+    },
+    "espeak-ng-data/voices/!v/announcer": {
+      "bytes": 317,
+      "sha256": "2c51ea671637eb4319b497cc3b52d2dd50b9435d9aefb1aa6bfe706132691d1d"
+    },
+    "espeak-ng-data/voices/!v/antonio": {
+      "bytes": 402,
+      "sha256": "b8dd1e7fd3a2e4249c88bfc105768bc9dda54f5c0eb5a9f0ddafc121cc9847c9"
+    },
+    "espeak-ng-data/voices/!v/aunty": {
+      "bytes": 358,
+      "sha256": "0aede4d1ca614f32c348f3d728eab58322ccd016e8531234fdc3dfcf00e32bf1"
+    },
+    "espeak-ng-data/voices/!v/belinda": {
+      "bytes": 360,
+      "sha256": "d58e34bbc411ca2157e353b2687939e1f2f556659ab4b0f404354863a9e05d93"
+    },
+    "espeak-ng-data/voices/!v/benjamin": {
+      "bytes": 212,
+      "sha256": "ad50c434dba1835a768975929c0b91b70db5ff01656dfb67f18a7f98fde85415"
+    },
+    "espeak-ng-data/voices/!v/boris": {
+      "bytes": 224,
+      "sha256": "f23d0a6ee2eeb7e3340506d61d422b691fb04f4e98977ea15c1e0ee5715846d5"
+    },
+    "espeak-ng-data/voices/!v/caleb": {
+      "bytes": 62,
+      "sha256": "188733a381950e3853192ea3a632a83db68a471dce3a7c7abeec25ce055338b8"
+    },
+    "espeak-ng-data/voices/!v/croak": {
+      "bytes": 104,
+      "sha256": "71395725598cf8f298ea0179bb25c6e32552b90fe0922f5abf92d317a625ae63"
+    },
+    "espeak-ng-data/voices/!v/david": {
+      "bytes": 120,
+      "sha256": "cff34e8c3351723dd7766468d135de7d6dec8bb4360dba1396f363773a1542ca"
+    },
+    "espeak-ng-data/voices/!v/ed": {
+      "bytes": 303,
+      "sha256": "889dacbcb8fbc11e2272fb0fdb71f20bf67b71acf788e6928aff3c576e0e068f"
+    },
+    "espeak-ng-data/voices/!v/edward": {
+      "bytes": 161,
+      "sha256": "7bd975ce2fbc86a89a2edf6cf434a2c4214bf1e02195646412ab9972dd019849"
+    },
+    "espeak-ng-data/voices/!v/edward2": {
+      "bytes": 162,
+      "sha256": "27495a0fc63c19080489575be4d2fc978278d22fcc2431bdd25efddbc47c23b2"
+    },
+    "espeak-ng-data/voices/!v/f1": {
+      "bytes": 342,
+      "sha256": "e8658e639d5d80a8cf10ac7bbd90ebbae228b10ef9dd23fd807511ff374d5ddb"
+    },
+    "espeak-ng-data/voices/!v/f2": {
+      "bytes": 378,
+      "sha256": "292029035cab898631c827b1c8abfc09a413ac11fa9ab4b6fd1963332808496f"
+    },
+    "espeak-ng-data/voices/!v/f3": {
+      "bytes": 397,
+      "sha256": "c31c4bfe2560d9c52bb67a04a8cf472f5e335392f46561b5f8cc7a61b55031ef"
+    },
+    "espeak-ng-data/voices/!v/f4": {
+      "bytes": 368,
+      "sha256": "f074c4a5ffe80edf0a023fe277fab31aedeaf13efa5bf854966ba8507c264008"
+    },
+    "espeak-ng-data/voices/!v/f5": {
+      "bytes": 455,
+      "sha256": "17c268b21455ec88827318fa56630ae23c5186feafe02dc0a422562a0f0028be"
+    },
+    "espeak-ng-data/voices/!v/fast": {
+      "bytes": 156,
+      "sha256": "4ac7f315f25296918641ab5bfa0698c623ac0dc228a6bb92c7ab603307e4f5a4"
+    },
+    "espeak-ng-data/voices/!v/grandma": {
+      "bytes": 279,
+      "sha256": "24b134ba842eebab434912a58c4f536f1d988f82f0eb7b5d131d49d895ae8bc6"
+    },
+    "espeak-ng-data/voices/!v/grandpa": {
+      "bytes": 270,
+      "sha256": "0a0fe2611eb3cff84f0b2005336db898d9af465c17967802f28f9b85e805a8d0"
+    },
+    "espeak-ng-data/voices/!v/gustave": {
+      "bytes": 270,
+      "sha256": "9cd2c1fd8a7a87df6cd9cebaf5dd92372d5254131ac442eda81972ee410af225"
+    },
+    "espeak-ng-data/voices/!v/ian": {
+      "bytes": 3168,
+      "sha256": "c0722c7954d3e6582e3f5b3f584140675ab060ac3c6cac5dd11a74592db5550a"
+    },
+    "espeak-ng-data/voices/!v/iven": {
+      "bytes": 274,
+      "sha256": "67199b609d89d0316deedbfb393b663e16eb5b9238c9068df2c31b72af5de60a"
+    },
+    "espeak-ng-data/voices/!v/iven2": {
+      "bytes": 293,
+      "sha256": "692b33efd50225f78f51a09cba4377c4e5387aa5ee427945b93c57ef26302d4b"
+    },
+    "espeak-ng-data/voices/!v/iven3": {
+      "bytes": 275,
+      "sha256": "f440085e40462fcd90e2a84339f9959b43e4702fa88725085625bdcf51ef94e6"
+    },
+    "espeak-ng-data/voices/!v/iven4": {
+      "bytes": 274,
+      "sha256": "d59809b267e469c84e1382f5e0b9ef920443a589a0d0e471a0ada3d1118f3a62"
+    },
+    "espeak-ng-data/voices/!v/john": {
+      "bytes": 3186,
+      "sha256": "bfbcc1cec33ef0581fdeb4955fbcd0d824a5d4be5493d731e4a2ef7f8f3ba670"
+    },
+    "espeak-ng-data/voices/!v/kaukovalta": {
+      "bytes": 361,
+      "sha256": "b9f6016145835c3999bcd5872b8a53442729bd903591781ea3340746b3b4956b"
+    },
+    "espeak-ng-data/voices/!v/klatt": {
+      "bytes": 42,
+      "sha256": "1a5a86bdc2d7ba7759d0ab67930ec0076d545fe93dcf359ff85b8b04f070584e"
+    },
+    "espeak-ng-data/voices/!v/klatt2": {
+      "bytes": 42,
+      "sha256": "2a4b616dc604c748dd3265e1576ab958811af50116a65f80491ec19d1a04f334"
+    },
+    "espeak-ng-data/voices/!v/klatt3": {
+      "bytes": 43,
+      "sha256": "3a0199b248ea0193e87b29c3c8c0474f82333376a73cc380e34e38efe210eded"
+    },
+    "espeak-ng-data/voices/!v/klatt4": {
+      "bytes": 43,
+      "sha256": "7f9e47d901b7a168c04cf08469c1e8116193909ea65ad6072ee733d496047ee7"
+    },
+    "espeak-ng-data/voices/!v/klatt5": {
+      "bytes": 43,
+      "sha256": "88951b437c2eb6a10ecdb39143f3fcd0db623846fac2dc849fa5519f371355d1"
+    },
+    "espeak-ng-data/voices/!v/klatt6": {
+      "bytes": 43,
+      "sha256": "455cf45324d091cd8cf49265b781287b3c3945c416d59221610e7805932ce264"
+    },
+    "espeak-ng-data/voices/!v/linda": {
+      "bytes": 370,
+      "sha256": "4c0815491a9035cf8343fe459849b45ee723a55c356cb5b42a52906bf4ef1a7e"
+    },
+    "espeak-ng-data/voices/!v/m1": {
+      "bytes": 355,
+      "sha256": "304ab12d5fd3c6de619faeddee1760465066b1f70edfd349e0133339f8c2f7f8"
+    },
+    "espeak-ng-data/voices/!v/m2": {
+      "bytes": 279,
+      "sha256": "8fbece9bb2d91936e9bcae5fe9853396043231fafa512e15bc1b0075fcc299dd"
+    },
+    "espeak-ng-data/voices/!v/m3": {
+      "bytes": 317,
+      "sha256": "008f98961ab455025e654c0f6d931cc9216be4b9a1189af5b0e0ff67398d957e"
+    },
+    "espeak-ng-data/voices/!v/m4": {
+      "bytes": 307,
+      "sha256": "62779117a31bf844b204822d222f31d123dcbc1cdbc0723e8f3608ad2cb7a54b"
+    },
+    "espeak-ng-data/voices/!v/m5": {
+      "bytes": 277,
+      "sha256": "678f904b4330a7eda281bd1ddf432e5a9165de4a792ef0546663d3b8ac3a40a5"
+    },
+    "espeak-ng-data/voices/!v/m6": {
+      "bytes": 201,
+      "sha256": "cdf103d7d9356d82aebed6840df721d3ccef7d661f7678929dc5164f22d2a027"
+    },
+    "espeak-ng-data/voices/!v/m7": {
+      "bytes": 271,
+      "sha256": "2473b409cf6c18eecd775cee3e86d61fec2b476bf3363c77be0f9cf704941459"
+    },
+    "espeak-ng-data/voices/!v/m8": {
+      "bytes": 300,
+      "sha256": "72d0bfe8116c1ad6c16cd514246660a2b7eae12bff735dfbf3f944d09ee8c78d"
+    },
+    "espeak-ng-data/voices/!v/marcelo": {
+      "bytes": 268,
+      "sha256": "3fe6d274805b8106835844f0e332d97ed119a2888360dc41021b711e1f9dfafd"
+    },
+    "espeak-ng-data/voices/!v/max": {
+      "bytes": 225,
+      "sha256": "c88f70a60a19e76a6774dfbd7664be639b9aa8aa587c680834c305ffa434aaaf"
+    },
+    "espeak-ng-data/voices/!v/michel": {
+      "bytes": 404,
+      "sha256": "c0068ad9cb792dfb78aedbdff9c3cec68e5083736bae0c33bf19088186101087"
+    },
+    "espeak-ng-data/voices/!v/miguel": {
+      "bytes": 404,
+      "sha256": "aaab141c407c53bdf838de58a26d0a3c0a6dd296ed64e1f4f3886f37ff0c64f1"
+    },
+    "espeak-ng-data/voices/!v/mike2": {
+      "bytes": 200,
+      "sha256": "dc52774e52494f6333020153c2f9de886c2b624558102b6b41be36bc7eddb19f"
+    },
+    "espeak-ng-data/voices/!v/norbert": {
+      "bytes": 3189,
+      "sha256": "35b9923e15caf36280542270282bd2392c6d86ef5db9a8be7be92ce2241a46cb"
+    },
+    "espeak-ng-data/voices/!v/pablo": {
+      "bytes": 3194,
+      "sha256": "fc37249532f394a9fc9e40b01ad5706578cb10f15e97ad4da0f93576fe85ea33"
+    },
+    "espeak-ng-data/voices/!v/paul": {
+      "bytes": 300,
+      "sha256": "1bf460e0c5c4bbf8401edcb52a724d168d4a664be8a43f062bc40ec40f919041"
+    },
+    "espeak-ng-data/voices/!v/pedro": {
+      "bytes": 375,
+      "sha256": "75002856fa470fe4422bbd59e97f46ef50a20fca5db5b8197e167aec95b4d333"
+    },
+    "espeak-ng-data/voices/!v/quincy": {
+      "bytes": 354,
+      "sha256": "e9945bee7b4f3240221866f497bf2511a886ed7702d8389688a03c2ea120caf0"
+    },
+    "espeak-ng-data/voices/!v/rob": {
+      "bytes": 265,
+      "sha256": "fbfffcdb0afb2e3b70f886c02282feae22509d77fe6e7103daf907f7a356595d"
+    },
+    "espeak-ng-data/voices/!v/robert": {
+      "bytes": 274,
+      "sha256": "72604f85afe5bb52a5ce7e3427b196e1e3e426a14a64e2d93b6617e248a46417"
+    },
+    "espeak-ng-data/voices/!v/robosoft": {
+      "bytes": 477,
+      "sha256": "685bbf91488d58dd572477d5e963e3edd1c24ac75e12f9beaa233c498ae2b442"
+    },
+    "espeak-ng-data/voices/!v/robosoft2": {
+      "bytes": 480,
+      "sha256": "629b034c18aebfdc025e63ccba466f7bbae6812db03888f607ffab9a90f6bcd9"
+    },
+    "espeak-ng-data/voices/!v/robosoft3": {
+      "bytes": 481,
+      "sha256": "1ce8239a0f736e3bab93ff44b99c3a49fd74601ed078b885f06fb6acf847e5b9"
+    },
+    "espeak-ng-data/voices/!v/robosoft4": {
+      "bytes": 472,
+      "sha256": "f4ba26c9648258fc88cf37639d5d680bc4df273e0ae4e7c37ab5583acc2d60b9"
+    },
+    "espeak-ng-data/voices/!v/robosoft5": {
+      "bytes": 470,
+      "sha256": "ff0872cc2a85310ba4f640bee031622f4c363c7a510f85923809dc86dc0f1c2f"
+    },
+    "espeak-ng-data/voices/!v/robosoft6": {
+      "bytes": 302,
+      "sha256": "425b6e876412d8d9b5b8b53ed0de139241e19ca554c573e9fff0dd431f3eb104"
+    },
+    "espeak-ng-data/voices/!v/robosoft7": {
+      "bytes": 435,
+      "sha256": "234509fdb5fb561676d89584e06222b494b562e8d7072b67c0cdaedaeac138fa"
+    },
+    "espeak-ng-data/voices/!v/robosoft8": {
+      "bytes": 259,
+      "sha256": "a636ab50421fc9599ed6c02509cfb3a37a1add8c1f1c77973f2b75807a6bde22"
+    },
+    "espeak-ng-data/voices/!v/sandro": {
+      "bytes": 555,
+      "sha256": "288f6eaa44d37f01ecf34ac76e907593903413117fc375439e7bd459af813dfe"
+    },
+    "espeak-ng-data/voices/!v/shelby": {
+      "bytes": 297,
+      "sha256": "397d2ab5dda5d8b31d265e39ceebb0eaf336e1649c38d8b4784ae526be4452b9"
+    },
+    "espeak-ng-data/voices/!v/steph": {
+      "bytes": 385,
+      "sha256": "ed137a270cd440b00bc0b3c9a253b8305af2cd5c1f7666d3525d81b719147cc9"
+    },
+    "espeak-ng-data/voices/!v/steph2": {
+      "bytes": 388,
+      "sha256": "dd9bb9175271cc4e865e3851e23968a618cb39939b56fe8d3d0c3a9e8e922f9b"
+    },
+    "espeak-ng-data/voices/!v/steph3": {
+      "bytes": 399,
+      "sha256": "9dc5913636892aa14923a3322681d2f526c1f37e436eee1cb9aa85efbabd964f"
+    },
+    "espeak-ng-data/voices/!v/travis": {
+      "bytes": 383,
+      "sha256": "7d5a34be05778ee850d97b0491a62db7683c058d660ff2afc71c08c87360f30d"
+    },
+    "espeak-ng-data/voices/!v/victor": {
+      "bytes": 268,
+      "sha256": "5523973ef94e1d4c1a47bb3888ea7095d3b5b259866dd99b92269e620216eaa3"
+    },
+    "espeak-ng-data/voices/!v/whisper": {
+      "bytes": 199,
+      "sha256": "d38cb7721410570db4f5dbe93ab9de98cea1d1881331b37d9210f28692220cf7"
+    },
+    "espeak-ng-data/voices/!v/whisperf": {
+      "bytes": 416,
+      "sha256": "574a206a0294edd8dc6a914c9ebd25d0768dfe1021993b42c8d6053f59234b14"
+    },
+    "espeak-ng-data/voices/!v/zac": {
+      "bytes": 275,
+      "sha256": "edaf508b2cfbfd6088a163dcc78d5f6a26850a7d39a5a0e5128b09526f56b6db"
+    },
+    "espeak-ng-data/xex_dict": {
+      "bytes": 5275,
+      "sha256": "2696368208aa288d8a3fae50112439ba2415efcd3220dbe83494bbc1805948ab"
+    },
+    "espeak-ng-data/yue_dict": {
+      "bytes": 576143,
+      "sha256": "fcb987f735db0d05228950308a6d382df5e93b261f2293c4f560462997665746"
+    }
+  },
+  "01a6bb5c22a7132f66b7af13e05171b54667802d19d0e7409e8df2699da87f1a": {
+    "dsp/v73/libCalculator_skel.so": {
+      "bytes": 5656,
+      "sha256": "fa811db0591ff9cf3c19d59f30c366ec1f66730c75c55dcd9e6dcb8afcf0bb4a"
+    },
+    "dsp/v73/libQnnHexagonSkel_dspApp.so": {
+      "bytes": 31004,
+      "sha256": "9f2f08d0a11c0ed7ae5eba3167042bcaf19fdfa7a821edd52202506299e8f3fb"
+    },
+    "dsp/v73/libQnnHtpNetRunExtensions.so": {
+      "bytes": 757972,
+      "sha256": "e61d7ada767e2616b3b1827409b88aa24ecddaf3a495c99c58ad3ee6f27fc71d"
+    },
+    "dsp/v73/libQnnHtpV73.so": {
+      "bytes": 13452540,
+      "sha256": "e0e698aaa22412c271e8f2a628aa05cb57467fb8ea899560493c624365e439de"
+    },
+    "dsp/v73/libQnnHtpV73Skel.so": {
+      "bytes": 13022416,
+      "sha256": "e31a64774447bcd8b01534da0731a24b420eff0f035afb074a65e84bd20b14c5"
+    },
+    "dsp/v73/libQnnNetRunDirectV73Skel.so": {
+      "bytes": 2441724,
+      "sha256": "0730cd286f96c68b03879f332b48d237dd28d7440d0db0806662a76920df4cb0"
+    },
+    "dsp/v73/libQnnSaver.so": {
+      "bytes": 310264,
+      "sha256": "51b8b91ae147e96be8c99426468543aefa35604034f02ab57424936ca747887c"
+    },
+    "dsp/v73/libQnnSystem.so": {
+      "bytes": 217052,
+      "sha256": "97f2b222dcae015ff1123ea1decdf72803e5f2736453f955a0ec589dd54412e6"
+    }
+  },
+  "32885d928569fcc70507064da9a17c708476e6fa4260f491499b4fe6c818a646": {
+    "dsp/v75/libCalculator_skel.so": {
+      "bytes": 5656,
+      "sha256": "231596871cfdcad086ec1f1ba1ac8f01ed7115026089c181c725469fb15365ca"
+    },
+    "dsp/v75/libQnnHexagonSkel_dspApp.so": {
+      "bytes": 31004,
+      "sha256": "d6baf070227964cd7002a9221fbf61254697262d16c7ae3da0d4a214297ec3d7"
+    },
+    "dsp/v75/libQnnHtpNetRunExtensions.so": {
+      "bytes": 762076,
+      "sha256": "2901ce881b8241402acb4d75a273b558736a2b2c000255352b4db7cd98e5cef9"
+    },
+    "dsp/v75/libQnnHtpV75.so": {
+      "bytes": 13436156,
+      "sha256": "987dd6c2e0c2dee866fb5fc4e1faa6d0621176e6dccffe318e226ca8a59cdff0"
+    },
+    "dsp/v75/libQnnHtpV75Skel.so": {
+      "bytes": 13001940,
+      "sha256": "980480ac816ceb2b5d56eaeff1020cb911dfe455d9b404535b23bf2657ab3f5b"
+    },
+    "dsp/v75/libQnnNetRunDirectV75Skel.so": {
+      "bytes": 2445828,
+      "sha256": "f89b110f654919365b976102d4cab66436141983563228a4891fd9e3385b75d3"
+    },
+    "dsp/v75/libQnnSaver.so": {
+      "bytes": 310264,
+      "sha256": "068e7988802e4c61c6b3adbd9551af8850ca595b29970463f6bd640e3f41d9e3"
+    },
+    "dsp/v75/libQnnSystem.so": {
+      "bytes": 217052,
+      "sha256": "b46c47176f8dfdf9eeaff436d81d8a8b3168412e27f107c84255af12e1aabd2b"
+    }
+  },
+  "09e39e21afa570e66351002a649996573225a0b74e76b077e8893385445016a5": {
+    "dsp/v79/libCalculator_skel.so": {
+      "bytes": 5656,
+      "sha256": "6323e863e0354c142d52518de5966b0b997ab78dd64453711229a489c0f6213e"
+    },
+    "dsp/v79/libQnnHexagonSkel_dspApp.so": {
+      "bytes": 31004,
+      "sha256": "ec7755bdb5a675a2a9a6c80ae573468a1d5aed103393ce8b12b6065277e10044"
+    },
+    "dsp/v79/libQnnHtpNetRunExtensions.so": {
+      "bytes": 749784,
+      "sha256": "552598d6849a97b61915e0cf16704820a117266bf3693e2159a58c02c04d2063"
+    },
+    "dsp/v79/libQnnHtpV79.so": {
+      "bytes": 13660536,
+      "sha256": "6da87467d7ff522ed77db87852d46aaa50f77b1ba19ebfa259c86fd994d62da8"
+    },
+    "dsp/v79/libQnnHtpV79Skel.so": {
+      "bytes": 13224236,
+      "sha256": "3c2d9554d59c001fad28d43078f7df1226f4f6bdf6e88499ead972ee1282f3a5"
+    },
+    "dsp/v79/libQnnNetRunDirectV79Skel.so": {
+      "bytes": 2462208,
+      "sha256": "0cd44b2243da145018064a37a3a0ae90a1ec7cf188a9ca8ce32d9987da248eb3"
+    },
+    "dsp/v79/libQnnSaver.so": {
+      "bytes": 326644,
+      "sha256": "8630da8c42b723c51efc78ca88115bb1fd4e476adf710c1d25fa6bdfba05d30c"
+    },
+    "dsp/v79/libQnnSystem.so": {
+      "bytes": 217052,
+      "sha256": "55591d87348cffc2caf68a7062be04bfd67b96ae9d6bc11955daf105cceb2c40"
+    }
+  },
+  "5546309a144b26a7ba4bf44f05418ea2d16d7371ad103233342dee27d01ff152": {
+    "dsp/v81/libCalculator_skel.so": {
+      "bytes": 5744,
+      "sha256": "50ec62aa4d8e811a0a84f636515a1a4a24bda33176190772322ae9d40f47273c"
+    },
+    "dsp/v81/libQnnHexagonSkel_dspApp.so": {
+      "bytes": 260952,
+      "sha256": "4398e86dafa2a6fd13144d98b4ba2099654fdec9f8ff48e5f4b31bd647638bb4"
+    },
+    "dsp/v81/libQnnHtpNetRunExtensions.so": {
+      "bytes": 1391948,
+      "sha256": "b3d907ee45e87b832418ff521efde2a738f931ee9150973b1b74598cd119bac6"
+    },
+    "dsp/v81/libQnnHtpV81.so": {
+      "bytes": 14638936,
+      "sha256": "278a4c11fe93baa49a73e2bb34d5c887d19ab5aa78253c7c9d6e7d4da7a492b0"
+    },
+    "dsp/v81/libQnnHtpV81Skel.so": {
+      "bytes": 14206988,
+      "sha256": "47e3dac2df82e398c219be00db130cfb587b8b358e4c466a947b1342abd842e4"
+    },
+    "dsp/v81/libQnnNetRunDirectV81Skel.so": {
+      "bytes": 3099512,
+      "sha256": "98fd6d5467e8778ae23398ff52b16bed0d0ad051ab10ffebcb3a908e2f5214af"
+    },
+    "dsp/v81/libQnnSaver.so": {
+      "bytes": 944276,
+      "sha256": "bb9c338cefc485c324be5202e99580ec10fa248a32e7b1da612e08a30716a29b"
+    },
+    "dsp/v81/libQnnSystem.so": {
+      "bytes": 826512,
+      "sha256": "ccfc27ff654fe35e2fb1869d6a0f1a8321f824c00917be0cbba79c9942909a58"
+    }
+  }
+}

@@ -1,0 +1,3345 @@
+[
+  {
+    "classId": 0,
+    "enLabel": "Person",
+    "primaryVi": "người",
+    "synonymsVi": [
+      "người",
+      "con người"
+    ]
+  },
+  {
+    "classId": 1,
+    "enLabel": "Sneakers",
+    "primaryVi": "giày thể thao",
+    "synonymsVi": [
+      "giày thể thao",
+      "giày chạy bộ",
+      "giày vải"
+    ]
+  },
+  {
+    "classId": 2,
+    "enLabel": "Chair",
+    "primaryVi": "ghế tựa",
+    "synonymsVi": [
+      "ghế tựa",
+      "ghế ngồi",
+      "ghế"
+    ]
+  },
+  {
+    "classId": 3,
+    "enLabel": "Other Shoes",
+    "primaryVi": "giày da thường",
+    "synonymsVi": [
+      "giày da thường",
+      "đôi giày",
+      "giày đi bộ"
+    ]
+  },
+  {
+    "classId": 4,
+    "enLabel": "Hat",
+    "primaryVi": "mũ đội đầu",
+    "synonymsVi": [
+      "mũ đội đầu",
+      "mũ",
+      "nón",
+      "mũ lưỡi trai",
+      "cái nón"
+    ]
+  },
+  {
+    "classId": 5,
+    "enLabel": "Car",
+    "primaryVi": "ô tô",
+    "synonymsVi": [
+      "ô tô",
+      "xe hơi",
+      "xe con"
+    ]
+  },
+  {
+    "classId": 6,
+    "enLabel": "Lamp",
+    "primaryVi": "đèn bàn",
+    "synonymsVi": [
+      "đèn bàn",
+      "đèn ngủ",
+      "đèn đọc sách"
+    ]
+  },
+  {
+    "classId": 7,
+    "enLabel": "Glasses",
+    "primaryVi": "kính mắt",
+    "synonymsVi": [
+      "kính mắt",
+      "mắt kính",
+      "kính cận",
+      "kính râm"
+    ]
+  },
+  {
+    "classId": 8,
+    "enLabel": "Bottle",
+    "primaryVi": "chai nước",
+    "synonymsVi": [
+      "chai nước",
+      "cái chai",
+      "lọ nước"
+    ]
+  },
+  {
+    "classId": 9,
+    "enLabel": "Desk",
+    "primaryVi": "bàn làm việc",
+    "synonymsVi": [
+      "bàn làm việc",
+      "bàn học"
+    ]
+  },
+  {
+    "classId": 10,
+    "enLabel": "Cup",
+    "primaryVi": "cốc nước",
+    "synonymsVi": [
+      "cốc nước",
+      "cái cốc",
+      "tách trà",
+      "ly uống nước"
+    ]
+  },
+  {
+    "classId": 11,
+    "enLabel": "Street Lights",
+    "primaryVi": "đèn đường",
+    "synonymsVi": [
+      "đèn đường",
+      "cột đèn đường"
+    ]
+  },
+  {
+    "classId": 12,
+    "enLabel": "Cabinet/shelf",
+    "primaryVi": "tủ kệ",
+    "synonymsVi": [
+      "tủ kệ",
+      "tủ đồ",
+      "kệ tủ",
+      "giá đựng đồ"
+    ]
+  },
+  {
+    "classId": 13,
+    "enLabel": "Handbag/Satchel",
+    "primaryVi": "túi xách",
+    "synonymsVi": [
+      "túi xách",
+      "túi",
+      "giỏ xách",
+      "túi đeo vai"
+    ]
+  },
+  {
+    "classId": 14,
+    "enLabel": "Bracelet",
+    "primaryVi": "vòng tay",
+    "synonymsVi": [
+      "vòng tay",
+      "lắc tay"
+    ]
+  },
+  {
+    "classId": 15,
+    "enLabel": "Plate",
+    "primaryVi": "đĩa ăn",
+    "synonymsVi": [
+      "đĩa ăn",
+      "cái đĩa",
+      "đĩa đựng thức ăn"
+    ]
+  },
+  {
+    "classId": 16,
+    "enLabel": "Picture/Frame",
+    "primaryVi": "khung ảnh",
+    "synonymsVi": [
+      "khung ảnh",
+      "bức tranh",
+      "tranh treo tường"
+    ]
+  },
+  {
+    "classId": 17,
+    "enLabel": "Helmet",
+    "primaryVi": "mũ bảo hiểm",
+    "synonymsVi": [
+      "mũ bảo hiểm",
+      "nón bảo hiểm"
+    ]
+  },
+  {
+    "classId": 18,
+    "enLabel": "Book",
+    "primaryVi": "quyển sách",
+    "synonymsVi": [
+      "quyển sách",
+      "cuốn sách",
+      "sách đọc",
+      "tập vở"
+    ]
+  },
+  {
+    "classId": 19,
+    "enLabel": "Gloves",
+    "primaryVi": "găng tay",
+    "synonymsVi": [
+      "găng tay",
+      "bao tay"
+    ]
+  },
+  {
+    "classId": 20,
+    "enLabel": "Storage box",
+    "primaryVi": "hộp đựng đồ",
+    "synonymsVi": [
+      "hộp đựng đồ",
+      "hộp nhựa",
+      "thùng đựng đồ"
+    ]
+  },
+  {
+    "classId": 21,
+    "enLabel": "Boat",
+    "primaryVi": "thuyền",
+    "synonymsVi": [
+      "thuyền",
+      "con thuyền",
+      "xuồng máy"
+    ]
+  },
+  {
+    "classId": 22,
+    "enLabel": "Leather Shoes",
+    "primaryVi": "giày da",
+    "synonymsVi": [
+      "giày da",
+      "giày tây"
+    ]
+  },
+  {
+    "classId": 23,
+    "enLabel": "Flower",
+    "primaryVi": "bông hoa",
+    "synonymsVi": [
+      "bông hoa",
+      "cành hoa",
+      "bó hoa"
+    ]
+  },
+  {
+    "classId": 24,
+    "enLabel": "Bench",
+    "primaryVi": "ghế dài",
+    "synonymsVi": [
+      "ghế dài",
+      "băng ghế"
+    ]
+  },
+  {
+    "classId": 25,
+    "enLabel": "Potted Plant",
+    "primaryVi": "chậu cây",
+    "synonymsVi": [
+      "chậu cây",
+      "cây cảnh"
+    ]
+  },
+  {
+    "classId": 26,
+    "enLabel": "Bowl/Basin",
+    "primaryVi": "bát ăn",
+    "synonymsVi": [
+      "bát ăn",
+      "bát",
+      "tô",
+      "chén ăn"
+    ]
+  },
+  {
+    "classId": 27,
+    "enLabel": "Flag",
+    "primaryVi": "lá cờ",
+    "synonymsVi": [
+      "lá cờ",
+      "cờ treo"
+    ]
+  },
+  {
+    "classId": 28,
+    "enLabel": "Pillow",
+    "primaryVi": "gối nằm",
+    "synonymsVi": [
+      "gối nằm",
+      "gối",
+      "gối ôm"
+    ]
+  },
+  {
+    "classId": 29,
+    "enLabel": "Boots",
+    "primaryVi": "giày cao cổ",
+    "synonymsVi": [
+      "giày cao cổ",
+      "giày ủng"
+    ]
+  },
+  {
+    "classId": 30,
+    "enLabel": "Vase",
+    "primaryVi": "lọ hoa",
+    "synonymsVi": [
+      "lọ hoa",
+      "bình hoa"
+    ]
+  },
+  {
+    "classId": 31,
+    "enLabel": "Microphone",
+    "primaryVi": "mi crô",
+    "synonymsVi": [
+      "mi crô",
+      "micrô",
+      "tay cầm thu âm"
+    ]
+  },
+  {
+    "classId": 32,
+    "enLabel": "Necklace",
+    "primaryVi": "vòng cổ",
+    "synonymsVi": [
+      "vòng cổ",
+      "dây chuyền"
+    ]
+  },
+  {
+    "classId": 33,
+    "enLabel": "Ring",
+    "primaryVi": "chiếc nhẫn",
+    "synonymsVi": [
+      "chiếc nhẫn",
+      "nhẫn đeo tay"
+    ]
+  },
+  {
+    "classId": 34,
+    "enLabel": "SUV",
+    "primaryVi": "xe gầm cao",
+    "synonymsVi": [
+      "xe gầm cao",
+      "xe đa dụng"
+    ]
+  },
+  {
+    "classId": 35,
+    "enLabel": "Wine Glass",
+    "primaryVi": "ly rượu vang",
+    "synonymsVi": [
+      "ly rượu vang",
+      "cốc rượu vang"
+    ]
+  },
+  {
+    "classId": 36,
+    "enLabel": "Belt",
+    "primaryVi": "thắt lưng",
+    "synonymsVi": [
+      "thắt lưng",
+      "dây nịt"
+    ]
+  },
+  {
+    "classId": 37,
+    "enLabel": "Monitor/TV",
+    "primaryVi": "ti vi",
+    "synonymsVi": [
+      "ti vi",
+      "tivi",
+      "màn hình máy tính",
+      "màn hình ti vi"
+    ]
+  },
+  {
+    "classId": 38,
+    "enLabel": "Backpack",
+    "primaryVi": "ba lô",
+    "synonymsVi": [
+      "ba lô",
+      "balo",
+      "cặp sách",
+      "túi đeo lưng"
+    ]
+  },
+  {
+    "classId": 39,
+    "enLabel": "Umbrella",
+    "primaryVi": "cái ô",
+    "synonymsVi": [
+      "cái ô",
+      "cây dù",
+      "ô che mưa",
+      "dù che nắng"
+    ]
+  },
+  {
+    "classId": 40,
+    "enLabel": "Traffic Light",
+    "primaryVi": "đèn giao thông",
+    "synonymsVi": [
+      "đèn giao thông",
+      "đèn tín hiệu giao thông"
+    ]
+  },
+  {
+    "classId": 41,
+    "enLabel": "Speaker",
+    "primaryVi": "loa phát thanh",
+    "synonymsVi": [
+      "loa phát thanh",
+      "loa nghe nhạc",
+      "loa thùng"
+    ]
+  },
+  {
+    "classId": 42,
+    "enLabel": "Watch",
+    "primaryVi": "đồng hồ đeo tay",
+    "synonymsVi": [
+      "đồng hồ đeo tay",
+      "đồng hồ tay"
+    ]
+  },
+  {
+    "classId": 43,
+    "enLabel": "Tie",
+    "primaryVi": "cà vạt",
+    "synonymsVi": [
+      "cà vạt"
+    ]
+  },
+  {
+    "classId": 44,
+    "enLabel": "Trash bin Can",
+    "primaryVi": "thùng rác",
+    "synonymsVi": [
+      "thùng rác",
+      "sọt rác",
+      "giỏ rác"
+    ]
+  },
+  {
+    "classId": 45,
+    "enLabel": "Slippers",
+    "primaryVi": "dép lê",
+    "synonymsVi": [
+      "dép lê",
+      "dép",
+      "dép đi trong nhà",
+      "đôi dép"
+    ]
+  },
+  {
+    "classId": 46,
+    "enLabel": "Bicycle",
+    "primaryVi": "xe đạp",
+    "synonymsVi": [
+      "xe đạp"
+    ]
+  },
+  {
+    "classId": 47,
+    "enLabel": "Stool",
+    "primaryVi": "ghế đẩu",
+    "synonymsVi": [
+      "ghế đẩu",
+      "ghế thấp không tựa"
+    ]
+  },
+  {
+    "classId": 48,
+    "enLabel": "Barrel/bucket",
+    "primaryVi": "xô nước",
+    "synonymsVi": [
+      "xô nước",
+      "thùng phi",
+      "cái xô"
+    ]
+  },
+  {
+    "classId": 49,
+    "enLabel": "Van",
+    "primaryVi": "xe tải nhỏ",
+    "synonymsVi": [
+      "xe tải nhỏ",
+      "xe thùng kín"
+    ]
+  },
+  {
+    "classId": 50,
+    "enLabel": "Couch",
+    "primaryVi": "ghế sô pha",
+    "synonymsVi": [
+      "ghế sô pha",
+      "sô pha",
+      "sa lông",
+      "ghế dài phòng khách"
+    ]
+  },
+  {
+    "classId": 51,
+    "enLabel": "Sandals",
+    "primaryVi": "dép quai hậu",
+    "synonymsVi": [
+      "dép quai hậu",
+      "dép có quai"
+    ]
+  },
+  {
+    "classId": 52,
+    "enLabel": "Basket",
+    "primaryVi": "giỏ đựng đồ",
+    "synonymsVi": [
+      "giỏ đựng đồ",
+      "cái rổ",
+      "làn đi chợ"
+    ]
+  },
+  {
+    "classId": 53,
+    "enLabel": "Drum",
+    "primaryVi": "cái trống",
+    "synonymsVi": [
+      "cái trống",
+      "trống đánh",
+      "mặt trống"
+    ]
+  },
+  {
+    "classId": 54,
+    "enLabel": "Pen/Pencil",
+    "primaryVi": "bút viết",
+    "synonymsVi": [
+      "bút viết",
+      "cây bút",
+      "bút bi",
+      "bút chì"
+    ]
+  },
+  {
+    "classId": 55,
+    "enLabel": "Bus",
+    "primaryVi": "xe buýt",
+    "synonymsVi": [
+      "xe buýt",
+      "xe khách"
+    ]
+  },
+  {
+    "classId": 56,
+    "enLabel": "Wild Bird",
+    "primaryVi": "con chim",
+    "synonymsVi": [
+      "con chim",
+      "chim trời"
+    ]
+  },
+  {
+    "classId": 57,
+    "enLabel": "High Heels",
+    "primaryVi": "giày cao gót",
+    "synonymsVi": [
+      "giày cao gót"
+    ]
+  },
+  {
+    "classId": 58,
+    "enLabel": "Motorcycle",
+    "primaryVi": "xe máy",
+    "synonymsVi": [
+      "xe máy",
+      "xe mô tô",
+      "xe gắn máy"
+    ]
+  },
+  {
+    "classId": 59,
+    "enLabel": "Guitar",
+    "primaryVi": "đàn ghi ta",
+    "synonymsVi": [
+      "đàn ghi ta",
+      "cây đàn dây"
+    ]
+  },
+  {
+    "classId": 60,
+    "enLabel": "Carpet",
+    "primaryVi": "tấm thảm",
+    "synonymsVi": [
+      "tấm thảm",
+      "thảm trải sàn"
+    ]
+  },
+  {
+    "classId": 61,
+    "enLabel": "Cell Phone",
+    "primaryVi": "điện thoại di động",
+    "synonymsVi": [
+      "điện thoại di động",
+      "điện thoại",
+      "máy điện thoại"
+    ]
+  },
+  {
+    "classId": 62,
+    "enLabel": "Bread",
+    "primaryVi": "bánh mì",
+    "synonymsVi": [
+      "bánh mì",
+      "ổ bánh mì"
+    ]
+  },
+  {
+    "classId": 63,
+    "enLabel": "Camera",
+    "primaryVi": "máy ảnh",
+    "synonymsVi": [
+      "máy ảnh",
+      "máy chụp ảnh",
+      "máy chụp hình"
+    ]
+  },
+  {
+    "classId": 64,
+    "enLabel": "Canned",
+    "primaryVi": "đồ hộp",
+    "synonymsVi": [
+      "đồ hộp",
+      "lon đồ hộp"
+    ]
+  },
+  {
+    "classId": 65,
+    "enLabel": "Truck",
+    "primaryVi": "xe tải",
+    "synonymsVi": [
+      "xe tải",
+      "ô tô tải"
+    ]
+  },
+  {
+    "classId": 66,
+    "enLabel": "Traffic cone",
+    "primaryVi": "cọc tiêu giao thông",
+    "synonymsVi": [
+      "cọc tiêu giao thông",
+      "cọc chóp giao thông"
+    ]
+  },
+  {
+    "classId": 67,
+    "enLabel": "Cymbal",
+    "primaryVi": "chũm chọe",
+    "synonymsVi": [
+      "chũm chọe",
+      "não bạt"
+    ]
+  },
+  {
+    "classId": 68,
+    "enLabel": "Lifesaver",
+    "primaryVi": "phao cứu sinh",
+    "synonymsVi": [
+      "phao cứu sinh",
+      "phao tròn"
+    ]
+  },
+  {
+    "classId": 69,
+    "enLabel": "Towel",
+    "primaryVi": "khăn tắm",
+    "synonymsVi": [
+      "khăn tắm",
+      "khăn",
+      "khăn mặt",
+      "khăn bông",
+      "khăn lau"
+    ]
+  },
+  {
+    "classId": 70,
+    "enLabel": "Stuffed Toy",
+    "primaryVi": "thú nhồi bông",
+    "synonymsVi": [
+      "thú nhồi bông",
+      "gấu bông",
+      "đồ chơi nhồi bông"
+    ]
+  },
+  {
+    "classId": 71,
+    "enLabel": "Candle",
+    "primaryVi": "cây nến",
+    "synonymsVi": [
+      "cây nến",
+      "nến thắp sáng",
+      "đèn cầy"
+    ]
+  },
+  {
+    "classId": 72,
+    "enLabel": "Sailboat",
+    "primaryVi": "thuyền buồm",
+    "synonymsVi": [
+      "thuyền buồm"
+    ]
+  },
+  {
+    "classId": 73,
+    "enLabel": "Laptop",
+    "primaryVi": "máy tính xách tay",
+    "synonymsVi": [
+      "máy tính xách tay",
+      "máy tính gập"
+    ]
+  },
+  {
+    "classId": 74,
+    "enLabel": "Awning",
+    "primaryVi": "mái hiên",
+    "synonymsVi": [
+      "mái hiên",
+      "mái che nắng"
+    ]
+  },
+  {
+    "classId": 75,
+    "enLabel": "Bed",
+    "primaryVi": "giường ngủ",
+    "synonymsVi": [
+      "giường ngủ",
+      "cái giường"
+    ]
+  },
+  {
+    "classId": 76,
+    "enLabel": "Faucet",
+    "primaryVi": "vòi nước",
+    "synonymsVi": [
+      "vòi nước",
+      "vòi rửa"
+    ]
+  },
+  {
+    "classId": 77,
+    "enLabel": "Tent",
+    "primaryVi": "lều cắm trại",
+    "synonymsVi": [
+      "lều cắm trại",
+      "lều vải",
+      "cái lều"
+    ]
+  },
+  {
+    "classId": 78,
+    "enLabel": "Horse",
+    "primaryVi": "con ngựa",
+    "synonymsVi": [
+      "con ngựa"
+    ]
+  },
+  {
+    "classId": 79,
+    "enLabel": "Mirror",
+    "primaryVi": "gương soi",
+    "synonymsVi": [
+      "gương soi",
+      "cái gương",
+      "tấm gương"
+    ]
+  },
+  {
+    "classId": 80,
+    "enLabel": "Power outlet",
+    "primaryVi": "ổ cắm điện",
+    "synonymsVi": [
+      "ổ cắm điện",
+      "ổ điện"
+    ]
+  },
+  {
+    "classId": 81,
+    "enLabel": "Sink",
+    "primaryVi": "bồn rửa",
+    "synonymsVi": [
+      "bồn rửa",
+      "chậu rửa",
+      "bồn rửa bát",
+      "bồn rửa mặt"
+    ]
+  },
+  {
+    "classId": 82,
+    "enLabel": "Apple",
+    "primaryVi": "quả táo",
+    "synonymsVi": [
+      "quả táo",
+      "trái táo"
+    ]
+  },
+  {
+    "classId": 83,
+    "enLabel": "Air Conditioner",
+    "primaryVi": "máy điều hòa",
+    "synonymsVi": [
+      "máy điều hòa",
+      "máy lạnh"
+    ]
+  },
+  {
+    "classId": 84,
+    "enLabel": "Knife",
+    "primaryVi": "con dao",
+    "synonymsVi": [
+      "con dao",
+      "dao bếp",
+      "dao cắt"
+    ]
+  },
+  {
+    "classId": 85,
+    "enLabel": "Hockey Stick",
+    "primaryVi": "gậy khúc côn cầu",
+    "synonymsVi": [
+      "gậy khúc côn cầu"
+    ]
+  },
+  {
+    "classId": 86,
+    "enLabel": "Paddle",
+    "primaryVi": "mái chèo",
+    "synonymsVi": [
+      "mái chèo",
+      "tay chèo"
+    ]
+  },
+  {
+    "classId": 87,
+    "enLabel": "Pickup Truck",
+    "primaryVi": "xe bán tải",
+    "synonymsVi": [
+      "xe bán tải"
+    ]
+  },
+  {
+    "classId": 88,
+    "enLabel": "Fork",
+    "primaryVi": "cái nĩa",
+    "synonymsVi": [
+      "cái nĩa",
+      "nĩa ăn"
+    ]
+  },
+  {
+    "classId": 89,
+    "enLabel": "Traffic Sign",
+    "primaryVi": "biển báo giao thông",
+    "synonymsVi": [
+      "biển báo giao thông",
+      "biển chỉ dẫn đường"
+    ]
+  },
+  {
+    "classId": 90,
+    "enLabel": "Balloon",
+    "primaryVi": "bóng bay",
+    "synonymsVi": [
+      "bóng bay",
+      "quả bóng bay"
+    ]
+  },
+  {
+    "classId": 91,
+    "enLabel": "Tripod",
+    "primaryVi": "chân máy ảnh",
+    "synonymsVi": [
+      "chân máy ảnh",
+      "giá ba chân"
+    ]
+  },
+  {
+    "classId": 92,
+    "enLabel": "Dog",
+    "primaryVi": "con chó",
+    "synonymsVi": [
+      "con chó",
+      "chú chó"
+    ]
+  },
+  {
+    "classId": 93,
+    "enLabel": "Spoon",
+    "primaryVi": "cái thìa",
+    "synonymsVi": [
+      "cái thìa",
+      "cái muỗng",
+      "thìa ăn"
+    ]
+  },
+  {
+    "classId": 94,
+    "enLabel": "Clock",
+    "primaryVi": "đồng hồ treo tường",
+    "synonymsVi": [
+      "đồng hồ treo tường",
+      "đồng hồ báo thức",
+      "đồng hồ bàn"
+    ]
+  },
+  {
+    "classId": 95,
+    "enLabel": "Pot",
+    "primaryVi": "cái nồi",
+    "synonymsVi": [
+      "cái nồi",
+      "nồi nấu",
+      "xoong nồi"
+    ]
+  },
+  {
+    "classId": 96,
+    "enLabel": "Cow",
+    "primaryVi": "con bò",
+    "synonymsVi": [
+      "con bò",
+      "bò sữa"
+    ]
+  },
+  {
+    "classId": 97,
+    "enLabel": "Cake",
+    "primaryVi": "bánh kem",
+    "synonymsVi": [
+      "bánh kem",
+      "bánh sinh nhật",
+      "bánh ngọt"
+    ]
+  },
+  {
+    "classId": 98,
+    "enLabel": "Dining Table",
+    "primaryVi": "bàn ăn",
+    "synonymsVi": [
+      "bàn ăn",
+      "cái bàn",
+      "bàn",
+      "bàn cơm"
+    ]
+  },
+  {
+    "classId": 99,
+    "enLabel": "Sheep",
+    "primaryVi": "con cừu",
+    "synonymsVi": [
+      "con cừu"
+    ]
+  },
+  {
+    "classId": 100,
+    "enLabel": "Hanger",
+    "primaryVi": "móc treo quần áo",
+    "synonymsVi": [
+      "móc treo quần áo",
+      "móc áo"
+    ]
+  },
+  {
+    "classId": 101,
+    "enLabel": "Blackboard/Whiteboard",
+    "primaryVi": "bảng viết",
+    "synonymsVi": [
+      "bảng viết",
+      "bảng đen",
+      "bảng trắng"
+    ]
+  },
+  {
+    "classId": 102,
+    "enLabel": "Napkin",
+    "primaryVi": "khăn ăn",
+    "synonymsVi": [
+      "khăn ăn",
+      "khăn trải bàn nhỏ"
+    ]
+  },
+  {
+    "classId": 103,
+    "enLabel": "Other Fish",
+    "primaryVi": "con cá",
+    "synonymsVi": [
+      "con cá",
+      "cá bơi"
+    ]
+  },
+  {
+    "classId": 104,
+    "enLabel": "Orange/Tangerine",
+    "primaryVi": "quả cam",
+    "synonymsVi": [
+      "quả cam",
+      "quả quýt",
+      "trái cam"
+    ]
+  },
+  {
+    "classId": 105,
+    "enLabel": "Toiletry",
+    "primaryVi": "đồ vệ sinh cá nhân",
+    "synonymsVi": [
+      "đồ vệ sinh cá nhân",
+      "lọ sữa tắm dầu gội"
+    ]
+  },
+  {
+    "classId": 106,
+    "enLabel": "Keyboard",
+    "primaryVi": "bàn phím",
+    "synonymsVi": [
+      "bàn phím",
+      "bàn phím máy tính"
+    ]
+  },
+  {
+    "classId": 107,
+    "enLabel": "Tomato",
+    "primaryVi": "cà chua",
+    "synonymsVi": [
+      "cà chua",
+      "quả cà chua"
+    ]
+  },
+  {
+    "classId": 108,
+    "enLabel": "Lantern",
+    "primaryVi": "đèn lồng",
+    "synonymsVi": [
+      "đèn lồng",
+      "đèn bão"
+    ]
+  },
+  {
+    "classId": 109,
+    "enLabel": "Machinery Vehicle",
+    "primaryVi": "xe công trình",
+    "synonymsVi": [
+      "xe công trình",
+      "máy xúc đất",
+      "xe ủi"
+    ]
+  },
+  {
+    "classId": 110,
+    "enLabel": "Fan",
+    "primaryVi": "quạt máy",
+    "synonymsVi": [
+      "quạt máy",
+      "quạt",
+      "cái quạt",
+      "quạt điện"
+    ]
+  },
+  {
+    "classId": 111,
+    "enLabel": "Green Vegetables",
+    "primaryVi": "rau xanh",
+    "synonymsVi": [
+      "rau xanh",
+      "rau cải",
+      "bó rau"
+    ]
+  },
+  {
+    "classId": 112,
+    "enLabel": "Banana",
+    "primaryVi": "quả chuối",
+    "synonymsVi": [
+      "quả chuối",
+      "nải chuối"
+    ]
+  },
+  {
+    "classId": 113,
+    "enLabel": "Baseball Glove",
+    "primaryVi": "găng bóng chày",
+    "synonymsVi": [
+      "găng bóng chày",
+      "găng tay bóng chày"
+    ]
+  },
+  {
+    "classId": 114,
+    "enLabel": "Airplane",
+    "primaryVi": "máy bay",
+    "synonymsVi": [
+      "máy bay",
+      "tàu bay"
+    ]
+  },
+  {
+    "classId": 115,
+    "enLabel": "Mouse",
+    "primaryVi": "chuột máy tính",
+    "synonymsVi": [
+      "chuột máy tính",
+      "con chuột máy tính"
+    ]
+  },
+  {
+    "classId": 116,
+    "enLabel": "Train",
+    "primaryVi": "tàu hỏa",
+    "synonymsVi": [
+      "tàu hỏa",
+      "xe lửa"
+    ]
+  },
+  {
+    "classId": 117,
+    "enLabel": "Pumpkin",
+    "primaryVi": "bí ngô",
+    "synonymsVi": [
+      "bí ngô",
+      "bí đỏ",
+      "quả bí đỏ"
+    ]
+  },
+  {
+    "classId": 118,
+    "enLabel": "Soccer",
+    "primaryVi": "bóng đá",
+    "synonymsVi": [
+      "bóng đá",
+      "quả bóng đá"
+    ]
+  },
+  {
+    "classId": 119,
+    "enLabel": "Skiboard",
+    "primaryVi": "ván trượt tuyết đôi",
+    "synonymsVi": [
+      "ván trượt tuyết đôi",
+      "ván trượt tuyết"
+    ]
+  },
+  {
+    "classId": 120,
+    "enLabel": "Luggage",
+    "primaryVi": "va li",
+    "synonymsVi": [
+      "va li",
+      "vali",
+      "va li kéo",
+      "hành lý"
+    ]
+  },
+  {
+    "classId": 121,
+    "enLabel": "Nightstand",
+    "primaryVi": "tủ đầu giường",
+    "synonymsVi": [
+      "tủ đầu giường",
+      "bàn nhỏ cạnh giường"
+    ]
+  },
+  {
+    "classId": 122,
+    "enLabel": "Tea pot",
+    "primaryVi": "ấm pha trà",
+    "synonymsVi": [
+      "ấm pha trà",
+      "bình trà"
+    ]
+  },
+  {
+    "classId": 123,
+    "enLabel": "Telephone",
+    "primaryVi": "điện thoại bàn",
+    "synonymsVi": [
+      "điện thoại bàn",
+      "máy điện thoại cố định"
+    ]
+  },
+  {
+    "classId": 124,
+    "enLabel": "Trolley",
+    "primaryVi": "xe đẩy hàng",
+    "synonymsVi": [
+      "xe đẩy hàng",
+      "xe kéo hàng"
+    ]
+  },
+  {
+    "classId": 125,
+    "enLabel": "Head Phone",
+    "primaryVi": "tai nghe chụp tai",
+    "synonymsVi": [
+      "tai nghe chụp tai",
+      "tai nghe trùm đầu"
+    ]
+  },
+  {
+    "classId": 126,
+    "enLabel": "Sports Car",
+    "primaryVi": "xe thể thao",
+    "synonymsVi": [
+      "xe thể thao",
+      "ô tô thể thao"
+    ]
+  },
+  {
+    "classId": 127,
+    "enLabel": "Stop Sign",
+    "primaryVi": "biển dừng",
+    "synonymsVi": [
+      "biển dừng",
+      "biển báo dừng lại"
+    ]
+  },
+  {
+    "classId": 128,
+    "enLabel": "Dessert",
+    "primaryVi": "món tráng miệng",
+    "synonymsVi": [
+      "món tráng miệng",
+      "đồ ngọt tráng miệng"
+    ]
+  },
+  {
+    "classId": 129,
+    "enLabel": "Scooter",
+    "primaryVi": "xe tay ga",
+    "synonymsVi": [
+      "xe tay ga",
+      "xe trượt hai bánh"
+    ]
+  },
+  {
+    "classId": 130,
+    "enLabel": "Stroller",
+    "primaryVi": "xe đẩy trẻ em",
+    "synonymsVi": [
+      "xe đẩy trẻ em",
+      "xe đẩy em bé"
+    ]
+  },
+  {
+    "classId": 131,
+    "enLabel": "Crane",
+    "primaryVi": "cần cẩu",
+    "synonymsVi": [
+      "cần cẩu",
+      "xe cẩu"
+    ]
+  },
+  {
+    "classId": 132,
+    "enLabel": "Remote",
+    "primaryVi": "điều khiển từ xa",
+    "synonymsVi": [
+      "điều khiển từ xa",
+      "điều khiển tivi",
+      "cái điều khiển"
+    ]
+  },
+  {
+    "classId": 133,
+    "enLabel": "Refrigerator",
+    "primaryVi": "tủ lạnh",
+    "synonymsVi": [
+      "tủ lạnh"
+    ]
+  },
+  {
+    "classId": 134,
+    "enLabel": "Oven",
+    "primaryVi": "lò nướng",
+    "synonymsVi": [
+      "lò nướng",
+      "lò nướng bánh"
+    ]
+  },
+  {
+    "classId": 135,
+    "enLabel": "Lemon",
+    "primaryVi": "quả chanh",
+    "synonymsVi": [
+      "quả chanh",
+      "trái chanh"
+    ]
+  },
+  {
+    "classId": 136,
+    "enLabel": "Duck",
+    "primaryVi": "con vịt",
+    "synonymsVi": [
+      "con vịt"
+    ]
+  },
+  {
+    "classId": 137,
+    "enLabel": "Baseball Bat",
+    "primaryVi": "gậy bóng chày",
+    "synonymsVi": [
+      "gậy bóng chày"
+    ]
+  },
+  {
+    "classId": 138,
+    "enLabel": "Surveillance Camera",
+    "primaryVi": "máy quay giám sát",
+    "synonymsVi": [
+      "máy quay giám sát",
+      "máy quay an ninh"
+    ]
+  },
+  {
+    "classId": 139,
+    "enLabel": "Cat",
+    "primaryVi": "con mèo",
+    "synonymsVi": [
+      "con mèo",
+      "chú mèo"
+    ]
+  },
+  {
+    "classId": 140,
+    "enLabel": "Jug",
+    "primaryVi": "bình rót nước",
+    "synonymsVi": [
+      "bình rót nước",
+      "ca đựng nước"
+    ]
+  },
+  {
+    "classId": 141,
+    "enLabel": "Broccoli",
+    "primaryVi": "bông cải xanh",
+    "synonymsVi": [
+      "bông cải xanh",
+      "súp lơ xanh"
+    ]
+  },
+  {
+    "classId": 142,
+    "enLabel": "Piano",
+    "primaryVi": "đàn dương cầm",
+    "synonymsVi": [
+      "đàn dương cầm",
+      "đàn phím lớn"
+    ]
+  },
+  {
+    "classId": 143,
+    "enLabel": "Pizza",
+    "primaryVi": "bánh nướng dẹt kiểu Ý",
+    "synonymsVi": [
+      "bánh nướng dẹt kiểu Ý",
+      "bánh nướng tròn phô mai"
+    ]
+  },
+  {
+    "classId": 144,
+    "enLabel": "Elephant",
+    "primaryVi": "con voi",
+    "synonymsVi": [
+      "con voi"
+    ]
+  },
+  {
+    "classId": 145,
+    "enLabel": "Skateboard",
+    "primaryVi": "ván trượt",
+    "synonymsVi": [
+      "ván trượt",
+      "ván trượt bánh xe"
+    ]
+  },
+  {
+    "classId": 146,
+    "enLabel": "Surfboard",
+    "primaryVi": "ván lướt sóng",
+    "synonymsVi": [
+      "ván lướt sóng"
+    ]
+  },
+  {
+    "classId": 147,
+    "enLabel": "Gun",
+    "primaryVi": "khẩu súng",
+    "synonymsVi": [
+      "khẩu súng",
+      "súng đồ chơi"
+    ]
+  },
+  {
+    "classId": 148,
+    "enLabel": "Skating and Skiing shoes",
+    "primaryVi": "giày trượt băng",
+    "synonymsVi": [
+      "giày trượt băng",
+      "giày trượt tuyết"
+    ]
+  },
+  {
+    "classId": 149,
+    "enLabel": "Gas stove",
+    "primaryVi": "bếp ga",
+    "synonymsVi": [
+      "bếp ga",
+      "bếp nấu ăn"
+    ]
+  },
+  {
+    "classId": 150,
+    "enLabel": "Donut",
+    "primaryVi": "bánh rán vòng",
+    "synonymsVi": [
+      "bánh rán vòng",
+      "bánh vòng ngọt"
+    ]
+  },
+  {
+    "classId": 151,
+    "enLabel": "Bow Tie",
+    "primaryVi": "nơ cổ",
+    "synonymsVi": [
+      "nơ cổ",
+      "nơ đeo cổ"
+    ]
+  },
+  {
+    "classId": 152,
+    "enLabel": "Carrot",
+    "primaryVi": "cà rốt",
+    "synonymsVi": [
+      "cà rốt",
+      "củ cà rốt"
+    ]
+  },
+  {
+    "classId": 153,
+    "enLabel": "Toilet",
+    "primaryVi": "bồn cầu",
+    "synonymsVi": [
+      "bồn cầu",
+      "bệ vệ sinh"
+    ]
+  },
+  {
+    "classId": 154,
+    "enLabel": "Kite",
+    "primaryVi": "con diều",
+    "synonymsVi": [
+      "con diều",
+      "cánh diều"
+    ]
+  },
+  {
+    "classId": 155,
+    "enLabel": "Strawberry",
+    "primaryVi": "quả dâu tây",
+    "synonymsVi": [
+      "quả dâu tây",
+      "dâu tây"
+    ]
+  },
+  {
+    "classId": 156,
+    "enLabel": "Other Balls",
+    "primaryVi": "quả bóng",
+    "synonymsVi": [
+      "quả bóng",
+      "trái bóng",
+      "bóng đồ chơi"
+    ]
+  },
+  {
+    "classId": 157,
+    "enLabel": "Shovel",
+    "primaryVi": "cái xẻng",
+    "synonymsVi": [
+      "cái xẻng",
+      "xẻng xúc đất"
+    ]
+  },
+  {
+    "classId": 158,
+    "enLabel": "Pepper",
+    "primaryVi": "ớt chuông",
+    "synonymsVi": [
+      "ớt chuông",
+      "quả ớt"
+    ]
+  },
+  {
+    "classId": 159,
+    "enLabel": "Computer Box",
+    "primaryVi": "thùng máy tính",
+    "synonymsVi": [
+      "thùng máy tính",
+      "thân máy tính để bàn"
+    ]
+  },
+  {
+    "classId": 160,
+    "enLabel": "Toilet Paper",
+    "primaryVi": "giấy vệ sinh",
+    "synonymsVi": [
+      "giấy vệ sinh",
+      "cuộn giấy vệ sinh"
+    ]
+  },
+  {
+    "classId": 161,
+    "enLabel": "Cleaning Products",
+    "primaryVi": "chai tẩy rửa",
+    "synonymsVi": [
+      "chai tẩy rửa",
+      "nước lau dọn"
+    ]
+  },
+  {
+    "classId": 162,
+    "enLabel": "Chopsticks",
+    "primaryVi": "đôi đũa",
+    "synonymsVi": [
+      "đôi đũa",
+      "đũa ăn"
+    ]
+  },
+  {
+    "classId": 163,
+    "enLabel": "Microwave",
+    "primaryVi": "lò vi sóng",
+    "synonymsVi": [
+      "lò vi sóng"
+    ]
+  },
+  {
+    "classId": 164,
+    "enLabel": "Pigeon",
+    "primaryVi": "chim bồ câu",
+    "synonymsVi": [
+      "chim bồ câu",
+      "bồ câu"
+    ]
+  },
+  {
+    "classId": 165,
+    "enLabel": "Baseball",
+    "primaryVi": "bóng chày",
+    "synonymsVi": [
+      "bóng chày",
+      "quả bóng chày"
+    ]
+  },
+  {
+    "classId": 166,
+    "enLabel": "Cutting/chopping Board",
+    "primaryVi": "cái thớt",
+    "synonymsVi": [
+      "cái thớt",
+      "thớt thái thức ăn"
+    ]
+  },
+  {
+    "classId": 167,
+    "enLabel": "Coffee Table",
+    "primaryVi": "bàn trà",
+    "synonymsVi": [
+      "bàn trà",
+      "bàn uống nước"
+    ]
+  },
+  {
+    "classId": 168,
+    "enLabel": "Side Table",
+    "primaryVi": "bàn nhỏ cạnh ghế",
+    "synonymsVi": [
+      "bàn nhỏ cạnh ghế",
+      "bàn phụ nhỏ"
+    ]
+  },
+  {
+    "classId": 169,
+    "enLabel": "Scissors",
+    "primaryVi": "cái kéo",
+    "synonymsVi": [
+      "cái kéo",
+      "cây kéo",
+      "kéo cắt giấy"
+    ]
+  },
+  {
+    "classId": 170,
+    "enLabel": "Marker",
+    "primaryVi": "bút dạ",
+    "synonymsVi": [
+      "bút dạ",
+      "bút lông bảng",
+      "bút đánh dấu"
+    ]
+  },
+  {
+    "classId": 171,
+    "enLabel": "Pie",
+    "primaryVi": "bánh nướng nhân trái cây",
+    "synonymsVi": [
+      "bánh nướng nhân trái cây",
+      "bánh nhân nướng"
+    ]
+  },
+  {
+    "classId": 172,
+    "enLabel": "Ladder",
+    "primaryVi": "cái thang",
+    "synonymsVi": [
+      "cái thang",
+      "thang leo",
+      "thang gấp"
+    ]
+  },
+  {
+    "classId": 173,
+    "enLabel": "Snowboard",
+    "primaryVi": "ván trượt tuyết đơn",
+    "synonymsVi": [
+      "ván trượt tuyết đơn"
+    ]
+  },
+  {
+    "classId": 174,
+    "enLabel": "Cookies",
+    "primaryVi": "bánh quy",
+    "synonymsVi": [
+      "bánh quy",
+      "bánh quy giòn"
+    ]
+  },
+  {
+    "classId": 175,
+    "enLabel": "Radiator",
+    "primaryVi": "máy sưởi",
+    "synonymsVi": [
+      "máy sưởi",
+      "lò sưởi"
+    ]
+  },
+  {
+    "classId": 176,
+    "enLabel": "Fire Hydrant",
+    "primaryVi": "trụ nước cứu hỏa",
+    "synonymsVi": [
+      "trụ nước cứu hỏa",
+      "vòi nước chữa cháy"
+    ]
+  },
+  {
+    "classId": 177,
+    "enLabel": "Basketball",
+    "primaryVi": "bóng rổ",
+    "synonymsVi": [
+      "bóng rổ",
+      "quả bóng rổ"
+    ]
+  },
+  {
+    "classId": 178,
+    "enLabel": "Zebra",
+    "primaryVi": "ngựa vằn",
+    "synonymsVi": [
+      "ngựa vằn"
+    ]
+  },
+  {
+    "classId": 179,
+    "enLabel": "Grape",
+    "primaryVi": "chùm nho",
+    "synonymsVi": [
+      "chùm nho",
+      "quả nho"
+    ]
+  },
+  {
+    "classId": 180,
+    "enLabel": "Giraffe",
+    "primaryVi": "hươu cao cổ",
+    "synonymsVi": [
+      "hươu cao cổ"
+    ]
+  },
+  {
+    "classId": 181,
+    "enLabel": "Potato",
+    "primaryVi": "khoai tây",
+    "synonymsVi": [
+      "khoai tây",
+      "củ khoai tây"
+    ]
+  },
+  {
+    "classId": 182,
+    "enLabel": "Sausage",
+    "primaryVi": "xúc xích",
+    "synonymsVi": [
+      "xúc xích",
+      "cây xúc xích",
+      "lạp xưởng"
+    ]
+  },
+  {
+    "classId": 183,
+    "enLabel": "Tricycle",
+    "primaryVi": "xe ba bánh",
+    "synonymsVi": [
+      "xe ba bánh",
+      "xe đạp ba bánh"
+    ]
+  },
+  {
+    "classId": 184,
+    "enLabel": "Violin",
+    "primaryVi": "đàn vĩ cầm",
+    "synonymsVi": [
+      "đàn vĩ cầm",
+      "cây đàn kéo"
+    ]
+  },
+  {
+    "classId": 185,
+    "enLabel": "Egg",
+    "primaryVi": "quả trứng",
+    "synonymsVi": [
+      "quả trứng",
+      "trứng gà"
+    ]
+  },
+  {
+    "classId": 186,
+    "enLabel": "Fire Extinguisher",
+    "primaryVi": "bình chữa cháy",
+    "synonymsVi": [
+      "bình chữa cháy",
+      "bình cứu hỏa"
+    ]
+  },
+  {
+    "classId": 187,
+    "enLabel": "Candy",
+    "primaryVi": "viên kẹo",
+    "synonymsVi": [
+      "viên kẹo",
+      "kẹo ngọt",
+      "gói kẹo"
+    ]
+  },
+  {
+    "classId": 188,
+    "enLabel": "Fire Truck",
+    "primaryVi": "xe cứu hỏa",
+    "synonymsVi": [
+      "xe cứu hỏa",
+      "xe chữa cháy"
+    ]
+  },
+  {
+    "classId": 189,
+    "enLabel": "Billiards",
+    "primaryVi": "bàn bi a",
+    "synonymsVi": [
+      "bàn bi a",
+      "bi a"
+    ]
+  },
+  {
+    "classId": 190,
+    "enLabel": "Converter",
+    "primaryVi": "bộ chuyển nguồn",
+    "synonymsVi": [
+      "bộ chuyển nguồn",
+      "củ sạc chuyển đổi"
+    ]
+  },
+  {
+    "classId": 191,
+    "enLabel": "Bathtub",
+    "primaryVi": "bồn tắm",
+    "synonymsVi": [
+      "bồn tắm"
+    ]
+  },
+  {
+    "classId": 192,
+    "enLabel": "Wheelchair",
+    "primaryVi": "xe lăn",
+    "synonymsVi": [
+      "xe lăn"
+    ]
+  },
+  {
+    "classId": 193,
+    "enLabel": "Golf Club",
+    "primaryVi": "gậy đánh gôn",
+    "synonymsVi": [
+      "gậy đánh gôn"
+    ]
+  },
+  {
+    "classId": 194,
+    "enLabel": "Briefcase",
+    "primaryVi": "cặp tài liệu",
+    "synonymsVi": [
+      "cặp tài liệu",
+      "cặp xách công sở"
+    ]
+  },
+  {
+    "classId": 195,
+    "enLabel": "Cucumber",
+    "primaryVi": "dưa chuột",
+    "synonymsVi": [
+      "dưa chuột",
+      "dưa leo"
+    ]
+  },
+  {
+    "classId": 196,
+    "enLabel": "Cigar/Cigarette",
+    "primaryVi": "điếu thuốc lá",
+    "synonymsVi": [
+      "điếu thuốc lá",
+      "thuốc lá"
+    ]
+  },
+  {
+    "classId": 197,
+    "enLabel": "Paint Brush",
+    "primaryVi": "cọ vẽ",
+    "synonymsVi": [
+      "cọ vẽ",
+      "chổi sơn",
+      "bút lông vẽ"
+    ]
+  },
+  {
+    "classId": 198,
+    "enLabel": "Pear",
+    "primaryVi": "quả lê",
+    "synonymsVi": [
+      "quả lê",
+      "trái lê"
+    ]
+  },
+  {
+    "classId": 199,
+    "enLabel": "Heavy Truck",
+    "primaryVi": "xe tải hạng nặng",
+    "synonymsVi": [
+      "xe tải hạng nặng",
+      "xe đầu kéo"
+    ]
+  },
+  {
+    "classId": 200,
+    "enLabel": "Hamburger",
+    "primaryVi": "bánh mì kẹp thịt",
+    "synonymsVi": [
+      "bánh mì kẹp thịt",
+      "bánh kẹp tròn"
+    ]
+  },
+  {
+    "classId": 201,
+    "enLabel": "Extractor",
+    "primaryVi": "máy hút mùi",
+    "synonymsVi": [
+      "máy hút mùi",
+      "quạt hút bếp"
+    ]
+  },
+  {
+    "classId": 202,
+    "enLabel": "Extension Cord",
+    "primaryVi": "dây điện nối dài",
+    "synonymsVi": [
+      "dây điện nối dài",
+      "ổ cắm dây dài"
+    ]
+  },
+  {
+    "classId": 203,
+    "enLabel": "Tong",
+    "primaryVi": "kẹp gắp thức ăn",
+    "synonymsVi": [
+      "kẹp gắp thức ăn",
+      "cái kẹp gắp"
+    ]
+  },
+  {
+    "classId": 204,
+    "enLabel": "Tennis Racket",
+    "primaryVi": "vợt quần vợt",
+    "synonymsVi": [
+      "vợt quần vợt",
+      "cây vợt lưới"
+    ]
+  },
+  {
+    "classId": 205,
+    "enLabel": "Folder",
+    "primaryVi": "bìa hồ sơ",
+    "synonymsVi": [
+      "bìa hồ sơ",
+      "kẹp tài liệu"
+    ]
+  },
+  {
+    "classId": 206,
+    "enLabel": "American Football",
+    "primaryVi": "bóng bầu dục",
+    "synonymsVi": [
+      "bóng bầu dục",
+      "quả bóng bầu dục"
+    ]
+  },
+  {
+    "classId": 207,
+    "enLabel": "earphone",
+    "primaryVi": "tai nghe nhét tai",
+    "synonymsVi": [
+      "tai nghe nhét tai",
+      "tai nghe",
+      "tai nghe nhỏ"
+    ]
+  },
+  {
+    "classId": 208,
+    "enLabel": "Mask",
+    "primaryVi": "khẩu trang",
+    "synonymsVi": [
+      "khẩu trang",
+      "mặt nạ"
+    ]
+  },
+  {
+    "classId": 209,
+    "enLabel": "Kettle",
+    "primaryVi": "ấm đun nước",
+    "synonymsVi": [
+      "ấm đun nước",
+      "ấm siêu tốc"
+    ]
+  },
+  {
+    "classId": 210,
+    "enLabel": "Tennis",
+    "primaryVi": "bóng quần vợt",
+    "synonymsVi": [
+      "bóng quần vợt",
+      "quả bóng quần vợt"
+    ]
+  },
+  {
+    "classId": 211,
+    "enLabel": "Ship",
+    "primaryVi": "tàu thủy",
+    "synonymsVi": [
+      "tàu thủy",
+      "con tàu lớn"
+    ]
+  },
+  {
+    "classId": 212,
+    "enLabel": "Swing",
+    "primaryVi": "xích đu",
+    "synonymsVi": [
+      "xích đu",
+      "cái xích đu"
+    ]
+  },
+  {
+    "classId": 213,
+    "enLabel": "Coffee Machine",
+    "primaryVi": "máy pha cà phê",
+    "synonymsVi": [
+      "máy pha cà phê"
+    ]
+  },
+  {
+    "classId": 214,
+    "enLabel": "Slide",
+    "primaryVi": "cầu trượt",
+    "synonymsVi": [
+      "cầu trượt"
+    ]
+  },
+  {
+    "classId": 215,
+    "enLabel": "Carriage",
+    "primaryVi": "xe ngựa",
+    "synonymsVi": [
+      "xe ngựa",
+      "cỗ xe kéo"
+    ]
+  },
+  {
+    "classId": 216,
+    "enLabel": "Onion",
+    "primaryVi": "củ hành tây",
+    "synonymsVi": [
+      "củ hành tây",
+      "hành tây"
+    ]
+  },
+  {
+    "classId": 217,
+    "enLabel": "Green beans",
+    "primaryVi": "đậu cô ve",
+    "synonymsVi": [
+      "đậu cô ve",
+      "đậu xanh non"
+    ]
+  },
+  {
+    "classId": 218,
+    "enLabel": "Projector",
+    "primaryVi": "máy chiếu",
+    "synonymsVi": [
+      "máy chiếu",
+      "máy chiếu hình"
+    ]
+  },
+  {
+    "classId": 219,
+    "enLabel": "Frisbee",
+    "primaryVi": "đĩa ném",
+    "synonymsVi": [
+      "đĩa ném",
+      "đĩa bay đồ chơi"
+    ]
+  },
+  {
+    "classId": 220,
+    "enLabel": "Washing Machine/Drying Machine",
+    "primaryVi": "máy giặt",
+    "synonymsVi": [
+      "máy giặt",
+      "máy sấy quần áo"
+    ]
+  },
+  {
+    "classId": 221,
+    "enLabel": "Chicken",
+    "primaryVi": "con gà",
+    "synonymsVi": [
+      "con gà",
+      "gà thịt"
+    ]
+  },
+  {
+    "classId": 222,
+    "enLabel": "Printer",
+    "primaryVi": "máy in",
+    "synonymsVi": [
+      "máy in",
+      "máy in giấy"
+    ]
+  },
+  {
+    "classId": 223,
+    "enLabel": "Watermelon",
+    "primaryVi": "dưa hấu",
+    "synonymsVi": [
+      "dưa hấu",
+      "quả dưa hấu"
+    ]
+  },
+  {
+    "classId": 224,
+    "enLabel": "Saxophone",
+    "primaryVi": "kèn đồng cong",
+    "synonymsVi": [
+      "kèn đồng cong",
+      "kèn thổi lớn"
+    ]
+  },
+  {
+    "classId": 225,
+    "enLabel": "Tissue",
+    "primaryVi": "khăn giấy",
+    "synonymsVi": [
+      "khăn giấy",
+      "hộp giấy ăn",
+      "giấy lau tay"
+    ]
+  },
+  {
+    "classId": 226,
+    "enLabel": "Toothbrush",
+    "primaryVi": "bàn chải đánh răng",
+    "synonymsVi": [
+      "bàn chải đánh răng",
+      "bàn chải"
+    ]
+  },
+  {
+    "classId": 227,
+    "enLabel": "Ice cream",
+    "primaryVi": "kem que",
+    "synonymsVi": [
+      "kem que",
+      "ly kem lạnh",
+      "cây kem"
+    ]
+  },
+  {
+    "classId": 228,
+    "enLabel": "Hot-air balloon",
+    "primaryVi": "khinh khí cầu",
+    "synonymsVi": [
+      "khinh khí cầu"
+    ]
+  },
+  {
+    "classId": 229,
+    "enLabel": "Cello",
+    "primaryVi": "đàn đại vĩ cầm",
+    "synonymsVi": [
+      "đàn đại vĩ cầm",
+      "đàn dây đứng lớn"
+    ]
+  },
+  {
+    "classId": 230,
+    "enLabel": "French Fries",
+    "primaryVi": "khoai tây chiên",
+    "synonymsVi": [
+      "khoai tây chiên",
+      "khoai tây rán"
+    ]
+  },
+  {
+    "classId": 231,
+    "enLabel": "Scale",
+    "primaryVi": "cái cân",
+    "synonymsVi": [
+      "cái cân",
+      "cân sức khỏe",
+      "cân điện tử"
+    ]
+  },
+  {
+    "classId": 232,
+    "enLabel": "Trophy",
+    "primaryVi": "cúp vô địch",
+    "synonymsVi": [
+      "cúp vô địch",
+      "cúp thưởng",
+      "cúp lưu niệm"
+    ]
+  },
+  {
+    "classId": 233,
+    "enLabel": "Cabbage",
+    "primaryVi": "bắp cải",
+    "synonymsVi": [
+      "bắp cải",
+      "cải bắp"
+    ]
+  },
+  {
+    "classId": 234,
+    "enLabel": "Hot dog",
+    "primaryVi": "bánh mì xúc xích",
+    "synonymsVi": [
+      "bánh mì xúc xích",
+      "bánh kẹp xúc xích"
+    ]
+  },
+  {
+    "classId": 235,
+    "enLabel": "Blender",
+    "primaryVi": "máy xay sinh tố",
+    "synonymsVi": [
+      "máy xay sinh tố",
+      "cối xay"
+    ]
+  },
+  {
+    "classId": 236,
+    "enLabel": "Peach",
+    "primaryVi": "quả đào",
+    "synonymsVi": [
+      "quả đào",
+      "trái đào"
+    ]
+  },
+  {
+    "classId": 237,
+    "enLabel": "Rice",
+    "primaryVi": "bát cơm",
+    "synonymsVi": [
+      "bát cơm",
+      "cơm trắng",
+      "hạt gạo"
+    ]
+  },
+  {
+    "classId": 238,
+    "enLabel": "Wallet/Purse",
+    "primaryVi": "ví tiền",
+    "synonymsVi": [
+      "ví tiền",
+      "ví",
+      "bóp",
+      "cái ví",
+      "cái bóp",
+      "bóp tiền"
+    ]
+  },
+  {
+    "classId": 239,
+    "enLabel": "Volleyball",
+    "primaryVi": "bóng chuyền",
+    "synonymsVi": [
+      "bóng chuyền",
+      "quả bóng chuyền"
+    ]
+  },
+  {
+    "classId": 240,
+    "enLabel": "Deer",
+    "primaryVi": "con hươu",
+    "synonymsVi": [
+      "con hươu",
+      "con nai"
+    ]
+  },
+  {
+    "classId": 241,
+    "enLabel": "Goose",
+    "primaryVi": "con ngỗng",
+    "synonymsVi": [
+      "con ngỗng"
+    ]
+  },
+  {
+    "classId": 242,
+    "enLabel": "Tape",
+    "primaryVi": "băng dính",
+    "synonymsVi": [
+      "băng dính",
+      "cuộn băng keo"
+    ]
+  },
+  {
+    "classId": 243,
+    "enLabel": "Tablet",
+    "primaryVi": "máy tính bảng",
+    "synonymsVi": [
+      "máy tính bảng"
+    ]
+  },
+  {
+    "classId": 244,
+    "enLabel": "Cosmetics",
+    "primaryVi": "mỹ phẩm",
+    "synonymsVi": [
+      "mỹ phẩm",
+      "lọ kem dưỡng da"
+    ]
+  },
+  {
+    "classId": 245,
+    "enLabel": "Trumpet",
+    "primaryVi": "kèn đồng thẳng",
+    "synonymsVi": [
+      "kèn đồng thẳng",
+      "kèn thổi đồng"
+    ]
+  },
+  {
+    "classId": 246,
+    "enLabel": "Pineapple",
+    "primaryVi": "quả thơm",
+    "synonymsVi": [
+      "quả thơm",
+      "trái thơm",
+      "quả dứa gai"
+    ]
+  },
+  {
+    "classId": 247,
+    "enLabel": "Golf Ball",
+    "primaryVi": "bóng đánh gôn",
+    "synonymsVi": [
+      "bóng đánh gôn",
+      "quả bóng gôn"
+    ]
+  },
+  {
+    "classId": 248,
+    "enLabel": "Ambulance",
+    "primaryVi": "xe cứu thương",
+    "synonymsVi": [
+      "xe cứu thương",
+      "xe cấp cứu"
+    ]
+  },
+  {
+    "classId": 249,
+    "enLabel": "Parking meter",
+    "primaryVi": "đồng hồ đỗ xe",
+    "synonymsVi": [
+      "đồng hồ đỗ xe",
+      "trụ thu phí đỗ xe"
+    ]
+  },
+  {
+    "classId": 250,
+    "enLabel": "Mango",
+    "primaryVi": "quả xoài",
+    "synonymsVi": [
+      "quả xoài",
+      "trái xoài"
+    ]
+  },
+  {
+    "classId": 251,
+    "enLabel": "Key",
+    "primaryVi": "chìa khóa",
+    "synonymsVi": [
+      "chìa khóa",
+      "chùm chìa khóa"
+    ]
+  },
+  {
+    "classId": 252,
+    "enLabel": "Hurdle",
+    "primaryVi": "rào chắn thể thao",
+    "synonymsVi": [
+      "rào chắn thể thao",
+      "thanh nhảy rào"
+    ]
+  },
+  {
+    "classId": 253,
+    "enLabel": "Fishing Rod",
+    "primaryVi": "cần câu cá",
+    "synonymsVi": [
+      "cần câu cá",
+      "cần câu tay"
+    ]
+  },
+  {
+    "classId": 254,
+    "enLabel": "Medal",
+    "primaryVi": "huy chương",
+    "synonymsVi": [
+      "huy chương"
+    ]
+  },
+  {
+    "classId": 255,
+    "enLabel": "Flute",
+    "primaryVi": "ống sáo",
+    "synonymsVi": [
+      "ống sáo",
+      "sáo trúc",
+      "sáo ngang"
+    ]
+  },
+  {
+    "classId": 256,
+    "enLabel": "Brush",
+    "primaryVi": "bàn chải cọ rửa",
+    "synonymsVi": [
+      "bàn chải cọ rửa",
+      "chổi cọ"
+    ]
+  },
+  {
+    "classId": 257,
+    "enLabel": "Penguin",
+    "primaryVi": "chim cánh cụt",
+    "synonymsVi": [
+      "chim cánh cụt"
+    ]
+  },
+  {
+    "classId": 258,
+    "enLabel": "Megaphone",
+    "primaryVi": "loa cầm tay",
+    "synonymsVi": [
+      "loa cầm tay",
+      "loa phóng thanh nhỏ"
+    ]
+  },
+  {
+    "classId": 259,
+    "enLabel": "Corn",
+    "primaryVi": "bắp ngô",
+    "synonymsVi": [
+      "bắp ngô",
+      "trái bắp",
+      "ngô luộc"
+    ]
+  },
+  {
+    "classId": 260,
+    "enLabel": "Lettuce",
+    "primaryVi": "rau xà lách",
+    "synonymsVi": [
+      "rau xà lách",
+      "xà lách"
+    ]
+  },
+  {
+    "classId": 261,
+    "enLabel": "Garlic",
+    "primaryVi": "củ tỏi",
+    "synonymsVi": [
+      "củ tỏi",
+      "nhánh tỏi"
+    ]
+  },
+  {
+    "classId": 262,
+    "enLabel": "Swan",
+    "primaryVi": "thiên nga",
+    "synonymsVi": [
+      "thiên nga",
+      "chim thiên nga"
+    ]
+  },
+  {
+    "classId": 263,
+    "enLabel": "Helicopter",
+    "primaryVi": "máy bay trực thăng",
+    "synonymsVi": [
+      "máy bay trực thăng",
+      "trực thăng"
+    ]
+  },
+  {
+    "classId": 264,
+    "enLabel": "Green Onion",
+    "primaryVi": "hành lá",
+    "synonymsVi": [
+      "hành lá",
+      "hành hoa"
+    ]
+  },
+  {
+    "classId": 265,
+    "enLabel": "Sandwich",
+    "primaryVi": "bánh mì kẹp",
+    "synonymsVi": [
+      "bánh mì kẹp",
+      "bánh lát kẹp nhân"
+    ]
+  },
+  {
+    "classId": 266,
+    "enLabel": "Nuts",
+    "primaryVi": "hạt khô",
+    "synonymsVi": [
+      "hạt khô",
+      "hạt dẻ cười",
+      "đậu phộng"
+    ]
+  },
+  {
+    "classId": 267,
+    "enLabel": "Speed Limit Sign",
+    "primaryVi": "biển báo tốc độ",
+    "synonymsVi": [
+      "biển báo tốc độ",
+      "biển giới hạn tốc độ"
+    ]
+  },
+  {
+    "classId": 268,
+    "enLabel": "Induction Cooker",
+    "primaryVi": "bếp từ",
+    "synonymsVi": [
+      "bếp từ",
+      "bếp điện từ"
+    ]
+  },
+  {
+    "classId": 269,
+    "enLabel": "Broom",
+    "primaryVi": "cây chổi",
+    "synonymsVi": [
+      "cây chổi",
+      "chổi quét nhà"
+    ]
+  },
+  {
+    "classId": 270,
+    "enLabel": "Trombone",
+    "primaryVi": "kèn đồng trượt",
+    "synonymsVi": [
+      "kèn đồng trượt"
+    ]
+  },
+  {
+    "classId": 271,
+    "enLabel": "Plum",
+    "primaryVi": "quả mận",
+    "synonymsVi": [
+      "quả mận",
+      "trái mận"
+    ]
+  },
+  {
+    "classId": 272,
+    "enLabel": "Rickshaw",
+    "primaryVi": "xe xích lô",
+    "synonymsVi": [
+      "xe xích lô",
+      "xe kéo chở người"
+    ]
+  },
+  {
+    "classId": 273,
+    "enLabel": "Goldfish",
+    "primaryVi": "cá vàng",
+    "synonymsVi": [
+      "cá vàng",
+      "con cá vàng"
+    ]
+  },
+  {
+    "classId": 274,
+    "enLabel": "Kiwi fruit",
+    "primaryVi": "quả ki uy",
+    "synonymsVi": [
+      "quả ki uy",
+      "trái ki uy"
+    ]
+  },
+  {
+    "classId": 275,
+    "enLabel": "Router/modem",
+    "primaryVi": "bộ phát mạng",
+    "synonymsVi": [
+      "bộ phát mạng",
+      "cục phát oai phai"
+    ]
+  },
+  {
+    "classId": 276,
+    "enLabel": "Poker Card",
+    "primaryVi": "lá bài tây",
+    "synonymsVi": [
+      "lá bài tây",
+      "bộ bài"
+    ]
+  },
+  {
+    "classId": 277,
+    "enLabel": "Toaster",
+    "primaryVi": "máy nướng bánh mì",
+    "synonymsVi": [
+      "máy nướng bánh mì"
+    ]
+  },
+  {
+    "classId": 278,
+    "enLabel": "Shrimp",
+    "primaryVi": "con tôm",
+    "synonymsVi": [
+      "con tôm",
+      "tôm tươi"
+    ]
+  },
+  {
+    "classId": 279,
+    "enLabel": "Sushi",
+    "primaryVi": "cơm cuộn Nhật",
+    "synonymsVi": [
+      "cơm cuộn Nhật",
+      "cơm nắm rong biển"
+    ]
+  },
+  {
+    "classId": 280,
+    "enLabel": "Cheese",
+    "primaryVi": "phô mai",
+    "synonymsVi": [
+      "phô mai",
+      "miếng phô mai"
+    ]
+  },
+  {
+    "classId": 281,
+    "enLabel": "Notepaper",
+    "primaryVi": "giấy ghi chú",
+    "synonymsVi": [
+      "giấy ghi chú",
+      "tập giấy nhớ"
+    ]
+  },
+  {
+    "classId": 282,
+    "enLabel": "Cherry",
+    "primaryVi": "quả anh đào",
+    "synonymsVi": [
+      "quả anh đào",
+      "trái anh đào"
+    ]
+  },
+  {
+    "classId": 283,
+    "enLabel": "Pliers",
+    "primaryVi": "cái kìm",
+    "synonymsVi": [
+      "cái kìm",
+      "kìm kẹp"
+    ]
+  },
+  {
+    "classId": 284,
+    "enLabel": "CD",
+    "primaryVi": "đĩa nhạc tròn",
+    "synonymsVi": [
+      "đĩa nhạc tròn",
+      "đĩa quang"
+    ]
+  },
+  {
+    "classId": 285,
+    "enLabel": "Pasta",
+    "primaryVi": "mì ống",
+    "synonymsVi": [
+      "mì ống",
+      "mì Ý"
+    ]
+  },
+  {
+    "classId": 286,
+    "enLabel": "Hammer",
+    "primaryVi": "cái búa",
+    "synonymsVi": [
+      "cái búa",
+      "búa đóng đinh"
+    ]
+  },
+  {
+    "classId": 287,
+    "enLabel": "Cue",
+    "primaryVi": "gậy bi a",
+    "synonymsVi": [
+      "gậy bi a",
+      "cơ bi a"
+    ]
+  },
+  {
+    "classId": 288,
+    "enLabel": "Avocado",
+    "primaryVi": "quả bơ",
+    "synonymsVi": [
+      "quả bơ",
+      "trái bơ"
+    ]
+  },
+  {
+    "classId": 289,
+    "enLabel": "Hami melon",
+    "primaryVi": "dưa lưới",
+    "synonymsVi": [
+      "dưa lưới",
+      "dưa vàng"
+    ]
+  },
+  {
+    "classId": 290,
+    "enLabel": "Flask",
+    "primaryVi": "bình giữ nhiệt",
+    "synonymsVi": [
+      "bình giữ nhiệt",
+      "bình thủy tinh"
+    ]
+  },
+  {
+    "classId": 291,
+    "enLabel": "Mushroom",
+    "primaryVi": "cây nấm",
+    "synonymsVi": [
+      "cây nấm",
+      "nấm ăn"
+    ]
+  },
+  {
+    "classId": 292,
+    "enLabel": "Screwdriver",
+    "primaryVi": "tuốc nơ vít",
+    "synonymsVi": [
+      "tuốc nơ vít",
+      "tô vít"
+    ]
+  },
+  {
+    "classId": 293,
+    "enLabel": "Soap",
+    "primaryVi": "xà phòng",
+    "synonymsVi": [
+      "xà phòng",
+      "cục xà bông"
+    ]
+  },
+  {
+    "classId": 294,
+    "enLabel": "Recorder",
+    "primaryVi": "máy ghi âm",
+    "synonymsVi": [
+      "máy ghi âm",
+      "ống sáo dọc"
+    ]
+  },
+  {
+    "classId": 295,
+    "enLabel": "Bear",
+    "primaryVi": "con gấu",
+    "synonymsVi": [
+      "con gấu",
+      "gấu rừng"
+    ]
+  },
+  {
+    "classId": 296,
+    "enLabel": "Eggplant",
+    "primaryVi": "cà tím",
+    "synonymsVi": [
+      "cà tím",
+      "quả cà tím"
+    ]
+  },
+  {
+    "classId": 297,
+    "enLabel": "Board Eraser",
+    "primaryVi": "đồ lau bảng",
+    "synonymsVi": [
+      "đồ lau bảng",
+      "bông lau bảng"
+    ]
+  },
+  {
+    "classId": 298,
+    "enLabel": "Coconut",
+    "primaryVi": "quả dừa",
+    "synonymsVi": [
+      "quả dừa",
+      "trái dừa"
+    ]
+  },
+  {
+    "classId": 299,
+    "enLabel": "Tape Measure/Ruler",
+    "primaryVi": "thước kẻ",
+    "synonymsVi": [
+      "thước kẻ",
+      "thước dây",
+      "cái thước"
+    ]
+  },
+  {
+    "classId": 300,
+    "enLabel": "Pig",
+    "primaryVi": "con lợn",
+    "synonymsVi": [
+      "con lợn",
+      "con heo"
+    ]
+  },
+  {
+    "classId": 301,
+    "enLabel": "Showerhead",
+    "primaryVi": "vòi hoa sen",
+    "synonymsVi": [
+      "vòi hoa sen",
+      "vòi tắm"
+    ]
+  },
+  {
+    "classId": 302,
+    "enLabel": "Globe",
+    "primaryVi": "quả địa cầu",
+    "synonymsVi": [
+      "quả địa cầu",
+      "địa cầu"
+    ]
+  },
+  {
+    "classId": 303,
+    "enLabel": "Chips",
+    "primaryVi": "khoai tây lát chiên giòn",
+    "synonymsVi": [
+      "khoai tây lát chiên giòn",
+      "bánh phồng khoai tây"
+    ]
+  },
+  {
+    "classId": 304,
+    "enLabel": "Steak",
+    "primaryVi": "thịt bò bít tết",
+    "synonymsVi": [
+      "thịt bò bít tết",
+      "miếng thịt nướng"
+    ]
+  },
+  {
+    "classId": 305,
+    "enLabel": "Crosswalk Sign",
+    "primaryVi": "biển báo sang đường",
+    "synonymsVi": [
+      "biển báo sang đường",
+      "biển lối đi bộ"
+    ]
+  },
+  {
+    "classId": 306,
+    "enLabel": "Stapler",
+    "primaryVi": "dập ghim",
+    "synonymsVi": [
+      "dập ghim",
+      "cái bấm ghim"
+    ]
+  },
+  {
+    "classId": 307,
+    "enLabel": "Camel",
+    "primaryVi": "lạc đà",
+    "synonymsVi": [
+      "lạc đà",
+      "con lạc đà"
+    ]
+  },
+  {
+    "classId": 308,
+    "enLabel": "Formula 1",
+    "primaryVi": "xe đua công thức một",
+    "synonymsVi": [
+      "xe đua công thức một",
+      "xe đua tốc độ"
+    ]
+  },
+  {
+    "classId": 309,
+    "enLabel": "Pomegranate",
+    "primaryVi": "quả lựu",
+    "synonymsVi": [
+      "quả lựu",
+      "trái lựu"
+    ]
+  },
+  {
+    "classId": 310,
+    "enLabel": "Dishwasher",
+    "primaryVi": "máy rửa bát",
+    "synonymsVi": [
+      "máy rửa bát",
+      "máy rửa chén"
+    ]
+  },
+  {
+    "classId": 311,
+    "enLabel": "Crab",
+    "primaryVi": "con cua",
+    "synonymsVi": [
+      "con cua",
+      "cua biển"
+    ]
+  },
+  {
+    "classId": 312,
+    "enLabel": "Hoverboard",
+    "primaryVi": "xe điện tự cân bằng",
+    "synonymsVi": [
+      "xe điện tự cân bằng",
+      "ván trượt hai bánh điện"
+    ]
+  },
+  {
+    "classId": 313,
+    "enLabel": "Meatball",
+    "primaryVi": "thịt viên",
+    "synonymsVi": [
+      "thịt viên",
+      "viên thịt"
+    ]
+  },
+  {
+    "classId": 314,
+    "enLabel": "Rice Cooker",
+    "primaryVi": "nồi cơm điện",
+    "synonymsVi": [
+      "nồi cơm điện"
+    ]
+  },
+  {
+    "classId": 315,
+    "enLabel": "Tuba",
+    "primaryVi": "kèn đồng cỡ lớn",
+    "synonymsVi": [
+      "kèn đồng cỡ lớn",
+      "kèn đồng trầm"
+    ]
+  },
+  {
+    "classId": 316,
+    "enLabel": "Calculator",
+    "primaryVi": "máy tính bỏ túi",
+    "synonymsVi": [
+      "máy tính bỏ túi",
+      "máy tính cầm tay"
+    ]
+  },
+  {
+    "classId": 317,
+    "enLabel": "Papaya",
+    "primaryVi": "quả đu đủ",
+    "synonymsVi": [
+      "quả đu đủ",
+      "đu đủ"
+    ]
+  },
+  {
+    "classId": 318,
+    "enLabel": "Antelope",
+    "primaryVi": "linh dương",
+    "synonymsVi": [
+      "linh dương",
+      "con linh dương"
+    ]
+  },
+  {
+    "classId": 319,
+    "enLabel": "Parrot",
+    "primaryVi": "con vẹt",
+    "synonymsVi": [
+      "con vẹt",
+      "chim vẹt"
+    ]
+  },
+  {
+    "classId": 320,
+    "enLabel": "Seal",
+    "primaryVi": "hải cẩu",
+    "synonymsVi": [
+      "hải cẩu",
+      "con hải cẩu"
+    ]
+  },
+  {
+    "classId": 321,
+    "enLabel": "Butterfly",
+    "primaryVi": "con bướm",
+    "synonymsVi": [
+      "con bướm",
+      "bươm bướm"
+    ]
+  },
+  {
+    "classId": 322,
+    "enLabel": "Dumbbell",
+    "primaryVi": "tạ tay",
+    "synonymsVi": [
+      "tạ tay",
+      "cục tạ đơn"
+    ]
+  },
+  {
+    "classId": 323,
+    "enLabel": "Donkey",
+    "primaryVi": "con lừa",
+    "synonymsVi": [
+      "con lừa"
+    ]
+  },
+  {
+    "classId": 324,
+    "enLabel": "Lion",
+    "primaryVi": "sư tử",
+    "synonymsVi": [
+      "sư tử",
+      "con sư tử"
+    ]
+  },
+  {
+    "classId": 325,
+    "enLabel": "Urinal",
+    "primaryVi": "bồn tiểu",
+    "synonymsVi": [
+      "bồn tiểu",
+      "bồn tiểu nam"
+    ]
+  },
+  {
+    "classId": 326,
+    "enLabel": "Dolphin",
+    "primaryVi": "cá heo",
+    "synonymsVi": [
+      "cá heo",
+      "con cá heo"
+    ]
+  },
+  {
+    "classId": 327,
+    "enLabel": "Electric Drill",
+    "primaryVi": "máy khoan điện",
+    "synonymsVi": [
+      "máy khoan điện",
+      "máy khoan cầm tay"
+    ]
+  },
+  {
+    "classId": 328,
+    "enLabel": "Hair Dryer",
+    "primaryVi": "máy sấy tóc",
+    "synonymsVi": [
+      "máy sấy tóc"
+    ]
+  },
+  {
+    "classId": 329,
+    "enLabel": "Egg tart",
+    "primaryVi": "bánh trứng nướng",
+    "synonymsVi": [
+      "bánh trứng nướng",
+      "bánh kem trứng"
+    ]
+  },
+  {
+    "classId": 330,
+    "enLabel": "Jellyfish",
+    "primaryVi": "con sứa",
+    "synonymsVi": [
+      "con sứa",
+      "sứa biển"
+    ]
+  },
+  {
+    "classId": 331,
+    "enLabel": "Treadmill",
+    "primaryVi": "máy chạy bộ",
+    "synonymsVi": [
+      "máy chạy bộ"
+    ]
+  },
+  {
+    "classId": 332,
+    "enLabel": "Lighter",
+    "primaryVi": "bật lửa",
+    "synonymsVi": [
+      "bật lửa",
+      "hộp quẹt"
+    ]
+  },
+  {
+    "classId": 333,
+    "enLabel": "Grapefruit",
+    "primaryVi": "quả bưởi",
+    "synonymsVi": [
+      "quả bưởi",
+      "trái bưởi"
+    ]
+  },
+  {
+    "classId": 334,
+    "enLabel": "Game board",
+    "primaryVi": "bàn cờ",
+    "synonymsVi": [
+      "bàn cờ",
+      "bộ cờ bàn"
+    ]
+  },
+  {
+    "classId": 335,
+    "enLabel": "Mop",
+    "primaryVi": "cây lau nhà",
+    "synonymsVi": [
+      "cây lau nhà",
+      "chổi lau sàn"
+    ]
+  },
+  {
+    "classId": 336,
+    "enLabel": "Radish",
+    "primaryVi": "củ cải trắng",
+    "synonymsVi": [
+      "củ cải trắng",
+      "củ cải"
+    ]
+  },
+  {
+    "classId": 337,
+    "enLabel": "Baozi",
+    "primaryVi": "bánh bao",
+    "synonymsVi": [
+      "bánh bao"
+    ]
+  },
+  {
+    "classId": 338,
+    "enLabel": "Target",
+    "primaryVi": "bia ngắm bắn",
+    "synonymsVi": [
+      "bia ngắm bắn",
+      "bảng bia tập bắn"
+    ]
+  },
+  {
+    "classId": 339,
+    "enLabel": "French",
+    "primaryVi": "kèn đồng Pháp",
+    "synonymsVi": [
+      "kèn đồng Pháp",
+      "kèn co"
+    ]
+  },
+  {
+    "classId": 340,
+    "enLabel": "Spring Rolls",
+    "primaryVi": "nem rán",
+    "synonymsVi": [
+      "nem rán",
+      "chả giò",
+      "gỏi cuốn"
+    ]
+  },
+  {
+    "classId": 341,
+    "enLabel": "Monkey",
+    "primaryVi": "con khỉ",
+    "synonymsVi": [
+      "con khỉ"
+    ]
+  },
+  {
+    "classId": 342,
+    "enLabel": "Rabbit",
+    "primaryVi": "con thỏ",
+    "synonymsVi": [
+      "con thỏ"
+    ]
+  },
+  {
+    "classId": 343,
+    "enLabel": "Pencil Case",
+    "primaryVi": "hộp bút",
+    "synonymsVi": [
+      "hộp bút",
+      "túi đựng bút"
+    ]
+  },
+  {
+    "classId": 344,
+    "enLabel": "Yak",
+    "primaryVi": "bò Tây Tạng",
+    "synonymsVi": [
+      "bò Tây Tạng"
+    ]
+  },
+  {
+    "classId": 345,
+    "enLabel": "Red Cabbage",
+    "primaryVi": "bắp cải tím",
+    "synonymsVi": [
+      "bắp cải tím",
+      "cải bắp tím"
+    ]
+  },
+  {
+    "classId": 346,
+    "enLabel": "Binoculars",
+    "primaryVi": "ống nhòm",
+    "synonymsVi": [
+      "ống nhòm"
+    ]
+  },
+  {
+    "classId": 347,
+    "enLabel": "Asparagus",
+    "primaryVi": "măng tây",
+    "synonymsVi": [
+      "măng tây"
+    ]
+  },
+  {
+    "classId": 348,
+    "enLabel": "Barbell",
+    "primaryVi": "tạ đòn",
+    "synonymsVi": [
+      "tạ đòn",
+      "thanh tạ đẩy"
+    ]
+  },
+  {
+    "classId": 349,
+    "enLabel": "Scallop",
+    "primaryVi": "sò điệp",
+    "synonymsVi": [
+      "sò điệp",
+      "vỏ sò điệp"
+    ]
+  },
+  {
+    "classId": 350,
+    "enLabel": "Noddles",
+    "primaryVi": "mì sợi",
+    "synonymsVi": [
+      "mì sợi",
+      "bát mì",
+      "phở mì"
+    ]
+  },
+  {
+    "classId": 351,
+    "enLabel": "Comb",
+    "primaryVi": "cái lược",
+    "synonymsVi": [
+      "cái lược",
+      "lược chải tóc"
+    ]
+  },
+  {
+    "classId": 352,
+    "enLabel": "Dumpling",
+    "primaryVi": "bánh xếp",
+    "synonymsVi": [
+      "bánh xếp",
+      "há cảo",
+      "sủi cảo"
+    ]
+  },
+  {
+    "classId": 353,
+    "enLabel": "Oyster",
+    "primaryVi": "con hàu",
+    "synonymsVi": [
+      "con hàu",
+      "hàu biển"
+    ]
+  },
+  {
+    "classId": 354,
+    "enLabel": "Table Tennis paddle",
+    "primaryVi": "vợt bóng bàn",
+    "synonymsVi": [
+      "vợt bóng bàn"
+    ]
+  },
+  {
+    "classId": 355,
+    "enLabel": "Cosmetics Brush/Eyeliner Pencil",
+    "primaryVi": "cọ trang điểm",
+    "synonymsVi": [
+      "cọ trang điểm",
+      "bút kẻ mắt"
+    ]
+  },
+  {
+    "classId": 356,
+    "enLabel": "Chainsaw",
+    "primaryVi": "máy cưa xích",
+    "synonymsVi": [
+      "máy cưa xích",
+      "cưa máy"
+    ]
+  },
+  {
+    "classId": 357,
+    "enLabel": "Eraser",
+    "primaryVi": "cục tẩy",
+    "synonymsVi": [
+      "cục tẩy",
+      "gôm tẩy chì"
+    ]
+  },
+  {
+    "classId": 358,
+    "enLabel": "Lobster",
+    "primaryVi": "tôm hùm",
+    "synonymsVi": [
+      "tôm hùm"
+    ]
+  },
+  {
+    "classId": 359,
+    "enLabel": "Durian",
+    "primaryVi": "sầu riêng",
+    "synonymsVi": [
+      "sầu riêng",
+      "quả sầu riêng"
+    ]
+  },
+  {
+    "classId": 360,
+    "enLabel": "Okra",
+    "primaryVi": "đậu bắp",
+    "synonymsVi": [
+      "đậu bắp",
+      "quả đậu bắp"
+    ]
+  },
+  {
+    "classId": 361,
+    "enLabel": "Lipstick",
+    "primaryVi": "thỏi son",
+    "synonymsVi": [
+      "thỏi son",
+      "son môi"
+    ]
+  },
+  {
+    "classId": 362,
+    "enLabel": "Cosmetics Mirror",
+    "primaryVi": "gương trang điểm",
+    "synonymsVi": [
+      "gương trang điểm",
+      "gương cầm tay"
+    ]
+  },
+  {
+    "classId": 363,
+    "enLabel": "Curling",
+    "primaryVi": "đá trượt băng",
+    "synonymsVi": [
+      "đá trượt băng",
+      "môn đẩy đá"
+    ]
+  },
+  {
+    "classId": 364,
+    "enLabel": "Table Tennis",
+    "primaryVi": "bóng bàn",
+    "synonymsVi": [
+      "bóng bàn",
+      "bàn đánh bóng bàn"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared 24-unit viewport. A transparent channel separates the slash from the bolt. -->
+    <string name="torch_bolt" translatable="false">M10.25,2 H17.13 C18,2 18.3,2.79 17.88,3.5 L14.42,9.16 H19.08 C20.21,9.16 20.52,10.06 19.79,10.91 L9.88,21.81 C9.32,22.48 8.26,21.98 8.53,21.06 L10.55,14.09 H4.88 C3.8,14.09 3.68,13.12 4.16,12.31 L9.02,2.76 Q9.4,2 10.25,2 Z</string>
+    <string name="torch_off_slash" translatable="false">M3,3 L21,21</string>
+    <string name="torch_off_gap" translatable="false">M0,-3.95 L27.95,24 L24,27.95 L-3.95,0 Z</string>
+</resources>

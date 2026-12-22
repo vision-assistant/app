@@ -1,0 +1,9 @@
+{
+  "scenePrompt": "Hãy mô tả ngắn gọn bối cảnh chính phía trước theo tiếng Việt tự nhiên, ưu tiên vật cản, lối đi và con người. Trả lời ngắn gọn tối đa 2 câu, không quá 45 từ.",
+  "ocrPrompt": "Đọc chính xác văn bản trong ảnh từ trên xuống dưới, mỗi dòng một lần. Giữ nguyên ngôn ngữ, số liệu và các dòng trùng nhau nếu có trên ảnh. Không tự thêm nội dung.",
+  "publicSignPrompt": "Hãy nhận biết và đọc ngắn gọn nội dung biển báo giao thông, ký hiệu trực quan hoặc biển chỉ dẫn công cộng trong ảnh tối đa 2 câu bằng tiếng Việt (tuyệt đối không đọc màu sắc hay trạng thái của đèn tín hiệu giao thông; nếu chỉ thấy cột đèn tín hiệu giao thông thì từ chối vì ứng dụng không kiểm tra đèn giao thông). Nếu không có biển báo hay ký hiệu nào, hãy nói ngắn gọn là chưa thấy biển báo trong ảnh.",
+  "vqaQuestionPrefix": "Câu hỏi:",
+  "vqaAnswerPrefix": "Trả lời:",
+  "vqaFollowUpPrefix": "Câu hỏi tiếp theo:",
+  "visualSonarPromptTemplate": "Trong ảnh có \"{target}\" không? Nếu có, trả lời ngắn gọn trong 1 câu nêu vị trí bên trái, ở giữa hay bên phải và vật ở gần. Nếu không thấy, nói ngắn gọn là chưa thấy trong góc này, không khẳng định vật không tồn tại."
+}

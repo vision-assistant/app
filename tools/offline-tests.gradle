@@ -1,0 +1,15 @@
+// Pass the directory containing the cached Android image explicitly.
+// This file is optional and is used only for reproducible offline JVM tests.
+def androidImage = System.getenv('VA_ROBOLECTRIC_DIR')
+if (androidImage == null || !new File(androidImage).isDirectory()) {
+    throw new GradleException("Set VA_ROBOLECTRIC_DIR to the local directory containing the instrumented Android jar.")
+}
+allprojects { project ->
+    project.afterEvaluate {
+        project.tasks.withType(org.gradle.api.tasks.testing.Test).configureEach {
+            systemProperty 'robolectric.offline', 'true'
+            systemProperty 'robolectric.dependency.dir', androidImage
+            maxParallelForks = 1
+        }
+    }
+}
